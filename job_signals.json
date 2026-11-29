@@ -10,14 +10,30 @@
       "official_url": "https://guidehouse.wd1.myworkdayjobs.com/en-US/External",
       "posted": "Posted 2 Days Ago",
       "profile": "general-technical",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
+      "detected_skills": [
+        "Communication",
+        "Experimentation",
+        "Excel",
+        "Collaboration"
+      ],
+      "top_jd_skills": [
+        "Communication",
+        "Experimentation",
+        "Excel",
+        "Collaboration"
+      ],
+      "verified_skills": [
+        "Excel"
+      ],
+      "unverified_skills": [
+        "Communication",
+        "Experimentation",
+        "Collaboration"
+      ],
       "signal_terms": [],
-      "signal_source": "title-only",
+      "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:41.948045+00:00"
+      "captured_at": "2026-11-29T02:12:11.859834+00:00"
     },
     "753bcc7f6e7e0862": {
       "id": "753bcc7f6e7e0862",
@@ -28,14 +44,40 @@
       "official_url": "https://guidehouse.wd1.myworkdayjobs.com/en-US/External",
       "posted": "Posted 2 Days Ago",
       "profile": "machine-learning",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
+      "detected_skills": [
+        "Statistics",
+        "Experimentation",
+        "Communication",
+        "Python",
+        "Data Quality",
+        "Excel"
+      ],
+      "top_jd_skills": [
+        "Statistics",
+        "Experimentation",
+        "Communication",
+        "Python",
+        "Data Quality",
+        "Excel"
+      ],
+      "verified_skills": [
+        "Python",
+        "Data Quality",
+        "Excel"
+      ],
+      "unverified_skills": [
+        "Statistics",
+        "Experimentation",
+        "Communication"
+      ],
+      "signal_terms": [
+        "elt",
+        "data quality",
+        "python"
+      ],
+      "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:41.811119+00:00"
+      "captured_at": "2026-11-29T02:12:11.469246+00:00"
     },
     "b568af75adf3682a": {
       "id": "b568af75adf3682a",
@@ -61,7 +103,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:41.696107+00:00"
+      "captured_at": "2026-11-29T02:12:11.048183+00:00"
     },
     "92d1e272ce425ec8": {
       "id": "92d1e272ce425ec8",
@@ -112,7 +154,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:39.523865+00:00"
+      "captured_at": "2026-11-29T02:12:07.632822+00:00"
     },
     "31c7525ee76723c7": {
       "id": "31c7525ee76723c7",
@@ -163,7 +205,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:39.295284+00:00"
+      "captured_at": "2026-11-29T02:12:07.224295+00:00"
     },
     "80b151f74d5711e8": {
       "id": "80b151f74d5711e8",
@@ -207,7 +249,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:39.058933+00:00"
+      "captured_at": "2026-11-29T02:12:06.797399+00:00"
     },
     "e2342a7929a50b3c": {
       "id": "e2342a7929a50b3c",
@@ -251,7 +293,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:38.810834+00:00"
+      "captured_at": "2026-11-29T02:12:06.336931+00:00"
     },
     "f76985c046e93236": {
       "id": "f76985c046e93236",
@@ -299,7 +341,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:38.550256+00:00"
+      "captured_at": "2026-11-29T02:12:05.841666+00:00"
     },
     "ded7757ec2e1cdc5": {
       "id": "ded7757ec2e1cdc5",
@@ -347,7 +389,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:38.280137+00:00"
+      "captured_at": "2026-11-29T02:12:05.471165+00:00"
     },
     "d05dcffcd374d587": {
       "id": "d05dcffcd374d587",
@@ -386,7 +428,7 @@
       "signal_terms": [],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:38.019675+00:00"
+      "captured_at": "2026-11-29T02:12:04.982107+00:00"
     },
     "caa92e1e581aba0d": {
       "id": "caa92e1e581aba0d",
@@ -425,7 +467,7 @@
       "signal_terms": [],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:37.807391+00:00"
+      "captured_at": "2026-11-29T02:12:04.626004+00:00"
     },
     "406dd7d4bad24f50": {
       "id": "406dd7d4bad24f50",
@@ -464,7 +506,7 @@
       "signal_terms": [],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:37.549321+00:00"
+      "captured_at": "2026-11-29T02:12:04.237158+00:00"
     },
     "8ae5f848a66f04fd": {
       "id": "8ae5f848a66f04fd",
@@ -508,7 +550,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:37.330611+00:00"
+      "captured_at": "2026-11-29T02:12:03.857199+00:00"
     },
     "b8b8be4686c138bb": {
       "id": "b8b8be4686c138bb",
@@ -552,7 +594,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:37.056334+00:00"
+      "captured_at": "2026-11-29T02:12:03.387615+00:00"
     },
     "1279a5520174886e": {
       "id": "1279a5520174886e",
@@ -572,7 +614,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:36.790210+00:00"
+      "captured_at": "2026-11-29T02:12:02.879363+00:00"
     },
     "c427443dd2e881cf": {
       "id": "c427443dd2e881cf",
@@ -616,7 +658,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:32.877916+00:00"
+      "captured_at": "2026-11-29T02:12:00.731921+00:00"
     },
     "4073b61806c1e2d2": {
       "id": "4073b61806c1e2d2",
@@ -662,7 +704,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:32.561420+00:00"
+      "captured_at": "2026-11-29T02:12:00.283368+00:00"
     },
     "20f86920ab109318": {
       "id": "20f86920ab109318",
@@ -680,7 +722,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:32.345415+00:00"
+      "captured_at": "2026-11-29T02:11:59.966847+00:00"
     },
     "f353b7d1810882bf": {
       "id": "f353b7d1810882bf",
@@ -698,7 +740,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:32.091096+00:00"
+      "captured_at": "2026-11-29T02:11:59.666350+00:00"
     },
     "efc6ca2a8b7fe8cb": {
       "id": "efc6ca2a8b7fe8cb",
@@ -716,7 +758,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:31.822337+00:00"
+      "captured_at": "2026-11-29T02:11:59.347117+00:00"
     },
     "4eb5fb8e710d4433": {
       "id": "4eb5fb8e710d4433",
@@ -734,7 +776,283 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:31.562633+00:00"
+      "captured_at": "2026-11-29T02:11:58.956488+00:00"
+    },
+    "2908c09b0ff7f4c7": {
+      "id": "2908c09b0ff7f4c7",
+      "company": "Baseten",
+      "title": "Software Engineer, Core Platform (Agent Infra)",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/baseten/a3f47901-a5e9-40f8-ae6b-8695f3e3528c",
+      "official_url": "https://jobs.ashbyhq.com/baseten",
+      "posted": "2026-11-24T23:03:58.344+00:00",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T02:11:58.229063+00:00"
+    },
+    "586c28494a1d197f": {
+      "id": "586c28494a1d197f",
+      "company": "Baseten",
+      "title": "Site Reliability / Cloud Platform Engineer (Agent Infra)",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/baseten/cfc186d9-261a-46c6-87a9-fb001edf57e1",
+      "official_url": "https://jobs.ashbyhq.com/baseten",
+      "posted": "2026-11-24T23:07:43.080+00:00",
+      "profile": "cloud-devops",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T02:11:57.973341+00:00"
+    },
+    "b81431ea4dbb2663": {
+      "id": "b81431ea4dbb2663",
+      "company": "Airwallex",
+      "title": "Software Engineer, AI Tooling",
+      "location": "US - San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/airwallex/bd91b283-8de0-41bd-aba4-8cae281808a7",
+      "official_url": "https://jobs.ashbyhq.com/airwallex",
+      "posted": "2026-11-23T07:29:36.277+00:00",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T02:11:57.726832+00:00"
+    },
+    "f62cc8ef6fde9bf9": {
+      "id": "f62cc8ef6fde9bf9",
+      "company": "Benchling",
+      "title": "Software Engineer, Intern (Summer 2027)",
+      "location": "San Francisco, CA",
+      "apply_url": "https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099",
+      "official_url": "https://jobs.ashbyhq.com/benchling",
+      "posted": "2026-11-23T14:31:51.957+00:00",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T02:11:56.769183+00:00"
+    },
+    "2124ce919065234a": {
+      "id": "2124ce919065234a",
+      "company": "Apple",
+      "title": "Software Engineer - Intelligent Platforms",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200696408-0836/software-engineer-intelligent-platforms?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Nov 21, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T02:11:56.384844+00:00"
+    },
+    "9de814cc642adf3a": {
+      "id": "9de814cc642adf3a",
+      "company": "OpenAI",
+      "title": "Applied AI Engineer, Mid-Market Enterprise",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/1af2996f-046c-466f-bf35-4b13da116af4",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-11-23T22:27:15.762+00:00",
+      "profile": "machine-learning",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T02:11:54.437803+00:00"
+    },
+    "d0762d8605aa45d2": {
+      "id": "d0762d8605aa45d2",
+      "company": "Decagon",
+      "title": "Software Engineer, Developer Platform",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/decagon/491d67c4-b877-4ddc-895a-496eed6777ed",
+      "official_url": "https://jobs.ashbyhq.com/decagon",
+      "posted": "2026-11-23T22:43:10.288+00:00",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T02:11:54.129837+00:00"
+    },
+    "012ff07610d19f62": {
+      "id": "012ff07610d19f62",
+      "company": "Decagon",
+      "title": "Software Engineer, Cloud Infrastructure",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/decagon/87d6c46a-365c-4d97-98ca-de7e29b6cf72",
+      "official_url": "https://jobs.ashbyhq.com/decagon",
+      "posted": "2026-11-23T22:42:44.696+00:00",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T02:11:53.833349+00:00"
+    },
+    "ecd571f1159f3be9": {
+      "id": "ecd571f1159f3be9",
+      "company": "OpenAI",
+      "title": "Applied AI Engineer, Mid-Market Enterprise",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/f568de05-d557-4e70-aa12-256c637c7ef5",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-11-24T02:55:23.623+00:00",
+      "profile": "machine-learning",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T02:11:53.549153+00:00"
+    },
+    "b2beecda9ffe98ff": {
+      "id": "b2beecda9ffe98ff",
+      "company": "OpenAI",
+      "title": "Research Engineer/Research Scientist-Post Training, Proactivity",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/d1906ab2-b829-4a13-b1f2-f4af97d699fa",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-11-22T17:12:41.400+00:00",
+      "profile": "general-technical",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T02:11:53.019586+00:00"
+    },
+    "f09a3054a836c560": {
+      "id": "f09a3054a836c560",
+      "company": "OpenAI",
+      "title": "Research Engineer/Research Scientist- Post Training, Model Experience",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/bc85c1a9-0f75-4c3a-807b-6d2bb26c8445",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-11-22T17:14:45.574+00:00",
+      "profile": "general-technical",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T02:11:52.693463+00:00"
+    },
+    "17cfbd562dd63b55": {
+      "id": "17cfbd562dd63b55",
+      "company": "OpenAI",
+      "title": "Research Engineer / Research Scientist, Post-Training — Collective Alignment (User Signals)",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/ce15d226-65db-43f1-98ec-078e96a3a281",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-11-22T17:08:09.743+00:00",
+      "profile": "general-technical",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T02:11:52.382526+00:00"
+    },
+    "5dae8be527f7e818": {
+      "id": "5dae8be527f7e818",
+      "company": "OpenAI",
+      "title": "Research Engineer / Research Scientist, Human Flourishing",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/740b5d1b-f63d-49bb-962d-8e2778e925ef",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-11-22T17:19:07.642+00:00",
+      "profile": "general-technical",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T02:11:52.053504+00:00"
+    },
+    "bc4640226d48a1ee": {
+      "id": "bc4640226d48a1ee",
+      "company": "OpenAI",
+      "title": "Research Engineer / Research Scientist, Health",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/6785d983-8831-46d0-9c81-443f83664948",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-11-22T17:20:10.700+00:00",
+      "profile": "general-technical",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T02:11:51.724517+00:00"
+    },
+    "107db2e718ae37b2": {
+      "id": "107db2e718ae37b2",
+      "company": "OpenAI",
+      "title": "Research Engineer / Research Scientist - Post Training, Memory",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/ecfe655c-1369-4bcd-aae0-4a3b75fdf61b",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-11-22T17:17:35.967+00:00",
+      "profile": "general-technical",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T02:11:51.406864+00:00"
     },
     "b980ccaa042e1d65": {
       "id": "b980ccaa042e1d65",
@@ -786,282 +1104,6 @@
       "signal_source": "job-page",
       "jd_skill_version": 4,
       "captured_at": "2026-11-28T21:54:31.222437+00:00"
-    },
-    "2908c09b0ff7f4c7": {
-      "id": "2908c09b0ff7f4c7",
-      "company": "Baseten",
-      "title": "Software Engineer, Core Platform (Agent Infra)",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/baseten/a3f47901-a5e9-40f8-ae6b-8695f3e3528c",
-      "official_url": "https://jobs.ashbyhq.com/baseten",
-      "posted": "2026-11-24T23:03:58.344+00:00",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:30.600969+00:00"
-    },
-    "586c28494a1d197f": {
-      "id": "586c28494a1d197f",
-      "company": "Baseten",
-      "title": "Site Reliability / Cloud Platform Engineer (Agent Infra)",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/baseten/cfc186d9-261a-46c6-87a9-fb001edf57e1",
-      "official_url": "https://jobs.ashbyhq.com/baseten",
-      "posted": "2026-11-24T23:07:43.080+00:00",
-      "profile": "cloud-devops",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:30.457933+00:00"
-    },
-    "b81431ea4dbb2663": {
-      "id": "b81431ea4dbb2663",
-      "company": "Airwallex",
-      "title": "Software Engineer, AI Tooling",
-      "location": "US - San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/airwallex/bd91b283-8de0-41bd-aba4-8cae281808a7",
-      "official_url": "https://jobs.ashbyhq.com/airwallex",
-      "posted": "2026-11-23T07:29:36.277+00:00",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:30.324915+00:00"
-    },
-    "f62cc8ef6fde9bf9": {
-      "id": "f62cc8ef6fde9bf9",
-      "company": "Benchling",
-      "title": "Software Engineer, Intern (Summer 2027)",
-      "location": "San Francisco, CA",
-      "apply_url": "https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099",
-      "official_url": "https://jobs.ashbyhq.com/benchling",
-      "posted": "2026-11-23T14:31:51.957+00:00",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:30.189721+00:00"
-    },
-    "2124ce919065234a": {
-      "id": "2124ce919065234a",
-      "company": "Apple",
-      "title": "Software Engineer - Intelligent Platforms",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200696408-0836/software-engineer-intelligent-platforms?team=SFTWR",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Nov 21, 2026",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:29.911745+00:00"
-    },
-    "9de814cc642adf3a": {
-      "id": "9de814cc642adf3a",
-      "company": "OpenAI",
-      "title": "Applied AI Engineer, Mid-Market Enterprise",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/1af2996f-046c-466f-bf35-4b13da116af4",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-11-23T22:27:15.762+00:00",
-      "profile": "machine-learning",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:27.142161+00:00"
-    },
-    "d0762d8605aa45d2": {
-      "id": "d0762d8605aa45d2",
-      "company": "Decagon",
-      "title": "Software Engineer, Developer Platform",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/decagon/491d67c4-b877-4ddc-895a-496eed6777ed",
-      "official_url": "https://jobs.ashbyhq.com/decagon",
-      "posted": "2026-11-23T22:43:10.288+00:00",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:27.117295+00:00"
-    },
-    "012ff07610d19f62": {
-      "id": "012ff07610d19f62",
-      "company": "Decagon",
-      "title": "Software Engineer, Cloud Infrastructure",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/decagon/87d6c46a-365c-4d97-98ca-de7e29b6cf72",
-      "official_url": "https://jobs.ashbyhq.com/decagon",
-      "posted": "2026-11-23T22:42:44.696+00:00",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:27.091617+00:00"
-    },
-    "ecd571f1159f3be9": {
-      "id": "ecd571f1159f3be9",
-      "company": "OpenAI",
-      "title": "Applied AI Engineer, Mid-Market Enterprise",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/f568de05-d557-4e70-aa12-256c637c7ef5",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-11-24T02:55:23.623+00:00",
-      "profile": "machine-learning",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:26.904191+00:00"
-    },
-    "b2beecda9ffe98ff": {
-      "id": "b2beecda9ffe98ff",
-      "company": "OpenAI",
-      "title": "Research Engineer/Research Scientist-Post Training, Proactivity",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/d1906ab2-b829-4a13-b1f2-f4af97d699fa",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-11-22T17:12:41.400+00:00",
-      "profile": "general-technical",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:26.573467+00:00"
-    },
-    "f09a3054a836c560": {
-      "id": "f09a3054a836c560",
-      "company": "OpenAI",
-      "title": "Research Engineer/Research Scientist- Post Training, Model Experience",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/bc85c1a9-0f75-4c3a-807b-6d2bb26c8445",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-11-22T17:14:45.574+00:00",
-      "profile": "general-technical",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:26.339220+00:00"
-    },
-    "17cfbd562dd63b55": {
-      "id": "17cfbd562dd63b55",
-      "company": "OpenAI",
-      "title": "Research Engineer / Research Scientist, Post-Training — Collective Alignment (User Signals)",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/ce15d226-65db-43f1-98ec-078e96a3a281",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-11-22T17:08:09.743+00:00",
-      "profile": "general-technical",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:26.121171+00:00"
-    },
-    "5dae8be527f7e818": {
-      "id": "5dae8be527f7e818",
-      "company": "OpenAI",
-      "title": "Research Engineer / Research Scientist, Human Flourishing",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/740b5d1b-f63d-49bb-962d-8e2778e925ef",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-11-22T17:19:07.642+00:00",
-      "profile": "general-technical",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:25.868209+00:00"
-    },
-    "bc4640226d48a1ee": {
-      "id": "bc4640226d48a1ee",
-      "company": "OpenAI",
-      "title": "Research Engineer / Research Scientist, Health",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/6785d983-8831-46d0-9c81-443f83664948",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-11-22T17:20:10.700+00:00",
-      "profile": "general-technical",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:25.588712+00:00"
-    },
-    "107db2e718ae37b2": {
-      "id": "107db2e718ae37b2",
-      "company": "OpenAI",
-      "title": "Research Engineer / Research Scientist - Post Training, Memory",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/ecfe655c-1369-4bcd-aae0-4a3b75fdf61b",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-11-22T17:17:35.967+00:00",
-      "profile": "general-technical",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-28T21:54:25.556473+00:00"
     },
     "cf5ece2ca7cf36d6": {
       "id": "cf5ece2ca7cf36d6",
