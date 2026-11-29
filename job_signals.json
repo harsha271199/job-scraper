@@ -1,6 +1,981 @@
 {
   "version": 1,
   "jobs": {
+    "b568af75adf3682a": {
+      "id": "b568af75adf3682a",
+      "company": "SoFi",
+      "title": "Data Scientist",
+      "location": "Cottonwood Heights, Utah, United States, Jacksonville - FL",
+      "apply_url": "https://sofi.com/careers/job/8197871003?gh_jid=8197871003",
+      "official_url": "https://boards.greenhouse.io/sofi",
+      "posted": "2026-11-26T14:27:51-05:00",
+      "profile": "machine-learning",
+      "detected_skills": [
+        "Monitoring"
+      ],
+      "top_jd_skills": [
+        "Monitoring"
+      ],
+      "verified_skills": [],
+      "unverified_skills": [
+        "Monitoring"
+      ],
+      "signal_terms": [
+        "monitoring"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:59.604342+00:00"
+    },
+    "92d1e272ce425ec8": {
+      "id": "92d1e272ce425ec8",
+      "company": "SpaceX",
+      "title": "Software Engineer, Starlink Network",
+      "location": "Palo Alto, CA",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8938556002?gh_jid=8938556002",
+      "official_url": "https://new.spacex.com/careers",
+      "posted": "2026-11-25T19:21:03-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "C++",
+        "Distributed Systems",
+        "Communication",
+        "Testing",
+        "CI/CD",
+        "Networking",
+        "Problem Solving",
+        "Experimentation",
+        "Data Visualization"
+      ],
+      "top_jd_skills": [
+        "C++",
+        "Distributed Systems",
+        "Communication",
+        "Testing",
+        "CI/CD",
+        "Networking",
+        "Problem Solving",
+        "Experimentation",
+        "Data Visualization"
+      ],
+      "verified_skills": [
+        "CI/CD"
+      ],
+      "unverified_skills": [
+        "C++",
+        "Distributed Systems",
+        "Communication",
+        "Testing",
+        "Networking",
+        "Problem Solving",
+        "Experimentation",
+        "Data Visualization"
+      ],
+      "signal_terms": [
+        "distributed systems"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:57.828310+00:00"
+    },
+    "31c7525ee76723c7": {
+      "id": "31c7525ee76723c7",
+      "company": "SpaceX",
+      "title": "Software Engineer, Starlink Network",
+      "location": "Redmond, WA",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8938574002?gh_jid=8938574002",
+      "official_url": "https://new.spacex.com/careers",
+      "posted": "2026-11-25T19:21:04-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "C++",
+        "Distributed Systems",
+        "Communication",
+        "Testing",
+        "CI/CD",
+        "Networking",
+        "Problem Solving",
+        "Experimentation",
+        "Data Visualization"
+      ],
+      "top_jd_skills": [
+        "C++",
+        "Distributed Systems",
+        "Communication",
+        "Testing",
+        "CI/CD",
+        "Networking",
+        "Problem Solving",
+        "Experimentation",
+        "Data Visualization"
+      ],
+      "verified_skills": [
+        "CI/CD"
+      ],
+      "unverified_skills": [
+        "C++",
+        "Distributed Systems",
+        "Communication",
+        "Testing",
+        "Networking",
+        "Problem Solving",
+        "Experimentation",
+        "Data Visualization"
+      ],
+      "signal_terms": [
+        "distributed systems"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:57.419200+00:00"
+    },
+    "80b151f74d5711e8": {
+      "id": "80b151f74d5711e8",
+      "company": "SpaceX",
+      "title": "Software Engineer, Low Latency Computing (Starlink)",
+      "location": "Redmond, WA",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962756002?gh_jid=8962756002",
+      "official_url": "https://new.spacex.com/careers",
+      "posted": "2026-11-25T19:13:42-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Communication",
+        "Testing",
+        "Data Visualization",
+        "C++",
+        "Distributed Systems",
+        "Problem Solving",
+        "Experimentation"
+      ],
+      "top_jd_skills": [
+        "Communication",
+        "Testing",
+        "Data Visualization",
+        "C++",
+        "Distributed Systems",
+        "Problem Solving",
+        "Experimentation"
+      ],
+      "verified_skills": [],
+      "unverified_skills": [
+        "Communication",
+        "Testing",
+        "Data Visualization",
+        "C++",
+        "Distributed Systems",
+        "Problem Solving",
+        "Experimentation"
+      ],
+      "signal_terms": [
+        "distributed systems"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:57.114623+00:00"
+    },
+    "e2342a7929a50b3c": {
+      "id": "e2342a7929a50b3c",
+      "company": "SpaceX",
+      "title": "Software Engineer, Low Latency Computing (Starlink)",
+      "location": "Palo Alto, CA",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962757002?gh_jid=8962757002",
+      "official_url": "https://new.spacex.com/careers",
+      "posted": "2026-11-25T19:13:44-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Communication",
+        "Testing",
+        "Data Visualization",
+        "C++",
+        "Distributed Systems",
+        "Problem Solving",
+        "Experimentation"
+      ],
+      "top_jd_skills": [
+        "Communication",
+        "Testing",
+        "Data Visualization",
+        "C++",
+        "Distributed Systems",
+        "Problem Solving",
+        "Experimentation"
+      ],
+      "verified_skills": [],
+      "unverified_skills": [
+        "Communication",
+        "Testing",
+        "Data Visualization",
+        "C++",
+        "Distributed Systems",
+        "Problem Solving",
+        "Experimentation"
+      ],
+      "signal_terms": [
+        "distributed systems"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:56.682393+00:00"
+    },
+    "f76985c046e93236": {
+      "id": "f76985c046e93236",
+      "company": "SpaceX",
+      "title": "Software Engineer, High Performance Computing (Starlink)",
+      "location": "Redmond, WA",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962752002?gh_jid=8962752002",
+      "official_url": "https://new.spacex.com/careers",
+      "posted": "2026-11-25T19:13:38-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "HPC",
+        "Communication",
+        "Testing",
+        "Data Visualization",
+        "C++",
+        "Distributed Systems",
+        "Problem Solving",
+        "Experimentation"
+      ],
+      "top_jd_skills": [
+        "HPC",
+        "Communication",
+        "Testing",
+        "Data Visualization",
+        "C++",
+        "Distributed Systems",
+        "Problem Solving",
+        "Experimentation"
+      ],
+      "verified_skills": [
+        "HPC"
+      ],
+      "unverified_skills": [
+        "Communication",
+        "Testing",
+        "Data Visualization",
+        "C++",
+        "Distributed Systems",
+        "Problem Solving",
+        "Experimentation"
+      ],
+      "signal_terms": [
+        "distributed systems"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:56.274364+00:00"
+    },
+    "ded7757ec2e1cdc5": {
+      "id": "ded7757ec2e1cdc5",
+      "company": "SpaceX",
+      "title": "Software Engineer, High Performance Computing (Starlink)",
+      "location": "Palo Alto, CA",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962753002?gh_jid=8962753002",
+      "official_url": "https://new.spacex.com/careers",
+      "posted": "2026-11-25T19:13:40-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "HPC",
+        "Communication",
+        "Testing",
+        "Data Visualization",
+        "C++",
+        "Distributed Systems",
+        "Problem Solving",
+        "Experimentation"
+      ],
+      "top_jd_skills": [
+        "HPC",
+        "Communication",
+        "Testing",
+        "Data Visualization",
+        "C++",
+        "Distributed Systems",
+        "Problem Solving",
+        "Experimentation"
+      ],
+      "verified_skills": [
+        "HPC"
+      ],
+      "unverified_skills": [
+        "Communication",
+        "Testing",
+        "Data Visualization",
+        "C++",
+        "Distributed Systems",
+        "Problem Solving",
+        "Experimentation"
+      ],
+      "signal_terms": [
+        "distributed systems"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:55.863758+00:00"
+    },
+    "d05dcffcd374d587": {
+      "id": "d05dcffcd374d587",
+      "company": "SpaceX",
+      "title": "Software Engineer, Flight Software (Starship)",
+      "location": "Cape Canaveral, FL",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8963079002?gh_jid=8963079002",
+      "official_url": "https://new.spacex.com/careers",
+      "posted": "2026-11-25T16:55:54-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Communication",
+        "Networking",
+        "Testing",
+        "C++",
+        "Collaboration",
+        "Problem Solving"
+      ],
+      "top_jd_skills": [
+        "Communication",
+        "Networking",
+        "Testing",
+        "C++",
+        "Collaboration",
+        "Problem Solving"
+      ],
+      "verified_skills": [],
+      "unverified_skills": [
+        "Communication",
+        "Networking",
+        "Testing",
+        "C++",
+        "Collaboration",
+        "Problem Solving"
+      ],
+      "signal_terms": [],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:55.507636+00:00"
+    },
+    "caa92e1e581aba0d": {
+      "id": "caa92e1e581aba0d",
+      "company": "SpaceX",
+      "title": "Software Engineer, Flight Software (Starship)",
+      "location": "Hawthorne, CA",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8963078002?gh_jid=8963078002",
+      "official_url": "https://new.spacex.com/careers",
+      "posted": "2026-11-25T16:55:53-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Communication",
+        "Networking",
+        "Testing",
+        "C++",
+        "Collaboration",
+        "Problem Solving"
+      ],
+      "top_jd_skills": [
+        "Communication",
+        "Networking",
+        "Testing",
+        "C++",
+        "Collaboration",
+        "Problem Solving"
+      ],
+      "verified_skills": [],
+      "unverified_skills": [
+        "Communication",
+        "Networking",
+        "Testing",
+        "C++",
+        "Collaboration",
+        "Problem Solving"
+      ],
+      "signal_terms": [],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:55.224687+00:00"
+    },
+    "406dd7d4bad24f50": {
+      "id": "406dd7d4bad24f50",
+      "company": "SpaceX",
+      "title": "Software Engineer, Flight Software (Starship)",
+      "location": "Starbase, TX",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8802854002?gh_jid=8802854002",
+      "official_url": "https://new.spacex.com/careers",
+      "posted": "2026-11-25T16:55:51-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Communication",
+        "Networking",
+        "Testing",
+        "C++",
+        "Collaboration",
+        "Problem Solving"
+      ],
+      "top_jd_skills": [
+        "Communication",
+        "Networking",
+        "Testing",
+        "C++",
+        "Collaboration",
+        "Problem Solving"
+      ],
+      "verified_skills": [],
+      "unverified_skills": [
+        "Communication",
+        "Networking",
+        "Testing",
+        "C++",
+        "Collaboration",
+        "Problem Solving"
+      ],
+      "signal_terms": [],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:54.925387+00:00"
+    },
+    "8ae5f848a66f04fd": {
+      "id": "8ae5f848a66f04fd",
+      "company": "SpaceX",
+      "title": "Software Engineer, Beam Planning (Starlink)",
+      "location": "Redmond, WA",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962728002?gh_jid=8962728002",
+      "official_url": "https://new.spacex.com/careers",
+      "posted": "2026-11-25T19:13:33-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Communication",
+        "Testing",
+        "Data Visualization",
+        "C++",
+        "Distributed Systems",
+        "Problem Solving",
+        "Experimentation"
+      ],
+      "top_jd_skills": [
+        "Communication",
+        "Testing",
+        "Data Visualization",
+        "C++",
+        "Distributed Systems",
+        "Problem Solving",
+        "Experimentation"
+      ],
+      "verified_skills": [],
+      "unverified_skills": [
+        "Communication",
+        "Testing",
+        "Data Visualization",
+        "C++",
+        "Distributed Systems",
+        "Problem Solving",
+        "Experimentation"
+      ],
+      "signal_terms": [
+        "distributed systems"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:54.615539+00:00"
+    },
+    "b8b8be4686c138bb": {
+      "id": "b8b8be4686c138bb",
+      "company": "SpaceX",
+      "title": "Software Engineer, Beam Planning (Starlink)",
+      "location": "Palo Alto, CA",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962750002?gh_jid=8962750002",
+      "official_url": "https://new.spacex.com/careers",
+      "posted": "2026-11-25T19:13:35-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Communication",
+        "Testing",
+        "Data Visualization",
+        "C++",
+        "Distributed Systems",
+        "Problem Solving",
+        "Experimentation"
+      ],
+      "top_jd_skills": [
+        "Communication",
+        "Testing",
+        "Data Visualization",
+        "C++",
+        "Distributed Systems",
+        "Problem Solving",
+        "Experimentation"
+      ],
+      "verified_skills": [],
+      "unverified_skills": [
+        "Communication",
+        "Testing",
+        "Data Visualization",
+        "C++",
+        "Distributed Systems",
+        "Problem Solving",
+        "Experimentation"
+      ],
+      "signal_terms": [
+        "distributed systems"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:54.241880+00:00"
+    },
+    "1279a5520174886e": {
+      "id": "1279a5520174886e",
+      "company": "Apple",
+      "title": "AR/VR Software Engineer, Siri and Visual Intelligence - Vision Products Software",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200696384-3956/ar-vr-software-engineer-siri-and-visual-intelligence-vision-products-software?team=MLAI",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Nov 24, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:53.884894+00:00"
+    },
+    "c427443dd2e881cf": {
+      "id": "c427443dd2e881cf",
+      "company": "Stripe",
+      "title": "Software Engineer, Experimental Projects",
+      "location": "New York City",
+      "apply_url": "https://stripe.com/jobs/search?gh_jid=8394936",
+      "official_url": "https://stripe.com/careers/search",
+      "posted": "2026-11-24T11:32:21-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "ETL/ELT",
+        "Testing",
+        "REST APIs",
+        "Go",
+        "Problem Solving",
+        "Communication"
+      ],
+      "top_jd_skills": [
+        "ETL/ELT",
+        "Testing",
+        "REST APIs",
+        "Go",
+        "Problem Solving",
+        "Communication"
+      ],
+      "verified_skills": [
+        "ETL/ELT",
+        "REST APIs"
+      ],
+      "unverified_skills": [
+        "Testing",
+        "Go",
+        "Problem Solving",
+        "Communication"
+      ],
+      "signal_terms": [
+        "data pipeline",
+        "data pipelines",
+        "api"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:50.755420+00:00"
+    },
+    "4073b61806c1e2d2": {
+      "id": "4073b61806c1e2d2",
+      "company": "Twitch",
+      "title": "Data Scientist, Discovery & Recommendations",
+      "location": "San Francisco, CA",
+      "apply_url": "https://job-boards.greenhouse.io/twitch/jobs/8953490002",
+      "official_url": "https://boards.greenhouse.io/twitch",
+      "posted": "2026-11-24T19:35:37-05:00",
+      "profile": "machine-learning",
+      "detected_skills": [
+        "Machine Learning",
+        "Statistics",
+        "Experimentation",
+        "SQL",
+        "Python",
+        "A/B Testing"
+      ],
+      "top_jd_skills": [
+        "Machine Learning",
+        "Statistics",
+        "Experimentation",
+        "SQL",
+        "Python",
+        "A/B Testing"
+      ],
+      "verified_skills": [
+        "Machine Learning",
+        "SQL",
+        "Python"
+      ],
+      "unverified_skills": [
+        "Statistics",
+        "Experimentation",
+        "A/B Testing"
+      ],
+      "signal_terms": [
+        "elt",
+        "streaming",
+        "machine learning",
+        "sql",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:50.270463+00:00"
+    },
+    "20f86920ab109318": {
+      "id": "20f86920ab109318",
+      "company": "OpenAI",
+      "title": "Software Engineer, Space Foundations — Search & Databases",
+      "location": "Seattle",
+      "apply_url": "https://jobs.ashbyhq.com/openai/f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-11-24T23:39:23.082+00:00",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:50.037705+00:00"
+    },
+    "f353b7d1810882bf": {
+      "id": "f353b7d1810882bf",
+      "company": "OpenAI",
+      "title": "Software Engineer, Space Foundations — Real-Time Systems",
+      "location": "Seattle",
+      "apply_url": "https://jobs.ashbyhq.com/openai/e1823ba3-a94c-410f-b064-217a1d71c866",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-11-24T23:41:30.450+00:00",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:49.768629+00:00"
+    },
+    "efc6ca2a8b7fe8cb": {
+      "id": "efc6ca2a8b7fe8cb",
+      "company": "OpenAI",
+      "title": "Software Engineer, Full Stack — ChatGPT Voice",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/0d06daee-298b-4594-a67b-8955d07adb22",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-11-24T22:17:35.604+00:00",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:49.500216+00:00"
+    },
+    "4eb5fb8e710d4433": {
+      "id": "4eb5fb8e710d4433",
+      "company": "OpenAI",
+      "title": "Software Engineer, Backend — ChatGPT Voice",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/d22b6934-3bdc-459f-b801-87195d79be8a",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-11-24T22:17:52.252+00:00",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:49.238231+00:00"
+    },
+    "2908c09b0ff7f4c7": {
+      "id": "2908c09b0ff7f4c7",
+      "company": "Baseten",
+      "title": "Software Engineer, Core Platform (Agent Infra)",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/baseten/a3f47901-a5e9-40f8-ae6b-8695f3e3528c",
+      "official_url": "https://jobs.ashbyhq.com/baseten",
+      "posted": "2026-11-24T23:03:58.344+00:00",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:48.655229+00:00"
+    },
+    "586c28494a1d197f": {
+      "id": "586c28494a1d197f",
+      "company": "Baseten",
+      "title": "Site Reliability / Cloud Platform Engineer (Agent Infra)",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/baseten/cfc186d9-261a-46c6-87a9-fb001edf57e1",
+      "official_url": "https://jobs.ashbyhq.com/baseten",
+      "posted": "2026-11-24T23:07:43.080+00:00",
+      "profile": "cloud-devops",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:48.596149+00:00"
+    },
+    "b81431ea4dbb2663": {
+      "id": "b81431ea4dbb2663",
+      "company": "Airwallex",
+      "title": "Software Engineer, AI Tooling",
+      "location": "US - San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/airwallex/bd91b283-8de0-41bd-aba4-8cae281808a7",
+      "official_url": "https://jobs.ashbyhq.com/airwallex",
+      "posted": "2026-11-23T07:29:36.277+00:00",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:48.377884+00:00"
+    },
+    "f62cc8ef6fde9bf9": {
+      "id": "f62cc8ef6fde9bf9",
+      "company": "Benchling",
+      "title": "Software Engineer, Intern (Summer 2027)",
+      "location": "San Francisco, CA",
+      "apply_url": "https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099",
+      "official_url": "https://jobs.ashbyhq.com/benchling",
+      "posted": "2026-11-23T14:31:51.957+00:00",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:47.864215+00:00"
+    },
+    "2124ce919065234a": {
+      "id": "2124ce919065234a",
+      "company": "Apple",
+      "title": "Software Engineer - Intelligent Platforms",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200696408-0836/software-engineer-intelligent-platforms?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Nov 21, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:47.547897+00:00"
+    },
+    "9de814cc642adf3a": {
+      "id": "9de814cc642adf3a",
+      "company": "OpenAI",
+      "title": "Applied AI Engineer, Mid-Market Enterprise",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/1af2996f-046c-466f-bf35-4b13da116af4",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-11-23T22:27:15.762+00:00",
+      "profile": "machine-learning",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:44.756694+00:00"
+    },
+    "d0762d8605aa45d2": {
+      "id": "d0762d8605aa45d2",
+      "company": "Decagon",
+      "title": "Software Engineer, Developer Platform",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/decagon/491d67c4-b877-4ddc-895a-496eed6777ed",
+      "official_url": "https://jobs.ashbyhq.com/decagon",
+      "posted": "2026-11-23T22:43:10.288+00:00",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:44.434618+00:00"
+    },
+    "012ff07610d19f62": {
+      "id": "012ff07610d19f62",
+      "company": "Decagon",
+      "title": "Software Engineer, Cloud Infrastructure",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/decagon/87d6c46a-365c-4d97-98ca-de7e29b6cf72",
+      "official_url": "https://jobs.ashbyhq.com/decagon",
+      "posted": "2026-11-23T22:42:44.696+00:00",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:44.164814+00:00"
+    },
+    "ecd571f1159f3be9": {
+      "id": "ecd571f1159f3be9",
+      "company": "OpenAI",
+      "title": "Applied AI Engineer, Mid-Market Enterprise",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/f568de05-d557-4e70-aa12-256c637c7ef5",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-11-24T02:55:23.623+00:00",
+      "profile": "machine-learning",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:43.884867+00:00"
+    },
+    "b2beecda9ffe98ff": {
+      "id": "b2beecda9ffe98ff",
+      "company": "OpenAI",
+      "title": "Research Engineer/Research Scientist-Post Training, Proactivity",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/d1906ab2-b829-4a13-b1f2-f4af97d699fa",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-11-22T17:12:41.400+00:00",
+      "profile": "general-technical",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:43.480063+00:00"
+    },
+    "f09a3054a836c560": {
+      "id": "f09a3054a836c560",
+      "company": "OpenAI",
+      "title": "Research Engineer/Research Scientist- Post Training, Model Experience",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/bc85c1a9-0f75-4c3a-807b-6d2bb26c8445",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-11-22T17:14:45.574+00:00",
+      "profile": "general-technical",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:43.191909+00:00"
+    },
+    "17cfbd562dd63b55": {
+      "id": "17cfbd562dd63b55",
+      "company": "OpenAI",
+      "title": "Research Engineer / Research Scientist, Post-Training — Collective Alignment (User Signals)",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/ce15d226-65db-43f1-98ec-078e96a3a281",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-11-22T17:08:09.743+00:00",
+      "profile": "general-technical",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:42.916987+00:00"
+    },
+    "5dae8be527f7e818": {
+      "id": "5dae8be527f7e818",
+      "company": "OpenAI",
+      "title": "Research Engineer / Research Scientist, Human Flourishing",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/740b5d1b-f63d-49bb-962d-8e2778e925ef",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-11-22T17:19:07.642+00:00",
+      "profile": "general-technical",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:42.652458+00:00"
+    },
+    "bc4640226d48a1ee": {
+      "id": "bc4640226d48a1ee",
+      "company": "OpenAI",
+      "title": "Research Engineer / Research Scientist, Health",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/6785d983-8831-46d0-9c81-443f83664948",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-11-22T17:20:10.700+00:00",
+      "profile": "general-technical",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:42.367475+00:00"
+    },
+    "107db2e718ae37b2": {
+      "id": "107db2e718ae37b2",
+      "company": "OpenAI",
+      "title": "Research Engineer / Research Scientist - Post Training, Memory",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/ecfe655c-1369-4bcd-aae0-4a3b75fdf61b",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-11-22T17:17:35.967+00:00",
+      "profile": "general-technical",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-11-29T03:18:42.094198+00:00"
+    },
     "c020c21190fed5e9": {
       "id": "c020c21190fed5e9",
       "company": "Guidehouse",
@@ -78,981 +1053,6 @@
       "signal_source": "job-page",
       "jd_skill_version": 4,
       "captured_at": "2026-11-29T02:12:11.469246+00:00"
-    },
-    "b568af75adf3682a": {
-      "id": "b568af75adf3682a",
-      "company": "SoFi",
-      "title": "Data Scientist",
-      "location": "Cottonwood Heights, Utah, United States, Jacksonville - FL",
-      "apply_url": "https://sofi.com/careers/job/8197871003?gh_jid=8197871003",
-      "official_url": "https://boards.greenhouse.io/sofi",
-      "posted": "2026-11-26T14:27:51-05:00",
-      "profile": "machine-learning",
-      "detected_skills": [
-        "Monitoring"
-      ],
-      "top_jd_skills": [
-        "Monitoring"
-      ],
-      "verified_skills": [],
-      "unverified_skills": [
-        "Monitoring"
-      ],
-      "signal_terms": [
-        "monitoring"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:12:11.048183+00:00"
-    },
-    "92d1e272ce425ec8": {
-      "id": "92d1e272ce425ec8",
-      "company": "SpaceX",
-      "title": "Software Engineer, Starlink Network",
-      "location": "Palo Alto, CA",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8938556002?gh_jid=8938556002",
-      "official_url": "https://new.spacex.com/careers",
-      "posted": "2026-11-25T19:21:03-05:00",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "C++",
-        "Distributed Systems",
-        "Communication",
-        "Testing",
-        "CI/CD",
-        "Networking",
-        "Problem Solving",
-        "Experimentation",
-        "Data Visualization"
-      ],
-      "top_jd_skills": [
-        "C++",
-        "Distributed Systems",
-        "Communication",
-        "Testing",
-        "CI/CD",
-        "Networking",
-        "Problem Solving",
-        "Experimentation",
-        "Data Visualization"
-      ],
-      "verified_skills": [
-        "CI/CD"
-      ],
-      "unverified_skills": [
-        "C++",
-        "Distributed Systems",
-        "Communication",
-        "Testing",
-        "Networking",
-        "Problem Solving",
-        "Experimentation",
-        "Data Visualization"
-      ],
-      "signal_terms": [
-        "distributed systems"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:12:07.632822+00:00"
-    },
-    "31c7525ee76723c7": {
-      "id": "31c7525ee76723c7",
-      "company": "SpaceX",
-      "title": "Software Engineer, Starlink Network",
-      "location": "Redmond, WA",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8938574002?gh_jid=8938574002",
-      "official_url": "https://new.spacex.com/careers",
-      "posted": "2026-11-25T19:21:04-05:00",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "C++",
-        "Distributed Systems",
-        "Communication",
-        "Testing",
-        "CI/CD",
-        "Networking",
-        "Problem Solving",
-        "Experimentation",
-        "Data Visualization"
-      ],
-      "top_jd_skills": [
-        "C++",
-        "Distributed Systems",
-        "Communication",
-        "Testing",
-        "CI/CD",
-        "Networking",
-        "Problem Solving",
-        "Experimentation",
-        "Data Visualization"
-      ],
-      "verified_skills": [
-        "CI/CD"
-      ],
-      "unverified_skills": [
-        "C++",
-        "Distributed Systems",
-        "Communication",
-        "Testing",
-        "Networking",
-        "Problem Solving",
-        "Experimentation",
-        "Data Visualization"
-      ],
-      "signal_terms": [
-        "distributed systems"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:12:07.224295+00:00"
-    },
-    "80b151f74d5711e8": {
-      "id": "80b151f74d5711e8",
-      "company": "SpaceX",
-      "title": "Software Engineer, Low Latency Computing (Starlink)",
-      "location": "Redmond, WA",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962756002?gh_jid=8962756002",
-      "official_url": "https://new.spacex.com/careers",
-      "posted": "2026-11-25T19:13:42-05:00",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Communication",
-        "Testing",
-        "Data Visualization",
-        "C++",
-        "Distributed Systems",
-        "Problem Solving",
-        "Experimentation"
-      ],
-      "top_jd_skills": [
-        "Communication",
-        "Testing",
-        "Data Visualization",
-        "C++",
-        "Distributed Systems",
-        "Problem Solving",
-        "Experimentation"
-      ],
-      "verified_skills": [],
-      "unverified_skills": [
-        "Communication",
-        "Testing",
-        "Data Visualization",
-        "C++",
-        "Distributed Systems",
-        "Problem Solving",
-        "Experimentation"
-      ],
-      "signal_terms": [
-        "distributed systems"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:12:06.797399+00:00"
-    },
-    "e2342a7929a50b3c": {
-      "id": "e2342a7929a50b3c",
-      "company": "SpaceX",
-      "title": "Software Engineer, Low Latency Computing (Starlink)",
-      "location": "Palo Alto, CA",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962757002?gh_jid=8962757002",
-      "official_url": "https://new.spacex.com/careers",
-      "posted": "2026-11-25T19:13:44-05:00",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Communication",
-        "Testing",
-        "Data Visualization",
-        "C++",
-        "Distributed Systems",
-        "Problem Solving",
-        "Experimentation"
-      ],
-      "top_jd_skills": [
-        "Communication",
-        "Testing",
-        "Data Visualization",
-        "C++",
-        "Distributed Systems",
-        "Problem Solving",
-        "Experimentation"
-      ],
-      "verified_skills": [],
-      "unverified_skills": [
-        "Communication",
-        "Testing",
-        "Data Visualization",
-        "C++",
-        "Distributed Systems",
-        "Problem Solving",
-        "Experimentation"
-      ],
-      "signal_terms": [
-        "distributed systems"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:12:06.336931+00:00"
-    },
-    "f76985c046e93236": {
-      "id": "f76985c046e93236",
-      "company": "SpaceX",
-      "title": "Software Engineer, High Performance Computing (Starlink)",
-      "location": "Redmond, WA",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962752002?gh_jid=8962752002",
-      "official_url": "https://new.spacex.com/careers",
-      "posted": "2026-11-25T19:13:38-05:00",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "HPC",
-        "Communication",
-        "Testing",
-        "Data Visualization",
-        "C++",
-        "Distributed Systems",
-        "Problem Solving",
-        "Experimentation"
-      ],
-      "top_jd_skills": [
-        "HPC",
-        "Communication",
-        "Testing",
-        "Data Visualization",
-        "C++",
-        "Distributed Systems",
-        "Problem Solving",
-        "Experimentation"
-      ],
-      "verified_skills": [
-        "HPC"
-      ],
-      "unverified_skills": [
-        "Communication",
-        "Testing",
-        "Data Visualization",
-        "C++",
-        "Distributed Systems",
-        "Problem Solving",
-        "Experimentation"
-      ],
-      "signal_terms": [
-        "distributed systems"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:12:05.841666+00:00"
-    },
-    "ded7757ec2e1cdc5": {
-      "id": "ded7757ec2e1cdc5",
-      "company": "SpaceX",
-      "title": "Software Engineer, High Performance Computing (Starlink)",
-      "location": "Palo Alto, CA",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962753002?gh_jid=8962753002",
-      "official_url": "https://new.spacex.com/careers",
-      "posted": "2026-11-25T19:13:40-05:00",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "HPC",
-        "Communication",
-        "Testing",
-        "Data Visualization",
-        "C++",
-        "Distributed Systems",
-        "Problem Solving",
-        "Experimentation"
-      ],
-      "top_jd_skills": [
-        "HPC",
-        "Communication",
-        "Testing",
-        "Data Visualization",
-        "C++",
-        "Distributed Systems",
-        "Problem Solving",
-        "Experimentation"
-      ],
-      "verified_skills": [
-        "HPC"
-      ],
-      "unverified_skills": [
-        "Communication",
-        "Testing",
-        "Data Visualization",
-        "C++",
-        "Distributed Systems",
-        "Problem Solving",
-        "Experimentation"
-      ],
-      "signal_terms": [
-        "distributed systems"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:12:05.471165+00:00"
-    },
-    "d05dcffcd374d587": {
-      "id": "d05dcffcd374d587",
-      "company": "SpaceX",
-      "title": "Software Engineer, Flight Software (Starship)",
-      "location": "Cape Canaveral, FL",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8963079002?gh_jid=8963079002",
-      "official_url": "https://new.spacex.com/careers",
-      "posted": "2026-11-25T16:55:54-05:00",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Communication",
-        "Networking",
-        "Testing",
-        "C++",
-        "Collaboration",
-        "Problem Solving"
-      ],
-      "top_jd_skills": [
-        "Communication",
-        "Networking",
-        "Testing",
-        "C++",
-        "Collaboration",
-        "Problem Solving"
-      ],
-      "verified_skills": [],
-      "unverified_skills": [
-        "Communication",
-        "Networking",
-        "Testing",
-        "C++",
-        "Collaboration",
-        "Problem Solving"
-      ],
-      "signal_terms": [],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:12:04.982107+00:00"
-    },
-    "caa92e1e581aba0d": {
-      "id": "caa92e1e581aba0d",
-      "company": "SpaceX",
-      "title": "Software Engineer, Flight Software (Starship)",
-      "location": "Hawthorne, CA",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8963078002?gh_jid=8963078002",
-      "official_url": "https://new.spacex.com/careers",
-      "posted": "2026-11-25T16:55:53-05:00",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Communication",
-        "Networking",
-        "Testing",
-        "C++",
-        "Collaboration",
-        "Problem Solving"
-      ],
-      "top_jd_skills": [
-        "Communication",
-        "Networking",
-        "Testing",
-        "C++",
-        "Collaboration",
-        "Problem Solving"
-      ],
-      "verified_skills": [],
-      "unverified_skills": [
-        "Communication",
-        "Networking",
-        "Testing",
-        "C++",
-        "Collaboration",
-        "Problem Solving"
-      ],
-      "signal_terms": [],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:12:04.626004+00:00"
-    },
-    "406dd7d4bad24f50": {
-      "id": "406dd7d4bad24f50",
-      "company": "SpaceX",
-      "title": "Software Engineer, Flight Software (Starship)",
-      "location": "Starbase, TX",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8802854002?gh_jid=8802854002",
-      "official_url": "https://new.spacex.com/careers",
-      "posted": "2026-11-25T16:55:51-05:00",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Communication",
-        "Networking",
-        "Testing",
-        "C++",
-        "Collaboration",
-        "Problem Solving"
-      ],
-      "top_jd_skills": [
-        "Communication",
-        "Networking",
-        "Testing",
-        "C++",
-        "Collaboration",
-        "Problem Solving"
-      ],
-      "verified_skills": [],
-      "unverified_skills": [
-        "Communication",
-        "Networking",
-        "Testing",
-        "C++",
-        "Collaboration",
-        "Problem Solving"
-      ],
-      "signal_terms": [],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:12:04.237158+00:00"
-    },
-    "8ae5f848a66f04fd": {
-      "id": "8ae5f848a66f04fd",
-      "company": "SpaceX",
-      "title": "Software Engineer, Beam Planning (Starlink)",
-      "location": "Redmond, WA",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962728002?gh_jid=8962728002",
-      "official_url": "https://new.spacex.com/careers",
-      "posted": "2026-11-25T19:13:33-05:00",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Communication",
-        "Testing",
-        "Data Visualization",
-        "C++",
-        "Distributed Systems",
-        "Problem Solving",
-        "Experimentation"
-      ],
-      "top_jd_skills": [
-        "Communication",
-        "Testing",
-        "Data Visualization",
-        "C++",
-        "Distributed Systems",
-        "Problem Solving",
-        "Experimentation"
-      ],
-      "verified_skills": [],
-      "unverified_skills": [
-        "Communication",
-        "Testing",
-        "Data Visualization",
-        "C++",
-        "Distributed Systems",
-        "Problem Solving",
-        "Experimentation"
-      ],
-      "signal_terms": [
-        "distributed systems"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:12:03.857199+00:00"
-    },
-    "b8b8be4686c138bb": {
-      "id": "b8b8be4686c138bb",
-      "company": "SpaceX",
-      "title": "Software Engineer, Beam Planning (Starlink)",
-      "location": "Palo Alto, CA",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8962750002?gh_jid=8962750002",
-      "official_url": "https://new.spacex.com/careers",
-      "posted": "2026-11-25T19:13:35-05:00",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Communication",
-        "Testing",
-        "Data Visualization",
-        "C++",
-        "Distributed Systems",
-        "Problem Solving",
-        "Experimentation"
-      ],
-      "top_jd_skills": [
-        "Communication",
-        "Testing",
-        "Data Visualization",
-        "C++",
-        "Distributed Systems",
-        "Problem Solving",
-        "Experimentation"
-      ],
-      "verified_skills": [],
-      "unverified_skills": [
-        "Communication",
-        "Testing",
-        "Data Visualization",
-        "C++",
-        "Distributed Systems",
-        "Problem Solving",
-        "Experimentation"
-      ],
-      "signal_terms": [
-        "distributed systems"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:12:03.387615+00:00"
-    },
-    "1279a5520174886e": {
-      "id": "1279a5520174886e",
-      "company": "Apple",
-      "title": "AR/VR Software Engineer, Siri and Visual Intelligence - Vision Products Software",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200696384-3956/ar-vr-software-engineer-siri-and-visual-intelligence-vision-products-software?team=MLAI",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Nov 24, 2026",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:12:02.879363+00:00"
-    },
-    "c427443dd2e881cf": {
-      "id": "c427443dd2e881cf",
-      "company": "Stripe",
-      "title": "Software Engineer, Experimental Projects",
-      "location": "New York City",
-      "apply_url": "https://stripe.com/jobs/search?gh_jid=8394936",
-      "official_url": "https://stripe.com/careers/search",
-      "posted": "2026-11-24T11:32:21-05:00",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "ETL/ELT",
-        "Testing",
-        "REST APIs",
-        "Go",
-        "Problem Solving",
-        "Communication"
-      ],
-      "top_jd_skills": [
-        "ETL/ELT",
-        "Testing",
-        "REST APIs",
-        "Go",
-        "Problem Solving",
-        "Communication"
-      ],
-      "verified_skills": [
-        "ETL/ELT",
-        "REST APIs"
-      ],
-      "unverified_skills": [
-        "Testing",
-        "Go",
-        "Problem Solving",
-        "Communication"
-      ],
-      "signal_terms": [
-        "data pipeline",
-        "data pipelines",
-        "api"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:12:00.731921+00:00"
-    },
-    "4073b61806c1e2d2": {
-      "id": "4073b61806c1e2d2",
-      "company": "Twitch",
-      "title": "Data Scientist, Discovery & Recommendations",
-      "location": "San Francisco, CA",
-      "apply_url": "https://job-boards.greenhouse.io/twitch/jobs/8953490002",
-      "official_url": "https://boards.greenhouse.io/twitch",
-      "posted": "2026-11-24T19:35:37-05:00",
-      "profile": "machine-learning",
-      "detected_skills": [
-        "Machine Learning",
-        "Statistics",
-        "Experimentation",
-        "SQL",
-        "Python",
-        "A/B Testing"
-      ],
-      "top_jd_skills": [
-        "Machine Learning",
-        "Statistics",
-        "Experimentation",
-        "SQL",
-        "Python",
-        "A/B Testing"
-      ],
-      "verified_skills": [
-        "Machine Learning",
-        "SQL",
-        "Python"
-      ],
-      "unverified_skills": [
-        "Statistics",
-        "Experimentation",
-        "A/B Testing"
-      ],
-      "signal_terms": [
-        "elt",
-        "streaming",
-        "machine learning",
-        "sql",
-        "python"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:12:00.283368+00:00"
-    },
-    "20f86920ab109318": {
-      "id": "20f86920ab109318",
-      "company": "OpenAI",
-      "title": "Software Engineer, Space Foundations — Search & Databases",
-      "location": "Seattle",
-      "apply_url": "https://jobs.ashbyhq.com/openai/f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-11-24T23:39:23.082+00:00",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:11:59.966847+00:00"
-    },
-    "f353b7d1810882bf": {
-      "id": "f353b7d1810882bf",
-      "company": "OpenAI",
-      "title": "Software Engineer, Space Foundations — Real-Time Systems",
-      "location": "Seattle",
-      "apply_url": "https://jobs.ashbyhq.com/openai/e1823ba3-a94c-410f-b064-217a1d71c866",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-11-24T23:41:30.450+00:00",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:11:59.666350+00:00"
-    },
-    "efc6ca2a8b7fe8cb": {
-      "id": "efc6ca2a8b7fe8cb",
-      "company": "OpenAI",
-      "title": "Software Engineer, Full Stack — ChatGPT Voice",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/0d06daee-298b-4594-a67b-8955d07adb22",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-11-24T22:17:35.604+00:00",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:11:59.347117+00:00"
-    },
-    "4eb5fb8e710d4433": {
-      "id": "4eb5fb8e710d4433",
-      "company": "OpenAI",
-      "title": "Software Engineer, Backend — ChatGPT Voice",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/d22b6934-3bdc-459f-b801-87195d79be8a",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-11-24T22:17:52.252+00:00",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:11:58.956488+00:00"
-    },
-    "2908c09b0ff7f4c7": {
-      "id": "2908c09b0ff7f4c7",
-      "company": "Baseten",
-      "title": "Software Engineer, Core Platform (Agent Infra)",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/baseten/a3f47901-a5e9-40f8-ae6b-8695f3e3528c",
-      "official_url": "https://jobs.ashbyhq.com/baseten",
-      "posted": "2026-11-24T23:03:58.344+00:00",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:11:58.229063+00:00"
-    },
-    "586c28494a1d197f": {
-      "id": "586c28494a1d197f",
-      "company": "Baseten",
-      "title": "Site Reliability / Cloud Platform Engineer (Agent Infra)",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/baseten/cfc186d9-261a-46c6-87a9-fb001edf57e1",
-      "official_url": "https://jobs.ashbyhq.com/baseten",
-      "posted": "2026-11-24T23:07:43.080+00:00",
-      "profile": "cloud-devops",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:11:57.973341+00:00"
-    },
-    "b81431ea4dbb2663": {
-      "id": "b81431ea4dbb2663",
-      "company": "Airwallex",
-      "title": "Software Engineer, AI Tooling",
-      "location": "US - San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/airwallex/bd91b283-8de0-41bd-aba4-8cae281808a7",
-      "official_url": "https://jobs.ashbyhq.com/airwallex",
-      "posted": "2026-11-23T07:29:36.277+00:00",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:11:57.726832+00:00"
-    },
-    "f62cc8ef6fde9bf9": {
-      "id": "f62cc8ef6fde9bf9",
-      "company": "Benchling",
-      "title": "Software Engineer, Intern (Summer 2027)",
-      "location": "San Francisco, CA",
-      "apply_url": "https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099",
-      "official_url": "https://jobs.ashbyhq.com/benchling",
-      "posted": "2026-11-23T14:31:51.957+00:00",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:11:56.769183+00:00"
-    },
-    "2124ce919065234a": {
-      "id": "2124ce919065234a",
-      "company": "Apple",
-      "title": "Software Engineer - Intelligent Platforms",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200696408-0836/software-engineer-intelligent-platforms?team=SFTWR",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Nov 21, 2026",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:11:56.384844+00:00"
-    },
-    "9de814cc642adf3a": {
-      "id": "9de814cc642adf3a",
-      "company": "OpenAI",
-      "title": "Applied AI Engineer, Mid-Market Enterprise",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/1af2996f-046c-466f-bf35-4b13da116af4",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-11-23T22:27:15.762+00:00",
-      "profile": "machine-learning",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:11:54.437803+00:00"
-    },
-    "d0762d8605aa45d2": {
-      "id": "d0762d8605aa45d2",
-      "company": "Decagon",
-      "title": "Software Engineer, Developer Platform",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/decagon/491d67c4-b877-4ddc-895a-496eed6777ed",
-      "official_url": "https://jobs.ashbyhq.com/decagon",
-      "posted": "2026-11-23T22:43:10.288+00:00",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:11:54.129837+00:00"
-    },
-    "012ff07610d19f62": {
-      "id": "012ff07610d19f62",
-      "company": "Decagon",
-      "title": "Software Engineer, Cloud Infrastructure",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/decagon/87d6c46a-365c-4d97-98ca-de7e29b6cf72",
-      "official_url": "https://jobs.ashbyhq.com/decagon",
-      "posted": "2026-11-23T22:42:44.696+00:00",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:11:53.833349+00:00"
-    },
-    "ecd571f1159f3be9": {
-      "id": "ecd571f1159f3be9",
-      "company": "OpenAI",
-      "title": "Applied AI Engineer, Mid-Market Enterprise",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/f568de05-d557-4e70-aa12-256c637c7ef5",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-11-24T02:55:23.623+00:00",
-      "profile": "machine-learning",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:11:53.549153+00:00"
-    },
-    "b2beecda9ffe98ff": {
-      "id": "b2beecda9ffe98ff",
-      "company": "OpenAI",
-      "title": "Research Engineer/Research Scientist-Post Training, Proactivity",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/d1906ab2-b829-4a13-b1f2-f4af97d699fa",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-11-22T17:12:41.400+00:00",
-      "profile": "general-technical",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:11:53.019586+00:00"
-    },
-    "f09a3054a836c560": {
-      "id": "f09a3054a836c560",
-      "company": "OpenAI",
-      "title": "Research Engineer/Research Scientist- Post Training, Model Experience",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/bc85c1a9-0f75-4c3a-807b-6d2bb26c8445",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-11-22T17:14:45.574+00:00",
-      "profile": "general-technical",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:11:52.693463+00:00"
-    },
-    "17cfbd562dd63b55": {
-      "id": "17cfbd562dd63b55",
-      "company": "OpenAI",
-      "title": "Research Engineer / Research Scientist, Post-Training — Collective Alignment (User Signals)",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/ce15d226-65db-43f1-98ec-078e96a3a281",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-11-22T17:08:09.743+00:00",
-      "profile": "general-technical",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:11:52.382526+00:00"
-    },
-    "5dae8be527f7e818": {
-      "id": "5dae8be527f7e818",
-      "company": "OpenAI",
-      "title": "Research Engineer / Research Scientist, Human Flourishing",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/740b5d1b-f63d-49bb-962d-8e2778e925ef",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-11-22T17:19:07.642+00:00",
-      "profile": "general-technical",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:11:52.053504+00:00"
-    },
-    "bc4640226d48a1ee": {
-      "id": "bc4640226d48a1ee",
-      "company": "OpenAI",
-      "title": "Research Engineer / Research Scientist, Health",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/6785d983-8831-46d0-9c81-443f83664948",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-11-22T17:20:10.700+00:00",
-      "profile": "general-technical",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:11:51.724517+00:00"
-    },
-    "107db2e718ae37b2": {
-      "id": "107db2e718ae37b2",
-      "company": "OpenAI",
-      "title": "Research Engineer / Research Scientist - Post Training, Memory",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/ecfe655c-1369-4bcd-aae0-4a3b75fdf61b",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-11-22T17:17:35.967+00:00",
-      "profile": "general-technical",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-11-29T02:11:51.406864+00:00"
     },
     "b980ccaa042e1d65": {
       "id": "b980ccaa042e1d65",
