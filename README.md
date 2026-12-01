@@ -1,6 +1,36 @@
 # 📢 Job Listings for Harsha — November 30, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-11-30 22:10:30 MST
+
+📊 **20 new jobs this batch:**
+- SpaceX: 20 jobs
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **SpaceX** | Palo Alto, CA | Analytics Engineer (X) | [Apply](https://boards.greenhouse.io/spacex/jobs/8946059002?gh_jid=8946059002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=bdd1cf93f3966eea) | [Careers](https://new.spacex.com/careers) | 2026-11-30T15:12:47-05:00 |
+| **SpaceX** | Palo Alto, CA | Human Data Engineer | [Apply](https://boards.greenhouse.io/spacex/jobs/8946162002?gh_jid=8946162002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=6fc33b33bc110644) | [Careers](https://new.spacex.com/careers) | 2026-11-30T19:27:32-05:00 |
+| **SpaceX** | Memphis, TN | Site Reliability Engineer (Hardware) - Memphis | [Apply](https://boards.greenhouse.io/spacex/jobs/8962668002?gh_jid=8962668002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=6ace9309601496e6) | [Careers](https://new.spacex.com/careers) | 2026-11-30T16:03:08-05:00 |
+| **SpaceX** | Bastrop, TX | Site Reliability Engineer, Observability (Starlink) | [Apply](https://boards.greenhouse.io/spacex/jobs/8959038002?gh_jid=8959038002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=23882c03b957625e) | [Careers](https://new.spacex.com/careers) | 2026-11-30T11:01:00-05:00 |
+| **SpaceX** | Hawthorne, CA | Site Reliability Engineer, Observability (Starlink) | [Apply](https://boards.greenhouse.io/spacex/jobs/8959018002?gh_jid=8959018002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=aa36923352d90de5) | [Careers](https://new.spacex.com/careers) | 2026-11-30T11:00:53-05:00 |
+| **SpaceX** | Palo Alto, CA | Site Reliability Engineer, Observability (Starlink) | [Apply](https://boards.greenhouse.io/spacex/jobs/8959035002?gh_jid=8959035002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=2f496e28d114079d) | [Careers](https://new.spacex.com/careers) | 2026-11-30T11:00:57-05:00 |
+| **SpaceX** | Redmond, WA | Site Reliability Engineer, Observability (Starlink) | [Apply](https://boards.greenhouse.io/spacex/jobs/8959037002?gh_jid=8959037002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=7ca535e97fa7be44) | [Careers](https://new.spacex.com/careers) | 2026-11-30T11:00:58-05:00 |
+| **SpaceX** | Palo Alto, CA | Software Engineer, Ads Product | [Apply](https://boards.greenhouse.io/spacex/jobs/8946067002?gh_jid=8946067002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=cf0287b864bea9c0) | [Careers](https://new.spacex.com/careers) | 2026-11-30T16:01:03-05:00 |
+| **SpaceX** | Memphis, TN | Software Engineer, Data Center - Memphis | [Apply](https://boards.greenhouse.io/spacex/jobs/8962670002?gh_jid=8962670002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=cc0cffcecc048653) | [Careers](https://new.spacex.com/careers) | 2026-11-30T15:59:06-05:00 |
+| **SpaceX** | Palo Alto, CA | Software Engineer, Data Engineering (X) | [Apply](https://boards.greenhouse.io/spacex/jobs/8946069002?gh_jid=8946069002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=e29059cc0d1458ea) | [Careers](https://new.spacex.com/careers) | 2026-11-30T15:56:25-05:00 |
+| **SpaceX** | Palo Alto, CA | Software Engineer, Evaluation Infrastructure | [Apply](https://boards.greenhouse.io/spacex/jobs/8946075002?gh_jid=8946075002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=4f08ebd37395afa6) | [Careers](https://new.spacex.com/careers) | 2026-11-30T15:53:58-05:00 |
+| **SpaceX** | Palo Alto, CA | Software Engineer, Linux Kernel | [Apply](https://boards.greenhouse.io/spacex/jobs/8966030002?gh_jid=8966030002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=0420f0629791a886) | [Careers](https://new.spacex.com/careers) | 2026-11-30T15:47:04-05:00 |
+| **SpaceX** | Seattle, WA | Software Engineer, Linux Kernel | [Apply](https://boards.greenhouse.io/spacex/jobs/8946077002?gh_jid=8946077002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=75e9094ae17b6607) | [Careers](https://new.spacex.com/careers) | 2026-11-30T15:47:03-05:00 |
+| **SpaceX** | Palo Alto, CA | Software Engineer, Network Software & Services | [Apply](https://boards.greenhouse.io/spacex/jobs/8946101002?gh_jid=8946101002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=9ab5c48e98fb35ab) | [Careers](https://new.spacex.com/careers) | 2026-11-30T19:18:48-05:00 |
+| **SpaceX** | Memphis, TN | Software Engineer, Network Software & Services | [Apply](https://boards.greenhouse.io/spacex/jobs/8966452002?gh_jid=8966452002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=4f2d34330fe7780c) | [Careers](https://new.spacex.com/careers) | 2026-11-30T23:25:32-05:00 |
+| **SpaceX** | Memphis, TN | Software Engineer, Observability (Supercompute) | [Apply](https://boards.greenhouse.io/spacex/jobs/8962672002?gh_jid=8962672002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=39bf14849e0e8121) | [Careers](https://new.spacex.com/careers) | 2026-11-30T15:28:41-05:00 |
+| **SpaceX** | Palo Alto, CA | Software Engineer, Platform Security | [Apply](https://boards.greenhouse.io/spacex/jobs/8946195002?gh_jid=8946195002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=edca8bfa14bbee13) | [Careers](https://new.spacex.com/careers) | 2026-11-30T16:21:27-05:00 |
+| **SpaceX** | Palo Alto, CA | Software Engineer, Super Intelligence | [Apply](https://boards.greenhouse.io/spacex/jobs/8959567002?gh_jid=8959567002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=0484a96dfcc7645c) | [Careers](https://new.spacex.com/careers) | 2026-11-30T15:25:42-05:00 |
+| **SpaceX** | Redmond, WA | Wireless Software Engineer (Starlink) | [Apply](https://boards.greenhouse.io/spacex/jobs/8966313002?gh_jid=8966313002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=ffaf9bb1b80cc3fd) | [Careers](https://new.spacex.com/careers) | 2026-11-30T19:12:03-05:00 |
+| **SpaceX** | Palo Alto, CA | Wireless Software Engineer (Starlink) | [Apply](https://boards.greenhouse.io/spacex/jobs/8962922002?gh_jid=8962922002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=92fedfa5e9c007eb) | [Careers](https://new.spacex.com/careers) | 2026-11-30T19:12:01-05:00 |
+
+---
+
 ### 🕐 Batch at 2026-11-30 19:24:32 MST
 
 📊 **18 new jobs this batch:**
