@@ -1,6 +1,30 @@
 # 📢 Job Listings for Harsha — December 01, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-01 17:26:12 MST
+
+📊 **11 new jobs this batch:**
+- Apple: 7 jobs
+- Kodiak: 1 job
+- Salesforce: 2 jobs
+- Waymo: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Apple** | N/A | AI Engineer – Algorithm Evaluation & Agentic Systems | [Apply](https://jobs.apple.com/en-us/details/200697269-3956/ai-engineer-algorithm-evaluation-agentic-systems?team=HRDWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=848f8eeb446139db) | [Careers](https://jobs.apple.com/en-us/search) | Dec 01, 2026 |
+| **Apple** | N/A | Software Engineer (Distributed Systems & Reliability), Infrastructure Services | [Apply](https://jobs.apple.com/en-us/details/200695577-0157/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=bbe59cb5404fea13) | [Careers](https://jobs.apple.com/en-us/search) | Dec 01, 2026 |
+| **Apple** | N/A | Software Engineer (Distributed Systems & Reliability), Infrastructure Services | [Apply](https://jobs.apple.com/en-us/details/200695577-0953/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=a14a86afa1b265e1) | [Careers](https://jobs.apple.com/en-us/search) | Dec 01, 2026 |
+| **Apple** | N/A | Software Engineer (Distributed Systems & Reliability), Infrastructure Services | [Apply](https://jobs.apple.com/en-us/details/200695577-0776/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=7d1061da08224a6f) | [Careers](https://jobs.apple.com/en-us/search) | Dec 01, 2026 |
+| **Apple** | N/A | Software Engineer (Distributed Systems & Reliability), Infrastructure Services | [Apply](https://jobs.apple.com/en-us/details/200695577-3337/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=f7ce8882f3f4fbf1) | [Careers](https://jobs.apple.com/en-us/search) | Dec 01, 2026 |
+| **Apple** | N/A | Software Engineer, Apple Ads | [Apply](https://jobs.apple.com/en-us/details/200680232-0157/software-engineer-apple-ads?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=99bd86a08e8e60c6) | [Careers](https://jobs.apple.com/en-us/search) | Dec 01, 2026 |
+| **Apple** | N/A | Software Engineer, Apple Ads | [Apply](https://jobs.apple.com/en-us/details/200680232-0836/software-engineer-apple-ads?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=343e4cd4e83bb9de) | [Careers](https://jobs.apple.com/en-us/search) | Dec 01, 2026 |
+| **Kodiak** | Mountain View, CA | DevOps Engineer - Infrastructure | [Apply](https://job-boards.greenhouse.io/kodiak/jobs/4529841009) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=cb59e6edccc7b90b) | [Careers](https://boards.greenhouse.io/kodiak) | 2026-12-01T18:12:51-05:00 |
+| **Salesforce** | Washington - Bellevue | Software Engineering MTS- Public Cloud | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Washington---Bellevue/Software-Engineering-MTS--Public-Cloud_JR355528) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=c464d7efa106dddd) | [Careers](https://careers.salesforce.com/en/jobs/) | Posted Today |
+| **Salesforce** | California - San Francisco | Software Engineering SMTS | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-SMTS_JR365940) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=1ac7595a44f839f7) | [Careers](https://careers.salesforce.com/en/jobs/) | Posted Today |
+| **Waymo** | Mountain View, California, United States, San Francisco, California, United States | Machine Learning Engineer, DRV, Scenes | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8435392) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=2abd65d23c2a1994) | [Careers](https://boards.greenhouse.io/waymo) | 2026-12-01T17:09:06-05:00 |
+
+---
+
 ### 🕐 Batch at 2026-12-01 14:21:25 MST
 
 📊 **15 new jobs this batch:**
