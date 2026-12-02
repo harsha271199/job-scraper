@@ -1,6 +1,34 @@
 # 📢 Job Listings for Harsha — December 02, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-02 15:06:12 MST
+
+📊 **13 new jobs this batch:**
+- Anthropic: 1 job
+- Apple: 7 jobs
+- Booz Allen Hamilton: 2 jobs
+- OpenAI: 1 job
+- Reddit: 1 job
+- Snap: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Anthropic** | San Francisco, CA | New York City, NY | Seattle, WA | Staff+ Software Engineer, Internal Tooling Platform | [Apply](https://harsha271199.github.io/job-scraper/?job=902a50748fcc8176) | [Careers](https://www.anthropic.com/careers/jobs) | 2026-12-02T14:44:19-05:00 |
+| **Apple** | N/A | Data Scientist - Software Engineering | [Apply](https://jobs.apple.com/en-us/details/200697459-0836/data-scientist-software-engineering?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=0e73ec52ef6f546b) | [Careers](https://jobs.apple.com/en-us/search) | Dec 02, 2026 |
+| **Apple** | N/A | ML Engineer - Creator Studio | [Apply](https://jobs.apple.com/en-us/details/200697458-1435/ml-engineer-creator-studio?team=MLAI) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=5f66d1a7dd4fe02e) | [Careers](https://jobs.apple.com/en-us/search) | Dec 02, 2026 |
+| **Apple** | N/A | ML Engineer - Creator Studio | [Apply](https://jobs.apple.com/en-us/details/200697458-0836/ml-engineer-creator-studio?team=MLAI) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=1ef5a9d351246601) | [Careers](https://jobs.apple.com/en-us/search) | Dec 02, 2026 |
+| **Apple** | N/A | ML Engineer - Creator Studio | [Apply](https://jobs.apple.com/en-us/details/200697458-2926/ml-engineer-creator-studio?team=MLAI) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=cf10c1d6e6938cdc) | [Careers](https://jobs.apple.com/en-us/search) | Dec 02, 2026 |
+| **Apple** | N/A | ML Engineer - Creator Studio | [Apply](https://jobs.apple.com/en-us/details/200697458-3543/ml-engineer-creator-studio?team=MLAI) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=24ee2d788e6b75ba) | [Careers](https://jobs.apple.com/en-us/search) | Dec 02, 2026 |
+| **Apple** | N/A | ML Engineer - Creator Studio | [Apply](https://jobs.apple.com/en-us/details/200697458-3337/ml-engineer-creator-studio?team=MLAI) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=eeedf41b3fa3913f) | [Careers](https://jobs.apple.com/en-us/search) | Dec 02, 2026 |
+| **Apple** | N/A | Systems Software Engineer | [Apply](https://jobs.apple.com/en-us/details/200697244-0836/systems-software-engineer?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=6c5d947fc76198e1) | [Careers](https://jobs.apple.com/en-us/search) | Dec 02, 2026 |
+| **Booz Allen Hamilton** | Dayton, OH | Software Developer, Mid | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Dayton-OH/Software-Developer--Mid_R0254573) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=bca156ea78965c81) | [Careers](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs) | Posted Today |
+| **Booz Allen Hamilton** | Dayton, OH | Software Developer, Mid | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Dayton-OH/Software-Developer--Mid_R0254574) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=22ef796564149f17) | [Careers](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs) | Posted Today |
+| **OpenAI** | San Francisco | Software Engineer, Workload Validation | [Apply](https://jobs.ashbyhq.com/openai/e9cf36bb-7663-4dd7-a3a4-f18628bb4703) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=34624a7fab649756) | [Careers](https://openai.com/careers/search/) | 2026-12-02T17:40:28.989+00:00 |
+| **Reddit** | San Francisco, CA | Machine Learning Engineer | [Apply](https://job-boards.greenhouse.io/reddit/jobs/8433778) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=2544f3e0277078e5) | [Careers](https://redditinc.com/careers) | 2026-12-02T14:39:00-05:00 |
+| **Snap** | Bellevue; Sunnyvale | Software Engineer, ML Infrastructure, Core Inference, Level 3 | [Apply](https://careers.snap.com/job?id=R0047660) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=94dce9370a668f45) | [Careers](https://careers.snap.com/jobs) | N/A |
+
+---
+
 ### 🕐 Batch at 2026-12-02 10:31:04 MST
 
 📊 **11 new jobs this batch:**
