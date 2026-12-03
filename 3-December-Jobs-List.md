@@ -1,6 +1,21 @@
 # 📢 Job Listings for Harsha — December 03, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-03 14:50:43 MST
+
+📊 **4 new jobs this batch:**
+- Apple: 3 jobs
+- Notion: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Apple** | N/A | Machine Learning Engineer — Adaptive Power and Thermal Systems | [Apply](https://jobs.apple.com/en-us/details/200695935-3337/machine-learning-engineer-adaptive-power-and-thermal-systems?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=f5e5b011c7bd926a) | [Careers](https://jobs.apple.com/en-us/search) | Dec 03, 2026 |
+| **Apple** | N/A | Sr Software Engineer, Siri User Experience Metrics and Data | [Apply](https://jobs.apple.com/en-us/details/200697273-0836/sr-software-engineer-siri-user-experience-metrics-and-data?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=78dbe406dc4dd54b) | [Careers](https://jobs.apple.com/en-us/search) | Dec 03, 2026 |
+| **Apple** | N/A | Video Machine Learning Engineer, Audio & Media Technologies | [Apply](https://jobs.apple.com/en-us/details/200653646-3543/video-machine-learning-engineer-audio-media-technologies?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=0c3e2fbbe5fa357e) | [Careers](https://jobs.apple.com/en-us/search) | Dec 03, 2026 |
+| **Notion** | San Francisco, California | Software Engineer, Trust & Safety | [Apply](https://jobs.ashbyhq.com/notion/17338911-9313-4146-90f5-abd9fa5a17b0) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=18025aa4e394b5fe) | [Careers](https://jobs.ashbyhq.com/notion) | 2026-12-03T21:10:21.235+00:00 |
+
+---
+
 ### 🕐 Batch at 2026-12-03 12:36:20 MST
 
 📊 **40 new jobs this batch:**
