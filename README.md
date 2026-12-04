@@ -1,6 +1,36 @@
 # 📢 Job Listings for Harsha — December 04, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-04 12:15:42 MST
+
+📊 **12 new jobs this batch:**
+- Anthropic: 1 job
+- Chime: 1 job
+- Coinbase: 1 job
+- General Motors: 2 jobs
+- Instacart: 1 job
+- Peloton: 1 job
+- Spotify: 2 jobs
+- Twitch: 2 jobs
+- Woven by Toyota: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Anthropic** | San Francisco, CA | New York City, NY | Security Software Engineer, Claude Code | [Apply](https://harsha271199.github.io/job-scraper/?job=30c4f867be32e680) | [Careers](https://www.anthropic.com/careers/jobs) | 2026-12-04T13:13:31-05:00 |
+| **Chime** | San Francisco, CA, USA | Software Engineer | [Apply](https://boards.greenhouse.io/chime/jobs/8944925002?gh_jid=8944925002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=ea60f5dd95d7dee1) | [Careers](https://boards.greenhouse.io/chime) | 2026-12-04T13:49:58-05:00 |
+| **Coinbase** | Remote - USA | Software Engineer | [Apply](https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=b0612a2864f0e80c) | [Careers](https://www.coinbase.com/careers/positions) | 2026-12-04T11:46:04-05:00 |
+| **General Motors** | Warren, Michigan, United States of America | Product Software Engineering Designer - NX & CAD Designer | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/Engineering-Designer_JR-202624033) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=e9d8fb8066f901c8) | [Careers](https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM) | Posted Today |
+| **General Motors** | Sunnyvale, California, United States of America | Software Engineer AV HIL Platform and Services (Early Career) | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=142b5a8e345f9730) | [Careers](https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM) | Posted Today |
+| **Instacart** | Canada - Remote (ON, AB, BC, or NS Only) | Software Engineer II, - Ads | [Apply](https://instacart.careers/job/?gh_jid=8435070) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=70f83b4e7dedee1e) | [Careers](https://boards.greenhouse.io/instacart) | 2026-12-04T12:29:04-05:00 |
+| **Peloton** | New York, New York | Data Scientist | [Apply](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8414013) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=5c71f382e9e07290) | [Careers](https://boards.greenhouse.io/peloton) | 2026-12-04T13:37:02-05:00 |
+| **Spotify** | New York, NY | 2027 Summer Internship, Research Scientist - PhD, Content Platform (New York City) | [Apply](https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=0ab333bb5d52f33f) | [Careers](https://jobs.lever.co/spotify) | 2026-11-30 20:54 |
+| **Spotify** | New York, NY | 2027 Summer Internship, Research Scientist - PhD, Personalization (New York City) | [Apply](https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=affcf73d0c0ecc89) | [Careers](https://jobs.lever.co/spotify) | 2026-11-30 20:53 |
+| **Twitch** | San Francisco, CA | Applied Scientist II, Community | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8971851002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=04b9cda39a5c4e40) | [Careers](https://boards.greenhouse.io/twitch) | 2026-12-04T13:44:00-05:00 |
+| **Twitch** | San Francisco, CA | Software Engineer I, Ads | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8971865002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=4c7a3a40af3b6a8c) | [Careers](https://boards.greenhouse.io/twitch) | 2026-12-04T13:45:32-05:00 |
+| **Woven by Toyota** | Ann Arbor, MI | Fullstack Software Engineer - Data Analytics | [Apply](https://jobs.lever.co/woven-by-toyota/f987c66a-b9bd-4dc4-88d6-f8c8d4192b9f) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=24f960f52a4830f0) | [Careers](https://jobs.lever.co/woven-by-toyota) | 2026-12-04 15:40 |
+
+---
+
 ### 🕐 Batch at 2026-12-04 04:18:11 MST
 
 📊 **1 new jobs this batch:**
