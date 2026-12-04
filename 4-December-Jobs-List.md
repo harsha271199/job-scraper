@@ -1,6 +1,17 @@
 # 📢 Job Listings for Harsha — December 04, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-04 12:55:11 MST
+
+📊 **1 new jobs this batch:**
+- Affirm: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Affirm** | Remote US | Software Engineer I, Backend | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=f6ede2370c429999) | [Careers](https://boards.greenhouse.io/affirm) | 2026-12-04T14:22:46-05:00 |
+
+---
+
 ### 🕐 Batch at 2026-12-04 12:15:42 MST
 
 📊 **12 new jobs this batch:**
