@@ -1,6 +1,17 @@
 # 📢 Job Listings for Harsha — December 04, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-04 04:18:11 MST
+
+📊 **1 new jobs this batch:**
+- Salesforce: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Salesforce** | California - San Francisco | Software Engineering MTS | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-MTS_JR370331) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=1987e5e2388e27a6) | [Careers](https://careers.salesforce.com/en/jobs/) | Posted Yesterday |
+
+---
+
 ### 🕐 Batch at 2026-12-04 03:18:08 MST
 
 📊 **11 new jobs this batch:**
