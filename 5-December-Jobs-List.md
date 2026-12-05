@@ -1,6 +1,19 @@
 # 📢 Job Listings for Harsha — December 05, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-05 04:13:13 MST
+
+📊 **2 new jobs this batch:**
+- Motorola Solutions: 1 job
+- PayPal: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Motorola Solutions** | Chicago, IL, More... | Portfolio Data Analyst | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Chicago-IL/Portfolio-Data-Analyst_R70384) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=c2d4df0777649193) | [Careers](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers) | Posted Yesterday |
+| **PayPal** | Austin, Texas, United States of America | Software Engineer, Backend Python | [Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Austin-Texas-United-States-of-America/Software-Engineer--Backend-Python_R0139311) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=9df962e58d6ca5de) | [Careers](https://paypal.wd1.myworkdayjobs.com/en-US/jobs) | Posted Yesterday |
+
+---
+
 ### 🕐 Batch at 2026-12-05 03:50:54 MST
 
 📊 **2 new jobs this batch:**
