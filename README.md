@@ -1,6 +1,17 @@
 # 📢 Job Listings for Harsha — December 04, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-04 19:41:12 MST
+
+📊 **1 new jobs this batch:**
+- Snap: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Snap** | Los Angeles; San Diego | Software Engineer, Audio, Level 4 | [Apply](https://careers.snap.com/job?id=R0047695) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=5e0427fafe457ab6) | [Careers](https://careers.snap.com/jobs) | N/A |
+
+---
+
 ### 🕐 Batch at 2026-12-04 18:55:33 MST
 
 📊 **10 new jobs this batch:**
