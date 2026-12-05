@@ -1,6 +1,31 @@
 # 📢 Job Listings for Harsha — December 04, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-04 18:55:33 MST
+
+📊 **10 new jobs this batch:**
+- Anthropic: 1 job
+- Apple: 4 jobs
+- Flexport: 1 job
+- OpenAI: 2 jobs
+- SpaceX: 1 job
+- Twilio: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Anthropic** | San Francisco, CA | New York City, NY | Seattle, WA | Research Engineer/Research Scientist, Computer Use | [Apply](https://harsha271199.github.io/job-scraper/?job=fa5f71eb7cad03f8) | [Careers](https://www.anthropic.com/careers/jobs) | 2026-06-30T13:39:33-04:00 |
+| **Apple** | N/A | Incubation Software Engineer - Proactive | [Apply](https://jobs.apple.com/en-us/details/200698026-0836/incubation-software-engineer-proactive?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=e7cf8d22f95ca408) | [Careers](https://jobs.apple.com/en-us/search) | Dec 05, 2026 |
+| **Apple** | N/A | Software Engineer, Apple Services Engineering | [Apply](https://jobs.apple.com/en-us/details/200697977-3577/software-engineer-apple-services-engineering?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=0b5438b608381732) | [Careers](https://jobs.apple.com/en-us/search) | Dec 04, 2026 |
+| **Apple** | N/A | Software Engineer, Apple Services Engineering | [Apply](https://jobs.apple.com/en-us/details/200697977-3337/software-engineer-apple-services-engineering?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=fe8592934050586f) | [Careers](https://jobs.apple.com/en-us/search) | Dec 04, 2026 |
+| **Apple** | N/A | Software Engineer, Applied ML Connected Experiences, Sensing & Connectivity | [Apply](https://jobs.apple.com/en-us/details/200697971-3543/software-engineer-applied-ml-connected-experiences-sensing-connectivity?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=754dbf11fd5ebd93) | [Careers](https://jobs.apple.com/en-us/search) | Dec 05, 2026 |
+| **Flexport** | Bellevue, Washington, United States | Software Engineer II, Warehouse Management Systems | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8448613) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=354a641f7655938f) | [Careers](https://boards.greenhouse.io/flexport) | 2026-12-04T18:31:21-05:00 |
+| **OpenAI** | San Francisco | Data Scientist, Experimentation Partnerships | [Apply](https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=b8d04da139cc8ca3) | [Careers](https://openai.com/careers/search/) | 2026-12-04T22:39:17.430+00:00 |
+| **OpenAI** | San Francisco | Software Engineer, Safety Data Flywheel | [Apply](https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=b683c6ac4891d849) | [Careers](https://openai.com/careers/search/) | 2026-12-04T23:03:52.380+00:00 |
+| **SpaceX** | Redmond, WA | Site Reliability Engineer (Silicon Engineering) | [Apply](https://boards.greenhouse.io/spacex/jobs/8973113002?gh_jid=8973113002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=b6a6b7de5ccf3eb4) | [Careers](https://new.spacex.com/careers) | 2026-12-04T16:20:27-05:00 |
+| **Twilio** | Remote - US | Developer Software Engineer, P2 | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8266975) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=771069170e312e8d) | [Careers](https://jobs.twilio.com/) | 2026-10-09T12:16:24-04:00 |
+
+---
+
 ### 🕐 Batch at 2026-12-04 12:55:11 MST
 
 📊 **1 new jobs this batch:**
