@@ -1,6 +1,66 @@
 {
   "version": 1,
   "jobs": {
+    "14b3239d6b42a8bb": {
+      "id": "14b3239d6b42a8bb",
+      "company": "Booz Allen Hamilton",
+      "title": "Platform DevOps Engineer",
+      "location": "San Diego, CA",
+      "apply_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/San-Diego-CA/Platform-DevOps-Engineer_R0254524",
+      "official_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs",
+      "posted": "Posted 2 Days Ago",
+      "profile": "cloud-devops",
+      "detected_skills": [
+        "Docker",
+        "TypeScript",
+        "Kubernetes",
+        "Collaboration",
+        "Cloud Computing",
+        "Testing",
+        "Monitoring",
+        "AWS",
+        "GitLab",
+        "Microsoft Azure",
+        "CI/CD",
+        "Python"
+      ],
+      "top_jd_skills": [
+        "Docker",
+        "TypeScript",
+        "Kubernetes",
+        "Collaboration",
+        "Cloud Computing",
+        "Testing",
+        "Monitoring",
+        "AWS",
+        "GitLab",
+        "Microsoft Azure"
+      ],
+      "verified_skills": [
+        "Docker",
+        "Kubernetes",
+        "AWS",
+        "Microsoft Azure",
+        "CI/CD",
+        "Python"
+      ],
+      "unverified_skills": [
+        "TypeScript",
+        "Collaboration",
+        "Cloud Computing",
+        "Testing",
+        "Monitoring",
+        "GitLab"
+      ],
+      "signal_terms": [
+        "cloud",
+        "monitoring",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-06T10:32:09.596869+00:00"
+    },
     "e43ee975219b48dd": {
       "id": "e43ee975219b48dd",
       "company": "Apple",
@@ -19,7 +79,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:33:01.591903+00:00"
+      "captured_at": "2026-12-06T10:32:09.086635+00:00"
     },
     "9df962e58d6ca5de": {
       "id": "9df962e58d6ca5de",
@@ -31,21 +91,54 @@
       "posted": "Posted Yesterday",
       "profile": "software-engineering",
       "detected_skills": [
-        "Python"
+        "Python",
+        "Git",
+        "Collaboration",
+        "SQL",
+        "NoSQL",
+        "Testing",
+        "Distributed Systems",
+        "Cloud Computing",
+        "AWS",
+        "Google Cloud Platform",
+        "Microsoft Azure"
       ],
       "top_jd_skills": [
-        "Python"
+        "Python",
+        "Git",
+        "Collaboration",
+        "SQL",
+        "NoSQL",
+        "Testing",
+        "Distributed Systems",
+        "Cloud Computing",
+        "AWS",
+        "Google Cloud Platform"
       ],
       "verified_skills": [
-        "Python"
+        "Python",
+        "Git",
+        "SQL",
+        "AWS",
+        "Microsoft Azure"
       ],
-      "unverified_skills": [],
+      "unverified_skills": [
+        "Collaboration",
+        "NoSQL",
+        "Testing",
+        "Distributed Systems",
+        "Cloud Computing",
+        "Google Cloud Platform"
+      ],
       "signal_terms": [
+        "distributed systems",
+        "cloud",
+        "sql",
         "python"
       ],
-      "signal_source": "title-only",
+      "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:58.328365+00:00"
+      "captured_at": "2026-12-06T10:32:06.934491+00:00"
     },
     "c2d4df0777649193": {
       "id": "c2d4df0777649193",
@@ -63,7 +156,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:58.273965+00:00"
+      "captured_at": "2026-12-06T10:32:06.463401+00:00"
     },
     "ba674f253d4166e0": {
       "id": "ba674f253d4166e0",
@@ -101,7 +194,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:58.210003+00:00"
+      "captured_at": "2026-12-06T10:32:06.366026+00:00"
     },
     "e27e3f3945d3a146": {
       "id": "e27e3f3945d3a146",
@@ -142,7 +235,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:58.100914+00:00"
+      "captured_at": "2026-12-06T10:32:06.200342+00:00"
     },
     "76340d1782767a00": {
       "id": "76340d1782767a00",
@@ -185,7 +278,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:56.765377+00:00"
+      "captured_at": "2026-12-06T10:32:06.067803+00:00"
     },
     "085b7ce2cb159e1d": {
       "id": "085b7ce2cb159e1d",
@@ -211,7 +304,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:56.530373+00:00"
+      "captured_at": "2026-12-06T10:32:05.677300+00:00"
     },
     "0776e5088fcb5c37": {
       "id": "0776e5088fcb5c37",
@@ -229,7 +322,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:54.728161+00:00"
+      "captured_at": "2026-12-06T10:32:03.291445+00:00"
     },
     "22ac3772a2cb11cc": {
       "id": "22ac3772a2cb11cc",
@@ -249,7 +342,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:54.509139+00:00"
+      "captured_at": "2026-12-06T10:32:03.170806+00:00"
     },
     "788f0b9a4292a188": {
       "id": "788f0b9a4292a188",
@@ -276,7 +369,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:51.813095+00:00"
+      "captured_at": "2026-12-06T10:32:01.453094+00:00"
     },
     "cee198320b91bb44": {
       "id": "cee198320b91bb44",
@@ -303,7 +396,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:48.011379+00:00"
+      "captured_at": "2026-12-06T10:31:58.639105+00:00"
     },
     "f3d362e20a63d24e": {
       "id": "f3d362e20a63d24e",
@@ -330,7 +423,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:43.646275+00:00"
+      "captured_at": "2026-12-06T10:31:56.619155+00:00"
     },
     "feea6ba2168cdb9f": {
       "id": "feea6ba2168cdb9f",
@@ -357,7 +450,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:38.600323+00:00"
+      "captured_at": "2026-12-06T10:31:54.664164+00:00"
     },
     "5707ee58a03d680d": {
       "id": "5707ee58a03d680d",
@@ -377,7 +470,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:35.042711+00:00"
+      "captured_at": "2026-12-06T10:31:52.688176+00:00"
     },
     "4c7a3a40af3b6a8c": {
       "id": "4c7a3a40af3b6a8c",
@@ -422,7 +515,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:32.774355+00:00"
+      "captured_at": "2026-12-06T10:31:51.450820+00:00"
     },
     "affcf73d0c0ecc89": {
       "id": "affcf73d0c0ecc89",
@@ -468,7 +561,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:32.588054+00:00"
+      "captured_at": "2026-12-06T10:31:51.231165+00:00"
     },
     "0ab333bb5d52f33f": {
       "id": "0ab333bb5d52f33f",
@@ -514,7 +607,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:32.364045+00:00"
+      "captured_at": "2026-12-06T10:31:51.041887+00:00"
     },
     "70f83b4e7dedee1e": {
       "id": "70f83b4e7dedee1e",
@@ -535,7 +628,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:28.000733+00:00"
+      "captured_at": "2026-12-06T10:31:50.894001+00:00"
     },
     "142b5a8e345f9730": {
       "id": "142b5a8e345f9730",
@@ -553,7 +646,57 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:27.717667+00:00"
+      "captured_at": "2026-12-06T10:31:50.515392+00:00"
+    },
+    "e9d8fb8066f901c8": {
+      "id": "e9d8fb8066f901c8",
+      "company": "General Motors",
+      "title": "Product Software Engineering Designer - NX & CAD Designer",
+      "location": "Warren, Michigan, United States of America",
+      "apply_url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/Engineering-Designer_JR-202624033",
+      "official_url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM",
+      "posted": "Posted Today",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Testing",
+        "Git",
+        "Communication",
+        "C#",
+        "GitHub",
+        "Data Quality",
+        "Problem Solving",
+        "Stakeholder Management"
+      ],
+      "top_jd_skills": [
+        "Testing",
+        "Git",
+        "Communication",
+        "C#",
+        "GitHub",
+        "Data Quality",
+        "Problem Solving",
+        "Stakeholder Management"
+      ],
+      "verified_skills": [
+        "Git",
+        "GitHub",
+        "Data Quality"
+      ],
+      "unverified_skills": [
+        "Testing",
+        "Communication",
+        "C#",
+        "Problem Solving",
+        "Stakeholder Management"
+      ],
+      "signal_terms": [
+        "elt",
+        "api",
+        "data quality"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-06T10:31:50.435590+00:00"
     },
     "b0612a2864f0e80c": {
       "id": "b0612a2864f0e80c",
@@ -600,7 +743,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:27.221418+00:00"
+      "captured_at": "2026-12-06T10:31:50.064121+00:00"
     },
     "ea60f5dd95d7dee1": {
       "id": "ea60f5dd95d7dee1",
@@ -644,7 +787,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:26.850522+00:00"
+      "captured_at": "2026-12-06T10:31:49.816894+00:00"
     },
     "771069170e312e8d": {
       "id": "771069170e312e8d",
@@ -674,7 +817,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:26.615513+00:00"
+      "captured_at": "2026-12-06T10:31:49.528608+00:00"
     },
     "b683c6ac4891d849": {
       "id": "b683c6ac4891d849",
@@ -692,7 +835,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:26.403146+00:00"
+      "captured_at": "2026-12-06T10:31:49.276449+00:00"
     },
     "b8d04da139cc8ca3": {
       "id": "b8d04da139cc8ca3",
@@ -716,7 +859,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:26.147791+00:00"
+      "captured_at": "2026-12-06T10:31:48.950610+00:00"
     },
     "354a641f7655938f": {
       "id": "354a641f7655938f",
@@ -770,7 +913,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:25.907324+00:00"
+      "captured_at": "2026-12-06T10:31:48.614140+00:00"
     },
     "754dbf11fd5ebd93": {
       "id": "754dbf11fd5ebd93",
@@ -796,7 +939,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:25.684511+00:00"
+      "captured_at": "2026-12-06T10:31:48.384524+00:00"
     },
     "fe8592934050586f": {
       "id": "fe8592934050586f",
@@ -816,7 +959,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:22.884825+00:00"
+      "captured_at": "2026-12-06T10:31:46.863723+00:00"
     },
     "0b5438b608381732": {
       "id": "0b5438b608381732",
@@ -836,7 +979,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:19.364089+00:00"
+      "captured_at": "2026-12-06T10:31:45.366363+00:00"
     },
     "e7cf8d22f95ca408": {
       "id": "e7cf8d22f95ca408",
@@ -856,7 +999,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:15.481076+00:00"
+      "captured_at": "2026-12-06T10:31:43.846346+00:00"
     },
     "5e0427fafe457ab6": {
       "id": "5e0427fafe457ab6",
@@ -901,7 +1044,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:12.280655+00:00"
+      "captured_at": "2026-12-06T10:31:42.497478+00:00"
     },
     "f3d1a8da54fe14fb": {
       "id": "f3d1a8da54fe14fb",
@@ -938,7 +1081,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:12.134191+00:00"
+      "captured_at": "2026-12-06T10:31:42.107957+00:00"
     },
     "276c7358763bcea5": {
       "id": "276c7358763bcea5",
@@ -962,7 +1105,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:11.906391+00:00"
+      "captured_at": "2026-12-06T10:31:41.913596+00:00"
     },
     "91d4ec9ef8b6e012": {
       "id": "91d4ec9ef8b6e012",
@@ -980,7 +1123,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:11.517201+00:00"
+      "captured_at": "2026-12-06T10:31:41.393707+00:00"
     },
     "6e8473d17571cf33": {
       "id": "6e8473d17571cf33",
@@ -1010,7 +1153,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:11.294556+00:00"
+      "captured_at": "2026-12-06T10:31:41.052613+00:00"
     },
     "e8010c1570b59cd5": {
       "id": "e8010c1570b59cd5",
@@ -1028,7 +1171,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:11.114013+00:00"
+      "captured_at": "2026-12-06T10:31:40.706728+00:00"
     },
     "68b0647b687e90dc": {
       "id": "68b0647b687e90dc",
@@ -1046,7 +1189,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:11.039670+00:00"
+      "captured_at": "2026-12-06T10:31:40.632702+00:00"
     },
     "8eb75eea75c310db": {
       "id": "8eb75eea75c310db",
@@ -1064,7 +1207,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:10.859557+00:00"
+      "captured_at": "2026-12-06T10:31:40.308480+00:00"
     },
     "961926254a4d37d3": {
       "id": "961926254a4d37d3",
@@ -1112,7 +1255,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:10.678886+00:00"
+      "captured_at": "2026-12-06T10:31:39.753067+00:00"
     },
     "72db514ce92d6d51": {
       "id": "72db514ce92d6d51",
@@ -1130,7 +1273,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:10.444775+00:00"
+      "captured_at": "2026-12-06T10:31:39.504111+00:00"
     },
     "3735e38f3e6e72a6": {
       "id": "3735e38f3e6e72a6",
@@ -1150,7 +1293,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:09.710411+00:00"
+      "captured_at": "2026-12-06T10:31:39.272131+00:00"
     },
     "bcf013b817fe0a78": {
       "id": "bcf013b817fe0a78",
@@ -1181,7 +1324,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:07.300115+00:00"
+      "captured_at": "2026-12-06T10:31:38.272299+00:00"
     },
     "92fedfa5e9c007eb": {
       "id": "92fedfa5e9c007eb",
@@ -1217,7 +1360,7 @@
       "signal_terms": [],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:05.273848+00:00"
+      "captured_at": "2026-12-06T10:31:36.898755+00:00"
     },
     "ffaf9bb1b80cc3fd": {
       "id": "ffaf9bb1b80cc3fd",
@@ -1253,7 +1396,7 @@
       "signal_terms": [],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:05.030478+00:00"
+      "captured_at": "2026-12-06T10:31:36.559227+00:00"
     },
     "0484a96dfcc7645c": {
       "id": "0484a96dfcc7645c",
@@ -1287,7 +1430,7 @@
       "signal_terms": [],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:04.803303+00:00"
+      "captured_at": "2026-12-06T10:31:36.194859+00:00"
     },
     "edca8bfa14bbee13": {
       "id": "edca8bfa14bbee13",
@@ -1336,7 +1479,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:04.536539+00:00"
+      "captured_at": "2026-12-06T10:31:35.892488+00:00"
     },
     "4f2d34330fe7780c": {
       "id": "4f2d34330fe7780c",
@@ -1371,7 +1514,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:04.277043+00:00"
+      "captured_at": "2026-12-06T10:31:35.536048+00:00"
     },
     "9ab5c48e98fb35ab": {
       "id": "9ab5c48e98fb35ab",
@@ -1406,7 +1549,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:03.982334+00:00"
+      "captured_at": "2026-12-06T10:31:35.254795+00:00"
     },
     "75e9094ae17b6607": {
       "id": "75e9094ae17b6607",
@@ -1444,7 +1587,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:03.718591+00:00"
+      "captured_at": "2026-12-06T10:31:34.955411+00:00"
     },
     "0420f0629791a886": {
       "id": "0420f0629791a886",
@@ -1482,7 +1625,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:03.358607+00:00"
+      "captured_at": "2026-12-06T10:31:34.630813+00:00"
     },
     "4f08ebd37395afa6": {
       "id": "4f08ebd37395afa6",
@@ -1523,7 +1666,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:03.120647+00:00"
+      "captured_at": "2026-12-06T10:31:34.299531+00:00"
     },
     "6fc33b33bc110644": {
       "id": "6fc33b33bc110644",
@@ -1568,7 +1711,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:02.604320+00:00"
+      "captured_at": "2026-12-06T10:31:33.558780+00:00"
     },
     "75704cac8c933ccf": {
       "id": "75704cac8c933ccf",
@@ -1604,7 +1747,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:02.338168+00:00"
+      "captured_at": "2026-12-06T10:31:33.196757+00:00"
     },
     "7382e33bf9d69508": {
       "id": "7382e33bf9d69508",
@@ -1631,7 +1774,7 @@
       "signal_terms": [],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:01.991635+00:00"
+      "captured_at": "2026-12-06T10:31:31.292311+00:00"
     },
     "638eba7095b215ff": {
       "id": "638eba7095b215ff",
@@ -1658,7 +1801,7 @@
       "signal_terms": [],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:01.743546+00:00"
+      "captured_at": "2026-12-06T10:31:30.978180+00:00"
     },
     "e1f58b2fdad972cc": {
       "id": "e1f58b2fdad972cc",
@@ -1685,7 +1828,7 @@
       "signal_terms": [],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:01.463791+00:00"
+      "captured_at": "2026-12-06T10:31:30.706514+00:00"
     },
     "25a2a8acb3a1c3b0": {
       "id": "25a2a8acb3a1c3b0",
@@ -1712,7 +1855,7 @@
       "signal_terms": [],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:01.178779+00:00"
+      "captured_at": "2026-12-06T10:31:30.343051+00:00"
     },
     "16672ec37c7b1645": {
       "id": "16672ec37c7b1645",
@@ -1739,7 +1882,7 @@
       "signal_terms": [],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:00.928719+00:00"
+      "captured_at": "2026-12-06T10:31:29.997063+00:00"
     },
     "7f224115ce9ca88d": {
       "id": "7f224115ce9ca88d",
@@ -1773,7 +1916,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:00.689028+00:00"
+      "captured_at": "2026-12-06T10:31:29.619237+00:00"
     },
     "7824af32d576b8ba": {
       "id": "7824af32d576b8ba",
@@ -1799,7 +1942,7 @@
       ],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:00.495874+00:00"
+      "captured_at": "2026-12-06T10:31:29.383465+00:00"
     },
     "3bd68ec1bd738880": {
       "id": "3bd68ec1bd738880",
@@ -1825,7 +1968,7 @@
       ],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:00.450428+00:00"
+      "captured_at": "2026-12-06T10:31:29.317374+00:00"
     },
     "727564de004adc55": {
       "id": "727564de004adc55",
@@ -1851,7 +1994,7 @@
       ],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:00.400049+00:00"
+      "captured_at": "2026-12-06T10:31:29.253343+00:00"
     },
     "2eda897bdddfd948": {
       "id": "2eda897bdddfd948",
@@ -1877,7 +2020,7 @@
       ],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:32:00.340470+00:00"
+      "captured_at": "2026-12-06T10:31:29.181766+00:00"
     },
     "127552318c57cf3d": {
       "id": "127552318c57cf3d",
@@ -1903,7 +2046,7 @@
       ],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:59.750911+00:00"
+      "captured_at": "2026-12-06T10:31:28.909682+00:00"
     },
     "1a95f044ab0b1a10": {
       "id": "1a95f044ab0b1a10",
@@ -1923,7 +2066,7 @@
       ],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:59.700925+00:00"
+      "captured_at": "2026-12-06T10:31:28.831728+00:00"
     },
     "7b667c521ae9b915": {
       "id": "7b667c521ae9b915",
@@ -1941,7 +2084,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:59.409479+00:00"
+      "captured_at": "2026-12-06T10:31:28.481411+00:00"
     },
     "8891aa9c894df4d7": {
       "id": "8891aa9c894df4d7",
@@ -1959,7 +2102,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:59.160944+00:00"
+      "captured_at": "2026-12-06T10:31:28.069835+00:00"
     },
     "34a5d507484759a2": {
       "id": "34a5d507484759a2",
@@ -1977,7 +2120,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:58.912392+00:00"
+      "captured_at": "2026-12-06T10:31:27.712937+00:00"
     },
     "7083d2866697be1e": {
       "id": "7083d2866697be1e",
@@ -1995,7 +2138,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:58.866698+00:00"
+      "captured_at": "2026-12-06T10:31:27.645647+00:00"
     },
     "d590bf6aab4b35d1": {
       "id": "d590bf6aab4b35d1",
@@ -2016,7 +2159,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:58.715787+00:00"
+      "captured_at": "2026-12-06T10:31:27.486329+00:00"
     },
     "c14cfbe2b762a6be": {
       "id": "c14cfbe2b762a6be",
@@ -2034,7 +2177,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:58.328520+00:00"
+      "captured_at": "2026-12-06T10:31:27.060984+00:00"
     },
     "74f9b02971b4bc7c": {
       "id": "74f9b02971b4bc7c",
@@ -2086,7 +2229,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:58.188684+00:00"
+      "captured_at": "2026-12-06T10:31:26.793296+00:00"
     },
     "e4bd5558607c73a8": {
       "id": "e4bd5558607c73a8",
@@ -2128,7 +2271,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:57.958334+00:00"
+      "captured_at": "2026-12-06T10:31:26.486619+00:00"
     },
     "a342d6f9efdaaa7b": {
       "id": "a342d6f9efdaaa7b",
@@ -2148,7 +2291,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:57.777145+00:00"
+      "captured_at": "2026-12-06T10:31:26.213717+00:00"
     },
     "4c3bd14db3aa75f6": {
       "id": "4c3bd14db3aa75f6",
@@ -2174,7 +2317,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:55.143581+00:00"
+      "captured_at": "2026-12-06T10:31:24.685938+00:00"
     },
     "5b9544ef26b2e313": {
       "id": "5b9544ef26b2e313",
@@ -2194,7 +2337,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:52.214594+00:00"
+      "captured_at": "2026-12-06T10:31:23.283594+00:00"
     },
     "64bc93d9e44a15df": {
       "id": "64bc93d9e44a15df",
@@ -2214,7 +2357,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:50.094735+00:00"
+      "captured_at": "2026-12-06T10:31:21.682871+00:00"
     },
     "9b1de22d1328c141": {
       "id": "9b1de22d1328c141",
@@ -2246,7 +2389,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:47.448741+00:00"
+      "captured_at": "2026-12-06T10:31:20.362055+00:00"
     },
     "3980f12e8eb3c7c9": {
       "id": "3980f12e8eb3c7c9",
@@ -2266,7 +2409,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:45.095495+00:00"
+      "captured_at": "2026-12-06T10:31:18.903354+00:00"
     },
     "dda30a4356151831": {
       "id": "dda30a4356151831",
@@ -2286,7 +2429,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:41.912800+00:00"
+      "captured_at": "2026-12-06T10:31:17.540681+00:00"
     },
     "18025aa4e394b5fe": {
       "id": "18025aa4e394b5fe",
@@ -2304,7 +2447,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:39.648356+00:00"
+      "captured_at": "2026-12-06T10:31:16.119149+00:00"
     },
     "0c3e2fbbe5fa357e": {
       "id": "0c3e2fbbe5fa357e",
@@ -2331,7 +2474,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:39.624667+00:00"
+      "captured_at": "2026-12-06T10:31:15.997888+00:00"
     },
     "78dbe406dc4dd54b": {
       "id": "78dbe406dc4dd54b",
@@ -2351,7 +2494,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:37.010984+00:00"
+      "captured_at": "2026-12-06T10:31:14.618791+00:00"
     },
     "f5e5b011c7bd926a": {
       "id": "f5e5b011c7bd926a",
@@ -2378,7 +2521,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:34.253870+00:00"
+      "captured_at": "2026-12-06T10:31:13.241869+00:00"
     },
     "713011014ccbec92": {
       "id": "713011014ccbec92",
@@ -2434,7 +2577,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:32.474582+00:00"
+      "captured_at": "2026-12-06T10:31:11.803974+00:00"
     },
     "d71c04126e45af05": {
       "id": "d71c04126e45af05",
@@ -2473,7 +2616,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:32.194629+00:00"
+      "captured_at": "2026-12-06T10:31:11.476011+00:00"
     },
     "e668a8ba3635caa3": {
       "id": "e668a8ba3635caa3",
@@ -2499,7 +2642,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:31.938552+00:00"
+      "captured_at": "2026-12-06T10:31:11.056063+00:00"
     },
     "c8eb73d8501313ed": {
       "id": "c8eb73d8501313ed",
@@ -2519,7 +2662,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:29.421656+00:00"
+      "captured_at": "2026-12-06T10:31:09.805169+00:00"
     },
     "6baf9713fb2e9138": {
       "id": "6baf9713fb2e9138",
@@ -2539,7 +2682,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:26.329573+00:00"
+      "captured_at": "2026-12-06T10:31:07.448939+00:00"
     },
     "7489114ba4db70a8": {
       "id": "7489114ba4db70a8",
@@ -2559,7 +2702,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:21.471438+00:00"
+      "captured_at": "2026-12-06T10:31:05.534274+00:00"
     },
     "4d14b9c3777b6932": {
       "id": "4d14b9c3777b6932",
@@ -2579,7 +2722,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:16.388467+00:00"
+      "captured_at": "2026-12-06T10:31:02.680247+00:00"
     },
     "51c8245def53ab26": {
       "id": "51c8245def53ab26",
@@ -2599,7 +2742,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:12.957207+00:00"
+      "captured_at": "2026-12-06T10:30:59.919537+00:00"
     },
     "e9e2e7e178dfc0d9": {
       "id": "e9e2e7e178dfc0d9",
@@ -2645,7 +2788,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:09.987369+00:00"
+      "captured_at": "2026-12-06T10:30:57.796721+00:00"
     },
     "34624a7fab649756": {
       "id": "34624a7fab649756",
@@ -2663,7 +2806,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:09.801993+00:00"
+      "captured_at": "2026-12-06T10:30:57.600810+00:00"
     },
     "22ef796564149f17": {
       "id": "22ef796564149f17",
@@ -2681,7 +2824,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:09.590035+00:00"
+      "captured_at": "2026-12-06T10:30:57.257255+00:00"
     },
     "6c5d947fc76198e1": {
       "id": "6c5d947fc76198e1",
@@ -2701,7 +2844,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:09.533744+00:00"
+      "captured_at": "2026-12-06T10:30:57.186121+00:00"
     },
     "eeedf41b3fa3913f": {
       "id": "eeedf41b3fa3913f",
@@ -2727,7 +2870,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:07.352917+00:00"
+      "captured_at": "2026-12-06T10:30:55.661242+00:00"
     },
     "24ee2d788e6b75ba": {
       "id": "24ee2d788e6b75ba",
@@ -2753,7 +2896,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:04.455136+00:00"
+      "captured_at": "2026-12-06T10:30:49.206877+00:00"
     },
     "cf10c1d6e6938cdc": {
       "id": "cf10c1d6e6938cdc",
@@ -2779,7 +2922,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:31:01.048495+00:00"
+      "captured_at": "2026-12-06T10:30:45.884253+00:00"
     },
     "1ef5a9d351246601": {
       "id": "1ef5a9d351246601",
@@ -2805,7 +2948,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:30:57.754311+00:00"
+      "captured_at": "2026-12-06T10:30:43.181572+00:00"
     },
     "5f66d1a7dd4fe02e": {
       "id": "5f66d1a7dd4fe02e",
@@ -2831,7 +2974,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:30:53.757874+00:00"
+      "captured_at": "2026-12-06T10:30:40.901827+00:00"
     },
     "0e73ec52ef6f546b": {
       "id": "0e73ec52ef6f546b",
@@ -2851,7 +2994,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:30:50.957860+00:00"
+      "captured_at": "2026-12-06T10:30:38.694913+00:00"
     },
     "4389423fe457ee74": {
       "id": "4389423fe457ee74",
@@ -2894,7 +3037,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:30:48.595036+00:00"
+      "captured_at": "2026-12-06T10:30:37.286470+00:00"
     },
     "708d61a465a15970": {
       "id": "708d61a465a15970",
@@ -2929,7 +3072,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:30:48.359238+00:00"
+      "captured_at": "2026-12-06T10:30:36.918392+00:00"
     },
     "0aa6a1d0d803b5ad": {
       "id": "0aa6a1d0d803b5ad",
@@ -2947,7 +3090,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:30:48.113263+00:00"
+      "captured_at": "2026-12-06T10:30:36.558169+00:00"
     },
     "e16e35234b59af01": {
       "id": "e16e35234b59af01",
@@ -2981,7 +3124,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:30:47.965666+00:00"
+      "captured_at": "2026-12-06T10:30:36.298730+00:00"
     },
     "ff231e74d0142b9a": {
       "id": "ff231e74d0142b9a",
@@ -3034,7 +3177,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:30:47.770228+00:00"
+      "captured_at": "2026-12-06T10:30:35.927464+00:00"
     },
     "3c81504987f1468e": {
       "id": "3c81504987f1468e",
@@ -3054,7 +3197,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:30:47.574008+00:00"
+      "captured_at": "2026-12-06T10:30:35.609199+00:00"
     },
     "52f47f12b0de6c34": {
       "id": "52f47f12b0de6c34",
@@ -3081,7 +3224,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:30:45.267270+00:00"
+      "captured_at": "2026-12-06T10:30:34.151726+00:00"
     },
     "a50e36d597588ded": {
       "id": "a50e36d597588ded",
@@ -3101,7 +3244,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:30:42.654061+00:00"
+      "captured_at": "2026-12-06T10:30:32.510613+00:00"
     },
     "009fd93661bc1738": {
       "id": "009fd93661bc1738",
@@ -3121,7 +3264,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:30:40.247116+00:00"
+      "captured_at": "2026-12-06T10:30:30.724831+00:00"
     },
     "41f1d3e993f7615b": {
       "id": "41f1d3e993f7615b",
@@ -3148,7 +3291,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:30:35.626946+00:00"
+      "captured_at": "2026-12-06T10:30:29.206737+00:00"
     },
     "1bf6306749eeb206": {
       "id": "1bf6306749eeb206",
@@ -3168,7 +3311,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:30:33.180770+00:00"
+      "captured_at": "2026-12-06T10:30:27.784200+00:00"
     },
     "2abd65d23c2a1994": {
       "id": "2abd65d23c2a1994",
@@ -3218,7 +3361,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:30:30.518176+00:00"
+      "captured_at": "2026-12-06T10:30:26.210319+00:00"
     },
     "343e4cd4e83bb9de": {
       "id": "343e4cd4e83bb9de",
@@ -3238,7 +3381,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:30:29.929105+00:00"
+      "captured_at": "2026-12-06T10:30:25.046454+00:00"
     },
     "99bd86a08e8e60c6": {
       "id": "99bd86a08e8e60c6",
@@ -3258,7 +3401,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:30:26.549479+00:00"
+      "captured_at": "2026-12-06T10:30:23.147043+00:00"
     },
     "f7ce8882f3f4fbf1": {
       "id": "f7ce8882f3f4fbf1",
@@ -3285,7 +3428,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:30:24.466267+00:00"
+      "captured_at": "2026-12-06T10:30:21.535494+00:00"
     },
     "7d1061da08224a6f": {
       "id": "7d1061da08224a6f",
@@ -3312,7 +3455,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:30:22.442882+00:00"
+      "captured_at": "2026-12-06T10:30:19.973198+00:00"
     },
     "a14a86afa1b265e1": {
       "id": "a14a86afa1b265e1",
@@ -3339,7 +3482,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:30:20.067508+00:00"
+      "captured_at": "2026-12-06T10:30:18.622749+00:00"
     },
     "bbe59cb5404fea13": {
       "id": "bbe59cb5404fea13",
@@ -3366,7 +3509,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:30:18.262190+00:00"
+      "captured_at": "2026-12-06T10:30:17.136676+00:00"
     },
     "848f8eeb446139db": {
       "id": "848f8eeb446139db",
@@ -3386,7 +3529,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-06T09:30:16.460869+00:00"
+      "captured_at": "2026-12-06T10:30:15.683879+00:00"
     },
     "bca156ea78965c81": {
       "id": "bca156ea78965c81",
@@ -3787,56 +3930,6 @@
       "signal_source": "job-page",
       "jd_skill_version": 4,
       "captured_at": "2026-12-05T11:14:34.476772+00:00"
-    },
-    "e9d8fb8066f901c8": {
-      "id": "e9d8fb8066f901c8",
-      "company": "General Motors",
-      "title": "Product Software Engineering Designer - NX & CAD Designer",
-      "location": "Warren, Michigan, United States of America",
-      "apply_url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/Engineering-Designer_JR-202624033",
-      "official_url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM",
-      "posted": "Posted Today",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Testing",
-        "Git",
-        "Communication",
-        "C#",
-        "GitHub",
-        "Data Quality",
-        "Problem Solving",
-        "Stakeholder Management"
-      ],
-      "top_jd_skills": [
-        "Testing",
-        "Git",
-        "Communication",
-        "C#",
-        "GitHub",
-        "Data Quality",
-        "Problem Solving",
-        "Stakeholder Management"
-      ],
-      "verified_skills": [
-        "Git",
-        "GitHub",
-        "Data Quality"
-      ],
-      "unverified_skills": [
-        "Testing",
-        "Communication",
-        "C#",
-        "Problem Solving",
-        "Stakeholder Management"
-      ],
-      "signal_terms": [
-        "elt",
-        "api",
-        "data quality"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-05T10:53:46.480299+00:00"
     },
     "53d731eb477fbd5a": {
       "id": "53d731eb477fbd5a",
@@ -118255,5 +118348,5 @@
     }
   },
   "portal_live": true,
-  "generated_at": "2026-12-06T01:16:36.746762+00:00"
+  "generated_at": "2026-12-06T10:30:12.656642+00:00"
 }
