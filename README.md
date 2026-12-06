@@ -1,6 +1,17 @@
 # 📢 Job Listings for Harsha — December 05, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-05 18:16:36 MST
+
+📊 **1 new jobs this batch:**
+- Opendoor: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Opendoor** | Miami, FL · Seattle, WA | Applied Scientist, Growth | [Apply](https://www.opendoor.com/careers/open-positions/jobs/applied-scientist-growth-d9e0a5b4-9768-4938-89d0-e9472547b23a) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=ba674f253d4166e0) | [Careers](https://www.opendoor.com/careers/open-positions) | N/A |
+
+---
+
 ### 🕐 Batch at 2026-12-05 04:13:13 MST
 
 📊 **2 new jobs this batch:**
