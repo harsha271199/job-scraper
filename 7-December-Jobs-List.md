@@ -1,6 +1,19 @@
 # 📢 Job Listings for Harsha — December 07, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-07 19:12:16 MST
+
+📊 **2 new jobs this batch:**
+- Apple: 1 job
+- Woven by Toyota: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Apple** | N/A | Wireless Bluetooth Software Engineer, Wireless Technologies & Ecosystems | [Apply](https://jobs.apple.com/en-us/details/200694595-3543/wireless-bluetooth-software-engineer-wireless-technologies-ecosystems?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=ed5369cc76e75b48) | [Careers](https://jobs.apple.com/en-us/search) | Dec 07, 2026 |
+| **Woven by Toyota** | Palo Alto, CA | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship) | [Apply](https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=b6196dc4ad025f29) | [Careers](https://jobs.lever.co/woven-by-toyota) | 2026-12-08 00:07 |
+
+---
+
 ### 🕐 Batch at 2026-12-07 16:20:00 MST
 
 📊 **13 new jobs this batch:**
