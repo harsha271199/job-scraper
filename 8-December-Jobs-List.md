@@ -1,6 +1,36 @@
 # 📢 Job Listings for Harsha — December 08, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-08 13:54:49 MST
+
+📊 **13 new jobs this batch:**
+- Apple: 6 jobs
+- Coinbase: 1 job
+- Databricks: 1 job
+- Mercury: 1 job
+- Okta: 1 job
+- Salesforce: 1 job
+- Scale AI: 1 job
+- Waymo: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Apple** | N/A | Machine Learning Engineer - Proactive | [Apply](https://jobs.apple.com/en-us/details/200698377-0836/machine-learning-engineer-proactive?team=MLAI) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=a0c5e7ef65668dbe) | [Careers](https://jobs.apple.com/en-us/search) | Dec 08, 2026 |
+| **Apple** | N/A | Software Engineer (Framework Solutions), AI & Data Platforms (AiDP) | [Apply](https://jobs.apple.com/en-us/details/200680196-0157/software-engineer-framework-solutions-ai-data-platforms-aidp?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=47130a3111400ea8) | [Careers](https://jobs.apple.com/en-us/search) | Dec 08, 2026 |
+| **Apple** | N/A | Software Engineer (Framework Solutions), AI & Data Platforms (AiDP) | [Apply](https://jobs.apple.com/en-us/details/200680196-0836/software-engineer-framework-solutions-ai-data-platforms-aidp?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=129f01899d674ecb) | [Careers](https://jobs.apple.com/en-us/search) | Dec 08, 2026 |
+| **Apple** | N/A | Software Engineer (Framework Solutions), AI & Data Platforms (AiDP) | [Apply](https://jobs.apple.com/en-us/details/200680196-3956/software-engineer-framework-solutions-ai-data-platforms-aidp?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=ff272621e026f19f) | [Careers](https://jobs.apple.com/en-us/search) | Dec 08, 2026 |
+| **Apple** | N/A | Software Engineer - Core OS Telemetry, CoreOS | [Apply](https://jobs.apple.com/en-us/details/200664148-3543/software-engineer-core-os-telemetry-coreos?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=deee68f80beb3209) | [Careers](https://jobs.apple.com/en-us/search) | Dec 08, 2026 |
+| **Apple** | N/A | Software Engineer, OS and System Services | [Apply](https://jobs.apple.com/en-us/details/200683813-3337/software-engineer-os-and-system-services?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=a22a46a361f9855f) | [Careers](https://jobs.apple.com/en-us/search) | Dec 08, 2026 |
+| **Coinbase** | Remote - USA | Software Engineer | [Apply](https://www.coinbase.com/careers/positions/8457950?gh_jid=8457950) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=f2e69029b1b7ab7f) | [Careers](https://www.coinbase.com/careers/positions) | 2026-12-08T11:36:22-05:00 |
+| **Databricks** | Maryland; Virginia; Washington, D.C. | AI Engineer – Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus) | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=4bf0475a49c3a534) | [Careers](https://www.databricks.com/company/careers/open-positions) | 2026-12-08T13:40:47-05:00 |
+| **Mercury** | New York, NY or San Francisco, CA | Software Engineering Intern - Summer 2027 | [Apply](https://job-boards.greenhouse.io/mercury/jobs/6284031004) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=68373a21d2d0af11) | [Careers](https://boards.greenhouse.io/mercury) | 2026-12-08T15:22:15-05:00 |
+| **Okta** | Washington D.C. | Sr Site Reliability Engineer | [Apply](https://www.okta.com/company/careers/opportunity/8464073?gh_jid=8464073) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=43cbbf76fadd7344) | [Careers](https://boards.greenhouse.io/okta) | 2026-12-08T14:14:35-05:00 |
+| **Salesforce** | California - San Francisco | Software Engineering PMTS | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-PMTS_JR371284) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=7a6cbc66471ca01d) | [Careers](https://careers.salesforce.com/en/jobs/) | Posted Today |
+| **Scale AI** | Washington, DC | Site Reliability Engineer, Infrastructure & Security | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4761821005) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=50d3e7ed69e35ad3) | [Careers](https://boards.greenhouse.io/scaleai) | 2026-12-08T15:44:39-05:00 |
+| **Waymo** | Mountain View, California | 2027 Summer Intern, BS/MS, Machine Learning Engineer | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8464008) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=b8e6267956a5ad01) | [Careers](https://boards.greenhouse.io/waymo) | 2026-12-08T15:02:42-05:00 |
+
+---
+
 ### 🕐 Batch at 2026-12-08 01:37:37 MST
 
 📊 **3 new jobs this batch:**

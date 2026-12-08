@@ -17,55 +17,220 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:25:26.425979+00:00"
+      "captured_at": "2026-12-08T20:57:37.129313+00:00"
     },
-    "094f24550afd35d6": {
-      "id": "094f24550afd35d6",
-      "company": "Waymo",
-      "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
-      "location": "Mountain View, California",
-      "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8458009",
-      "official_url": "https://boards.greenhouse.io/waymo",
-      "posted": "2026-12-07T14:47:50-05:00",
-      "profile": "machine-learning",
-      "detected_skills": [
-        "Machine Learning",
-        "Deep Learning",
-        "Python",
-        "PyTorch",
-        "TensorFlow",
-        "C++",
-        "Large Language Models"
-      ],
-      "top_jd_skills": [
-        "Machine Learning",
-        "Deep Learning",
-        "Python",
-        "PyTorch",
-        "TensorFlow",
-        "C++",
-        "Large Language Models"
-      ],
-      "verified_skills": [
-        "Machine Learning",
-        "Python",
-        "PyTorch"
-      ],
-      "unverified_skills": [
-        "Deep Learning",
-        "TensorFlow",
-        "C++",
-        "Large Language Models"
-      ],
+    "43cbbf76fadd7344": {
+      "id": "43cbbf76fadd7344",
+      "company": "Okta",
+      "title": "Sr Site Reliability Engineer",
+      "location": "Washington D.C.",
+      "apply_url": "https://www.okta.com/company/careers/opportunity/8464073?gh_jid=8464073",
+      "official_url": "https://boards.greenhouse.io/okta",
+      "posted": "2026-12-08T14:14:35-05:00",
+      "profile": "cloud-devops",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
       "signal_terms": [
-        "machine learning",
-        "deep learning",
-        "llm",
-        "python"
+        "api"
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:25:26.330584+00:00"
+      "captured_at": "2026-12-08T20:57:37.012798+00:00"
+    },
+    "68373a21d2d0af11": {
+      "id": "68373a21d2d0af11",
+      "company": "Mercury",
+      "title": "Software Engineering Intern - Summer 2027",
+      "location": "New York, NY or San Francisco, CA",
+      "apply_url": "https://job-boards.greenhouse.io/mercury/jobs/6284031004",
+      "official_url": "https://boards.greenhouse.io/mercury",
+      "posted": "2026-12-08T15:22:15-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "TypeScript",
+        "SQL",
+        "REST APIs",
+        "React"
+      ],
+      "top_jd_skills": [
+        "TypeScript",
+        "SQL",
+        "REST APIs",
+        "React"
+      ],
+      "verified_skills": [
+        "SQL",
+        "REST APIs"
+      ],
+      "unverified_skills": [
+        "TypeScript",
+        "React"
+      ],
+      "signal_terms": [
+        "api",
+        "sql"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-08T20:57:36.074676+00:00"
+    },
+    "f2e69029b1b7ab7f": {
+      "id": "f2e69029b1b7ab7f",
+      "company": "Coinbase",
+      "title": "Software Engineer",
+      "location": "Remote - USA",
+      "apply_url": "https://www.coinbase.com/careers/positions/8457950?gh_jid=8457950",
+      "official_url": "https://www.coinbase.com/careers/positions",
+      "posted": "2026-12-08T11:36:22-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Generative AI",
+        "Statistics"
+      ],
+      "top_jd_skills": [
+        "Generative AI",
+        "Statistics"
+      ],
+      "verified_skills": [],
+      "unverified_skills": [
+        "Generative AI",
+        "Statistics"
+      ],
+      "signal_terms": [
+        "api"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-08T20:57:35.818791+00:00"
+    },
+    "a22a46a361f9855f": {
+      "id": "a22a46a361f9855f",
+      "company": "Apple",
+      "title": "Software Engineer, OS and System Services",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200683813-3337/software-engineer-os-and-system-services?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 08, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-08T20:57:35.538802+00:00"
+    },
+    "deee68f80beb3209": {
+      "id": "deee68f80beb3209",
+      "company": "Apple",
+      "title": "Software Engineer - Core OS Telemetry, CoreOS",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200664148-3543/software-engineer-core-os-telemetry-coreos?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 08, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-08T20:57:33.398511+00:00"
+    },
+    "ff272621e026f19f": {
+      "id": "ff272621e026f19f",
+      "company": "Apple",
+      "title": "Software Engineer (Framework Solutions), AI & Data Platforms (AiDP)",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200680196-3956/software-engineer-framework-solutions-ai-data-platforms-aidp?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 08, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-08T20:57:31.662677+00:00"
+    },
+    "129f01899d674ecb": {
+      "id": "129f01899d674ecb",
+      "company": "Apple",
+      "title": "Software Engineer (Framework Solutions), AI & Data Platforms (AiDP)",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200680196-0836/software-engineer-framework-solutions-ai-data-platforms-aidp?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 08, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-08T20:57:29.300296+00:00"
+    },
+    "47130a3111400ea8": {
+      "id": "47130a3111400ea8",
+      "company": "Apple",
+      "title": "Software Engineer (Framework Solutions), AI & Data Platforms (AiDP)",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200680196-0157/software-engineer-framework-solutions-ai-data-platforms-aidp?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 08, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-08T20:57:27.200786+00:00"
+    },
+    "a0c5e7ef65668dbe": {
+      "id": "a0c5e7ef65668dbe",
+      "company": "Apple",
+      "title": "Machine Learning Engineer - Proactive",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200698377-0836/machine-learning-engineer-proactive?team=MLAI",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 08, 2026",
+      "profile": "machine-learning",
+      "detected_skills": [
+        "Machine Learning"
+      ],
+      "top_jd_skills": [
+        "Machine Learning"
+      ],
+      "verified_skills": [
+        "Machine Learning"
+      ],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud",
+        "machine learning"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-08T20:57:25.239289+00:00"
     },
     "149bf46a337a9313": {
       "id": "149bf46a337a9313",
@@ -83,7 +248,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:25:24.499984+00:00"
+      "captured_at": "2026-12-08T20:57:22.475190+00:00"
     },
     "f5cd500af14d8425": {
       "id": "f5cd500af14d8425",
@@ -135,7 +300,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:25:23.455530+00:00"
+      "captured_at": "2026-12-08T20:57:21.691793+00:00"
     },
     "40198fce00b2414a": {
       "id": "40198fce00b2414a",
@@ -153,7 +318,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:25:23.181230+00:00"
+      "captured_at": "2026-12-08T20:57:21.055377+00:00"
     },
     "2edba28df61a9a8f": {
       "id": "2edba28df61a9a8f",
@@ -171,7 +336,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:25:23.000676+00:00"
+      "captured_at": "2026-12-08T20:57:20.891702+00:00"
     },
     "cd74f98d550f6ec5": {
       "id": "cd74f98d550f6ec5",
@@ -191,7 +356,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:25:22.604309+00:00"
+      "captured_at": "2026-12-08T20:57:20.399970+00:00"
     },
     "b61e3c93407190c4": {
       "id": "b61e3c93407190c4",
@@ -211,7 +376,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:25:19.695519+00:00"
+      "captured_at": "2026-12-08T20:57:18.650898+00:00"
     },
     "4d04d209562f5c0a": {
       "id": "4d04d209562f5c0a",
@@ -231,7 +396,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:25:17.793525+00:00"
+      "captured_at": "2026-12-08T20:57:16.909527+00:00"
     },
     "b6196dc4ad025f29": {
       "id": "b6196dc4ad025f29",
@@ -285,7 +450,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:25:12.674850+00:00"
+      "captured_at": "2026-12-08T20:57:15.355775+00:00"
     },
     "ed5369cc76e75b48": {
       "id": "ed5369cc76e75b48",
@@ -305,7 +470,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:25:11.493287+00:00"
+      "captured_at": "2026-12-08T20:57:12.984659+00:00"
     },
     "e43ee975219b48dd": {
       "id": "e43ee975219b48dd",
@@ -325,7 +490,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:25:08.665249+00:00"
+      "captured_at": "2026-12-08T20:57:10.785404+00:00"
     },
     "c2d4df0777649193": {
       "id": "c2d4df0777649193",
@@ -343,7 +508,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:25:05.252377+00:00"
+      "captured_at": "2026-12-08T20:57:09.039084+00:00"
     },
     "ba674f253d4166e0": {
       "id": "ba674f253d4166e0",
@@ -381,7 +546,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:25:05.201204+00:00"
+      "captured_at": "2026-12-08T20:57:08.961271+00:00"
     },
     "e27e3f3945d3a146": {
       "id": "e27e3f3945d3a146",
@@ -422,7 +587,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:25:05.079190+00:00"
+      "captured_at": "2026-12-08T20:57:08.812691+00:00"
     },
     "76340d1782767a00": {
       "id": "76340d1782767a00",
@@ -465,7 +630,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:25:04.836033+00:00"
+      "captured_at": "2026-12-08T20:57:08.635363+00:00"
     },
     "085b7ce2cb159e1d": {
       "id": "085b7ce2cb159e1d",
@@ -491,7 +656,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:25:04.540449+00:00"
+      "captured_at": "2026-12-08T20:57:08.255904+00:00"
     },
     "0776e5088fcb5c37": {
       "id": "0776e5088fcb5c37",
@@ -509,7 +674,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:25:02.844703+00:00"
+      "captured_at": "2026-12-08T20:57:06.675216+00:00"
     },
     "22ac3772a2cb11cc": {
       "id": "22ac3772a2cb11cc",
@@ -529,7 +694,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:25:02.641333+00:00"
+      "captured_at": "2026-12-08T20:57:06.532182+00:00"
     },
     "788f0b9a4292a188": {
       "id": "788f0b9a4292a188",
@@ -556,7 +721,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:56.506627+00:00"
+      "captured_at": "2026-12-08T20:57:03.611902+00:00"
     },
     "cee198320b91bb44": {
       "id": "cee198320b91bb44",
@@ -583,7 +748,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:52.597200+00:00"
+      "captured_at": "2026-12-08T20:56:59.487217+00:00"
     },
     "f3d362e20a63d24e": {
       "id": "f3d362e20a63d24e",
@@ -610,7 +775,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:47.414309+00:00"
+      "captured_at": "2026-12-08T20:56:56.876951+00:00"
     },
     "feea6ba2168cdb9f": {
       "id": "feea6ba2168cdb9f",
@@ -637,7 +802,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:43.875499+00:00"
+      "captured_at": "2026-12-08T20:56:53.088314+00:00"
     },
     "5707ee58a03d680d": {
       "id": "5707ee58a03d680d",
@@ -657,7 +822,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:40.066879+00:00"
+      "captured_at": "2026-12-08T20:56:49.665652+00:00"
     },
     "4c7a3a40af3b6a8c": {
       "id": "4c7a3a40af3b6a8c",
@@ -702,7 +867,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:37.412105+00:00"
+      "captured_at": "2026-12-08T20:56:47.460521+00:00"
     },
     "affcf73d0c0ecc89": {
       "id": "affcf73d0c0ecc89",
@@ -748,7 +913,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:37.198482+00:00"
+      "captured_at": "2026-12-08T20:56:47.139173+00:00"
     },
     "0ab333bb5d52f33f": {
       "id": "0ab333bb5d52f33f",
@@ -794,7 +959,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:33.183893+00:00"
+      "captured_at": "2026-12-08T20:56:44.795777+00:00"
     },
     "70f83b4e7dedee1e": {
       "id": "70f83b4e7dedee1e",
@@ -815,7 +980,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:31.603174+00:00"
+      "captured_at": "2026-12-08T20:56:44.616519+00:00"
     },
     "e9d8fb8066f901c8": {
       "id": "e9d8fb8066f901c8",
@@ -865,7 +1030,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:31.344672+00:00"
+      "captured_at": "2026-12-08T20:56:44.142009+00:00"
     },
     "b0612a2864f0e80c": {
       "id": "b0612a2864f0e80c",
@@ -912,7 +1077,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:30.787988+00:00"
+      "captured_at": "2026-12-08T20:56:43.593413+00:00"
     },
     "ea60f5dd95d7dee1": {
       "id": "ea60f5dd95d7dee1",
@@ -956,37 +1121,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:30.391276+00:00"
-    },
-    "771069170e312e8d": {
-      "id": "771069170e312e8d",
-      "company": "Twilio",
-      "title": "Developer Software Engineer, P2",
-      "location": "Remote - US",
-      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8266975",
-      "official_url": "https://jobs.twilio.com/",
-      "posted": "2026-10-09T12:16:24-04:00",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "REST APIs",
-        "Stakeholder Management"
-      ],
-      "top_jd_skills": [
-        "REST APIs",
-        "Stakeholder Management"
-      ],
-      "verified_skills": [
-        "REST APIs"
-      ],
-      "unverified_skills": [
-        "Stakeholder Management"
-      ],
-      "signal_terms": [
-        "api"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:30.004986+00:00"
+      "captured_at": "2026-12-08T20:56:43.285301+00:00"
     },
     "b683c6ac4891d849": {
       "id": "b683c6ac4891d849",
@@ -1004,7 +1139,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:29.753180+00:00"
+      "captured_at": "2026-12-08T20:56:42.735668+00:00"
     },
     "b8d04da139cc8ca3": {
       "id": "b8d04da139cc8ca3",
@@ -1028,7 +1163,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:29.442441+00:00"
+      "captured_at": "2026-12-08T20:56:42.275089+00:00"
     },
     "354a641f7655938f": {
       "id": "354a641f7655938f",
@@ -1082,7 +1217,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:29.142654+00:00"
+      "captured_at": "2026-12-08T20:56:41.781659+00:00"
     },
     "754dbf11fd5ebd93": {
       "id": "754dbf11fd5ebd93",
@@ -1108,7 +1243,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:28.951606+00:00"
+      "captured_at": "2026-12-08T20:56:41.560648+00:00"
     },
     "fe8592934050586f": {
       "id": "fe8592934050586f",
@@ -1128,7 +1263,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:26.185720+00:00"
+      "captured_at": "2026-12-08T20:56:38.939614+00:00"
     },
     "0b5438b608381732": {
       "id": "0b5438b608381732",
@@ -1148,7 +1283,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:22.856801+00:00"
+      "captured_at": "2026-12-08T20:56:36.322146+00:00"
     },
     "e7cf8d22f95ca408": {
       "id": "e7cf8d22f95ca408",
@@ -1168,7 +1303,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:19.396472+00:00"
+      "captured_at": "2026-12-08T20:56:33.453915+00:00"
     },
     "5e0427fafe457ab6": {
       "id": "5e0427fafe457ab6",
@@ -1213,7 +1348,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:14.530820+00:00"
+      "captured_at": "2026-12-08T20:56:30.612869+00:00"
     },
     "75704cac8c933ccf": {
       "id": "75704cac8c933ccf",
@@ -1249,7 +1384,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:14.317330+00:00"
+      "captured_at": "2026-12-08T20:56:30.200438+00:00"
     },
     "7382e33bf9d69508": {
       "id": "7382e33bf9d69508",
@@ -1276,7 +1411,7 @@
       "signal_terms": [],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:05.918246+00:00"
+      "captured_at": "2026-12-08T20:56:29.962076+00:00"
     },
     "638eba7095b215ff": {
       "id": "638eba7095b215ff",
@@ -1303,7 +1438,7 @@
       "signal_terms": [],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:05.630200+00:00"
+      "captured_at": "2026-12-08T20:56:29.517089+00:00"
     },
     "e1f58b2fdad972cc": {
       "id": "e1f58b2fdad972cc",
@@ -1330,7 +1465,7 @@
       "signal_terms": [],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:05.289682+00:00"
+      "captured_at": "2026-12-08T20:56:29.093470+00:00"
     },
     "25a2a8acb3a1c3b0": {
       "id": "25a2a8acb3a1c3b0",
@@ -1357,7 +1492,7 @@
       "signal_terms": [],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:05.023165+00:00"
+      "captured_at": "2026-12-08T20:56:28.619738+00:00"
     },
     "16672ec37c7b1645": {
       "id": "16672ec37c7b1645",
@@ -1384,7 +1519,7 @@
       "signal_terms": [],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:04.736850+00:00"
+      "captured_at": "2026-12-08T20:56:28.184883+00:00"
     },
     "7f224115ce9ca88d": {
       "id": "7f224115ce9ca88d",
@@ -1418,7 +1553,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:04.406299+00:00"
+      "captured_at": "2026-12-08T20:56:27.761591+00:00"
     },
     "7824af32d576b8ba": {
       "id": "7824af32d576b8ba",
@@ -1444,7 +1579,7 @@
       ],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:04.116663+00:00"
+      "captured_at": "2026-12-08T20:56:27.530758+00:00"
     },
     "3bd68ec1bd738880": {
       "id": "3bd68ec1bd738880",
@@ -1470,7 +1605,7 @@
       ],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:04.055944+00:00"
+      "captured_at": "2026-12-08T20:56:27.456649+00:00"
     },
     "727564de004adc55": {
       "id": "727564de004adc55",
@@ -1496,7 +1631,7 @@
       ],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:03.993633+00:00"
+      "captured_at": "2026-12-08T20:56:27.333522+00:00"
     },
     "1a95f044ab0b1a10": {
       "id": "1a95f044ab0b1a10",
@@ -1516,7 +1651,7 @@
       ],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:03.697199+00:00"
+      "captured_at": "2026-12-08T20:56:27.013893+00:00"
     },
     "7b667c521ae9b915": {
       "id": "7b667c521ae9b915",
@@ -1534,7 +1669,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:03.365885+00:00"
+      "captured_at": "2026-12-08T20:56:26.469885+00:00"
     },
     "8891aa9c894df4d7": {
       "id": "8891aa9c894df4d7",
@@ -1552,37 +1687,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:02.993061+00:00"
-    },
-    "7083d2866697be1e": {
-      "id": "7083d2866697be1e",
-      "company": "Northrop Grumman",
-      "title": "Software Engineer 4 - Space AHT",
-      "location": "United States-Alabama-Huntsville",
-      "apply_url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Alabama-Huntsville/Software-Engineer-4---Space-AHT_R10261897-1",
-      "official_url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site",
-      "posted": "Posted Today",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "C++",
-        "Collaboration",
-        "Agile"
-      ],
-      "top_jd_skills": [
-        "C++",
-        "Collaboration",
-        "Agile"
-      ],
-      "verified_skills": [],
-      "unverified_skills": [
-        "C++",
-        "Collaboration",
-        "Agile"
-      ],
-      "signal_terms": [],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:02.576837+00:00"
+      "captured_at": "2026-12-08T20:56:26.107099+00:00"
     },
     "d590bf6aab4b35d1": {
       "id": "d590bf6aab4b35d1",
@@ -1603,7 +1708,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:02.161450+00:00"
+      "captured_at": "2026-12-08T20:56:25.484725+00:00"
     },
     "c14cfbe2b762a6be": {
       "id": "c14cfbe2b762a6be",
@@ -1621,7 +1726,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:01.788239+00:00"
+      "captured_at": "2026-12-08T20:56:24.955543+00:00"
     },
     "74f9b02971b4bc7c": {
       "id": "74f9b02971b4bc7c",
@@ -1673,7 +1778,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:01.596091+00:00"
+      "captured_at": "2026-12-08T20:56:24.702686+00:00"
     },
     "e4bd5558607c73a8": {
       "id": "e4bd5558607c73a8",
@@ -1715,7 +1820,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:01.345241+00:00"
+      "captured_at": "2026-12-08T20:56:24.332413+00:00"
     },
     "a342d6f9efdaaa7b": {
       "id": "a342d6f9efdaaa7b",
@@ -1735,7 +1840,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:24:00.845182+00:00"
+      "captured_at": "2026-12-08T20:56:23.872126+00:00"
     },
     "4c3bd14db3aa75f6": {
       "id": "4c3bd14db3aa75f6",
@@ -1761,7 +1866,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:23:58.500634+00:00"
+      "captured_at": "2026-12-08T20:56:21.900816+00:00"
     },
     "5b9544ef26b2e313": {
       "id": "5b9544ef26b2e313",
@@ -1781,7 +1886,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:23:54.962409+00:00"
+      "captured_at": "2026-12-08T20:56:20.041203+00:00"
     },
     "64bc93d9e44a15df": {
       "id": "64bc93d9e44a15df",
@@ -1801,7 +1906,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:23:51.568704+00:00"
+      "captured_at": "2026-12-08T20:56:18.054168+00:00"
     },
     "9b1de22d1328c141": {
       "id": "9b1de22d1328c141",
@@ -1833,7 +1938,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:23:48.486304+00:00"
+      "captured_at": "2026-12-08T20:56:16.071225+00:00"
     },
     "3980f12e8eb3c7c9": {
       "id": "3980f12e8eb3c7c9",
@@ -1853,7 +1958,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:23:44.799115+00:00"
+      "captured_at": "2026-12-08T20:56:14.392795+00:00"
     },
     "dda30a4356151831": {
       "id": "dda30a4356151831",
@@ -1873,7 +1978,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:23:42.318201+00:00"
+      "captured_at": "2026-12-08T20:56:12.632184+00:00"
     },
     "18025aa4e394b5fe": {
       "id": "18025aa4e394b5fe",
@@ -1891,7 +1996,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:23:37.997431+00:00"
+      "captured_at": "2026-12-08T20:56:09.980808+00:00"
     },
     "0c3e2fbbe5fa357e": {
       "id": "0c3e2fbbe5fa357e",
@@ -1918,7 +2023,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:23:37.685213+00:00"
+      "captured_at": "2026-12-08T20:56:09.530372+00:00"
     },
     "78dbe406dc4dd54b": {
       "id": "78dbe406dc4dd54b",
@@ -1938,7 +2043,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:23:34.290022+00:00"
+      "captured_at": "2026-12-08T20:56:07.108319+00:00"
     },
     "f5e5b011c7bd926a": {
       "id": "f5e5b011c7bd926a",
@@ -1965,7 +2070,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:23:30.334229+00:00"
+      "captured_at": "2026-12-08T20:56:04.442946+00:00"
     },
     "713011014ccbec92": {
       "id": "713011014ccbec92",
@@ -2021,7 +2126,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:23:26.464480+00:00"
+      "captured_at": "2026-12-08T20:56:01.705218+00:00"
     },
     "d71c04126e45af05": {
       "id": "d71c04126e45af05",
@@ -2060,7 +2165,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:23:26.214633+00:00"
+      "captured_at": "2026-12-08T20:56:01.276861+00:00"
     },
     "e668a8ba3635caa3": {
       "id": "e668a8ba3635caa3",
@@ -2086,7 +2191,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:23:25.932867+00:00"
+      "captured_at": "2026-12-08T20:56:00.761678+00:00"
     },
     "c8eb73d8501313ed": {
       "id": "c8eb73d8501313ed",
@@ -2106,7 +2211,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:23:22.266959+00:00"
+      "captured_at": "2026-12-08T20:55:58.271339+00:00"
     },
     "6baf9713fb2e9138": {
       "id": "6baf9713fb2e9138",
@@ -2126,7 +2231,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:23:17.209941+00:00"
+      "captured_at": "2026-12-08T20:55:55.562346+00:00"
     },
     "7489114ba4db70a8": {
       "id": "7489114ba4db70a8",
@@ -2146,7 +2251,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:23:11.681513+00:00"
+      "captured_at": "2026-12-08T20:55:52.253204+00:00"
     },
     "4d14b9c3777b6932": {
       "id": "4d14b9c3777b6932",
@@ -2166,7 +2271,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:23:07.551566+00:00"
+      "captured_at": "2026-12-08T20:55:48.687878+00:00"
     },
     "51c8245def53ab26": {
       "id": "51c8245def53ab26",
@@ -2186,7 +2291,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:23:03.006298+00:00"
+      "captured_at": "2026-12-08T20:55:44.691055+00:00"
     },
     "e9e2e7e178dfc0d9": {
       "id": "e9e2e7e178dfc0d9",
@@ -2232,7 +2337,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:22:56.973229+00:00"
+      "captured_at": "2026-12-08T20:55:41.736403+00:00"
     },
     "34624a7fab649756": {
       "id": "34624a7fab649756",
@@ -2250,7 +2355,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:22:56.788835+00:00"
+      "captured_at": "2026-12-08T20:55:41.499230+00:00"
     },
     "6c5d947fc76198e1": {
       "id": "6c5d947fc76198e1",
@@ -2270,7 +2375,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:22:56.552975+00:00"
+      "captured_at": "2026-12-08T20:55:41.104010+00:00"
     },
     "eeedf41b3fa3913f": {
       "id": "eeedf41b3fa3913f",
@@ -2296,7 +2401,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:22:53.556759+00:00"
+      "captured_at": "2026-12-08T20:55:37.319421+00:00"
     },
     "24ee2d788e6b75ba": {
       "id": "24ee2d788e6b75ba",
@@ -2322,7 +2427,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:22:46.289624+00:00"
+      "captured_at": "2026-12-08T20:55:32.278839+00:00"
     },
     "cf10c1d6e6938cdc": {
       "id": "cf10c1d6e6938cdc",
@@ -2348,7 +2453,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:22:41.669227+00:00"
+      "captured_at": "2026-12-08T20:55:27.790787+00:00"
     },
     "1ef5a9d351246601": {
       "id": "1ef5a9d351246601",
@@ -2374,7 +2479,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:22:36.901470+00:00"
+      "captured_at": "2026-12-08T20:55:24.769458+00:00"
     },
     "5f66d1a7dd4fe02e": {
       "id": "5f66d1a7dd4fe02e",
@@ -2400,7 +2505,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:22:31.594151+00:00"
+      "captured_at": "2026-12-08T20:55:19.801397+00:00"
     },
     "0e73ec52ef6f546b": {
       "id": "0e73ec52ef6f546b",
@@ -2420,7 +2525,363 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-08T13:22:27.478247+00:00"
+      "captured_at": "2026-12-08T20:55:12.629215+00:00"
+    },
+    "b8e6267956a5ad01": {
+      "id": "b8e6267956a5ad01",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+      "location": "Mountain View, California",
+      "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
+      "official_url": "https://boards.greenhouse.io/waymo",
+      "posted": "2026-12-08T15:02:42-05:00",
+      "profile": "machine-learning",
+      "detected_skills": [
+        "Machine Learning",
+        "C++",
+        "Python",
+        "LLM Fine-Tuning",
+        "Deep Learning"
+      ],
+      "top_jd_skills": [
+        "Machine Learning",
+        "C++",
+        "Python",
+        "LLM Fine-Tuning",
+        "Deep Learning"
+      ],
+      "verified_skills": [
+        "Machine Learning",
+        "Python",
+        "LLM Fine-Tuning"
+      ],
+      "unverified_skills": [
+        "C++",
+        "Deep Learning"
+      ],
+      "signal_terms": [
+        "machine learning",
+        "deep learning",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-08T20:55:10.295495+00:00"
+    },
+    "7a6cbc66471ca01d": {
+      "id": "7a6cbc66471ca01d",
+      "company": "Salesforce",
+      "title": "Software Engineering PMTS",
+      "location": "California - San Francisco",
+      "apply_url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-PMTS_JR371284",
+      "official_url": "https://careers.salesforce.com/en/jobs/",
+      "posted": "Posted Today",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Distributed Systems",
+        "JavaScript",
+        "Testing",
+        "Java",
+        "Go",
+        "Scala",
+        "Python",
+        "Node.js",
+        "JSON",
+        "REST APIs",
+        "AWS",
+        "Google Cloud Platform"
+      ],
+      "top_jd_skills": [
+        "Distributed Systems",
+        "JavaScript",
+        "Testing",
+        "Java",
+        "Go",
+        "Scala",
+        "Python",
+        "Node.js",
+        "JSON",
+        "REST APIs"
+      ],
+      "verified_skills": [
+        "JavaScript",
+        "Scala",
+        "Python",
+        "JSON",
+        "REST APIs",
+        "AWS"
+      ],
+      "unverified_skills": [
+        "Distributed Systems",
+        "Testing",
+        "Java",
+        "Go",
+        "Node.js",
+        "Google Cloud Platform"
+      ],
+      "signal_terms": [
+        "distributed systems",
+        "api",
+        "cloud",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-08T20:54:49.409654+00:00"
+    },
+    "4bf0475a49c3a534": {
+      "id": "4bf0475a49c3a534",
+      "company": "Databricks",
+      "title": "AI Engineer – Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)",
+      "location": "Maryland; Virginia; Washington, D.C.",
+      "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002",
+      "official_url": "https://www.databricks.com/company/careers/open-positions",
+      "posted": "2026-12-08T13:40:47-05:00",
+      "profile": "machine-learning",
+      "detected_skills": [
+        "Databricks",
+        "Apache Spark",
+        "Generative AI",
+        "Data Warehousing",
+        "Machine Learning",
+        "Business Intelligence",
+        "Collaboration",
+        "AWS",
+        "Microsoft Azure",
+        "Google Cloud Platform",
+        "ETL/ELT",
+        "Excel",
+        "LLM Fine-Tuning",
+        "Pandas",
+        "PostgreSQL",
+        "PyTorch",
+        "SQL"
+      ],
+      "top_jd_skills": [
+        "Databricks",
+        "Apache Spark",
+        "Generative AI",
+        "Data Warehousing",
+        "Machine Learning",
+        "Business Intelligence",
+        "Collaboration",
+        "AWS",
+        "Microsoft Azure",
+        "Google Cloud Platform"
+      ],
+      "verified_skills": [
+        "Apache Spark",
+        "Machine Learning",
+        "AWS",
+        "Microsoft Azure",
+        "ETL/ELT",
+        "Excel",
+        "LLM Fine-Tuning",
+        "Pandas",
+        "PostgreSQL",
+        "PyTorch",
+        "SQL"
+      ],
+      "unverified_skills": [
+        "Databricks",
+        "Generative AI",
+        "Data Warehousing",
+        "Business Intelligence",
+        "Collaboration",
+        "Google Cloud Platform"
+      ],
+      "signal_terms": [
+        "etl",
+        "data warehouse",
+        "streaming",
+        "cloud",
+        "machine learning",
+        "llm",
+        "analytics",
+        "business intelligence",
+        "sql"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-08T20:54:41.241783+00:00"
+    },
+    "50d3e7ed69e35ad3": {
+      "id": "50d3e7ed69e35ad3",
+      "company": "Scale AI",
+      "title": "Site Reliability Engineer, Infrastructure & Security",
+      "location": "Washington, DC",
+      "apply_url": "https://job-boards.greenhouse.io/scaleai/jobs/4761821005",
+      "official_url": "https://boards.greenhouse.io/scaleai",
+      "posted": "2026-12-08T15:44:39-05:00",
+      "profile": "cloud-devops",
+      "detected_skills": [
+        "Kubernetes",
+        "Observability",
+        "AWS",
+        "Collaboration",
+        "Networking",
+        "Argo CD",
+        "CI/CD",
+        "Dashboarding",
+        "Incident Response",
+        "GitLab",
+        "Amazon S3",
+        "Bash",
+        "Python",
+        "Role-Based Access Control",
+        "TypeScript"
+      ],
+      "top_jd_skills": [
+        "Kubernetes",
+        "Observability",
+        "AWS",
+        "Collaboration",
+        "Networking",
+        "Argo CD",
+        "CI/CD",
+        "Dashboarding",
+        "Incident Response",
+        "GitLab"
+      ],
+      "verified_skills": [
+        "Kubernetes",
+        "AWS",
+        "CI/CD",
+        "Incident Response",
+        "Amazon S3",
+        "Bash",
+        "Python",
+        "Role-Based Access Control"
+      ],
+      "unverified_skills": [
+        "Observability",
+        "Collaboration",
+        "Networking",
+        "Argo CD",
+        "Dashboarding",
+        "GitLab",
+        "TypeScript"
+      ],
+      "signal_terms": [
+        "api",
+        "ci/cd",
+        "observability",
+        "incident response",
+        "llm",
+        "dashboard",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-08T20:54:29.974337+00:00"
+    },
+    "094f24550afd35d6": {
+      "id": "094f24550afd35d6",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
+      "location": "Mountain View, California",
+      "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8458009",
+      "official_url": "https://boards.greenhouse.io/waymo",
+      "posted": "2026-12-07T14:47:50-05:00",
+      "profile": "machine-learning",
+      "detected_skills": [
+        "Machine Learning",
+        "Deep Learning",
+        "Python",
+        "PyTorch",
+        "TensorFlow",
+        "C++",
+        "Large Language Models"
+      ],
+      "top_jd_skills": [
+        "Machine Learning",
+        "Deep Learning",
+        "Python",
+        "PyTorch",
+        "TensorFlow",
+        "C++",
+        "Large Language Models"
+      ],
+      "verified_skills": [
+        "Machine Learning",
+        "Python",
+        "PyTorch"
+      ],
+      "unverified_skills": [
+        "Deep Learning",
+        "TensorFlow",
+        "C++",
+        "Large Language Models"
+      ],
+      "signal_terms": [
+        "machine learning",
+        "deep learning",
+        "llm",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-08T13:25:26.330584+00:00"
+    },
+    "771069170e312e8d": {
+      "id": "771069170e312e8d",
+      "company": "Twilio",
+      "title": "Developer Software Engineer, P2",
+      "location": "Remote - US",
+      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8266975",
+      "official_url": "https://jobs.twilio.com/",
+      "posted": "2026-10-09T12:16:24-04:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "REST APIs",
+        "Stakeholder Management"
+      ],
+      "top_jd_skills": [
+        "REST APIs",
+        "Stakeholder Management"
+      ],
+      "verified_skills": [
+        "REST APIs"
+      ],
+      "unverified_skills": [
+        "Stakeholder Management"
+      ],
+      "signal_terms": [
+        "api"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-08T13:24:30.004986+00:00"
+    },
+    "7083d2866697be1e": {
+      "id": "7083d2866697be1e",
+      "company": "Northrop Grumman",
+      "title": "Software Engineer 4 - Space AHT",
+      "location": "United States-Alabama-Huntsville",
+      "apply_url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site/job/United-States-Alabama-Huntsville/Software-Engineer-4---Space-AHT_R10261897-1",
+      "official_url": "https://ngc.wd1.myworkdayjobs.com/en-US/Northrop_Grumman_External_Site",
+      "posted": "Posted Today",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "C++",
+        "Collaboration",
+        "Agile"
+      ],
+      "top_jd_skills": [
+        "C++",
+        "Collaboration",
+        "Agile"
+      ],
+      "verified_skills": [],
+      "unverified_skills": [
+        "C++",
+        "Collaboration",
+        "Agile"
+      ],
+      "signal_terms": [],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-08T13:24:02.576837+00:00"
     },
     "c5bd81e253aa49de": {
       "id": "c5bd81e253aa49de",
@@ -119369,5 +119830,5 @@
     }
   },
   "portal_live": true,
-  "generated_at": "2026-12-08T08:37:38.003902+00:00"
+  "generated_at": "2026-12-08T20:54:49.509014+00:00"
 }
