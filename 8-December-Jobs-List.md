@@ -1,6 +1,25 @@
 # 📢 Job Listings for Harsha — December 08, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-08 17:49:00 MST
+
+📊 **5 new jobs this batch:**
+- Apple: 1 job
+- Coinbase: 1 job
+- GitLab: 1 job
+- SpaceX: 1 job
+- Stripe: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Apple** | N/A | iOS Software Engineer, Health Research | [Apply](https://jobs.apple.com/en-us/details/200698642-3956/ios-software-engineer-health-research?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=17758e9a4fa95bba) | [Careers](https://jobs.apple.com/en-us/search) | Dec 09, 2026 |
+| **Coinbase** | Remote - USA | Data Analytics Engineer | [Apply](https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=d211bb57b68fbf18) | [Careers](https://www.coinbase.com/careers/positions) | 2026-12-08T15:58:56-05:00 |
+| **GitLab** | Remote, Canada; Remote, United States | Intermediate Backend Engineer | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8952867002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=64778ab968480c57) | [Careers](https://about.gitlab.com/jobs/) | 2026-12-08T16:24:49-05:00 |
+| **SpaceX** | Starbase, TX | Software Engineer (Thermal & Fluid Analysis) | [Apply](https://boards.greenhouse.io/spacex/jobs/8976476002?gh_jid=8976476002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=da152a581b853494) | [Careers](https://new.spacex.com/careers) | 2026-12-08T19:08:32-05:00 |
+| **Stripe** | US - San Francisco, Seattle, New York City | Software Engineer, Terminal Developer Productivity | [Apply](https://stripe.com/jobs/search?gh_jid=8318506) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=7b468faec4ceef20) | [Careers](https://stripe.com/careers/search) | 2026-12-08T17:29:44-05:00 |
+
+---
+
 ### 🕐 Batch at 2026-12-08 13:54:49 MST
 
 📊 **13 new jobs this batch:**
