@@ -1,6 +1,18 @@
 # 📢 Job Listings for Harsha — December 08, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-08 23:11:27 MST
+
+📊 **2 new jobs this batch:**
+- Snowflake: 2 jobs
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Snowflake** | US-CA-Dublin | Analytics Engineer | [Apply](https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=35bdb87cd16120ef) | [Careers](https://careers.snowflake.com/us/en) | 2026-12-09T00:59:46.013+00:00 |
+| **Snowflake** | US-CA-Menlo Park | Senio Software Engineer | [Apply](https://jobs.ashbyhq.com/snowflake/0feab5e1-6c73-4fe6-818f-22abfc064c14) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=f622f54c309f11c0) | [Careers](https://careers.snowflake.com/us/en) | 2026-12-09T00:58:52.017+00:00 |
+
+---
+
 ### 🕐 Batch at 2026-12-08 17:49:00 MST
 
 📊 **5 new jobs this batch:**
