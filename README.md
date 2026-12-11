@@ -1,6 +1,37 @@
 # 📢 Job Listings for Harsha — December 10, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-10 20:54:07 MST
+
+📊 **13 new jobs this batch:**
+- Apple: 5 jobs
+- Motorola Solutions: 1 job
+- Nvidia: 1 job
+- PayPal: 1 job
+- Roblox: 1 job
+- Stripe: 1 job
+- Target: 1 job
+- Twilio: 1 job
+- Waymo: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Apple** | N/A | Mgr, Engineering Program Management, AI Platforms & Infrastructure | [Apply](https://jobs.apple.com/en-us/details/200683527-0836/mgr-engineering-program-management-ai-platforms-infrastructure?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=a421e1506eb100de) | [Careers](https://jobs.apple.com/en-us/search) | Dec 10, 2026 |
+| **Apple** | N/A | Security SRE | [Apply](https://jobs.apple.com/en-us/details/200698625-3337/security-sre?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=18f8618fb4057a59) | [Careers](https://jobs.apple.com/en-us/search) | Dec 11, 2026 |
+| **Apple** | N/A | Software Engineer, Enterprise Technology Services | [Apply](https://jobs.apple.com/en-us/details/200647370-0157/software-engineer-enterprise-technology-services?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=d7b029662674640c) | [Careers](https://jobs.apple.com/en-us/search) | Dec 10, 2026 |
+| **Apple** | N/A | Sr Software Engineer | [Apply](https://jobs.apple.com/en-us/details/200699096-3337/sr-software-engineer?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=87ee440c3fa874e2) | [Careers](https://jobs.apple.com/en-us/search) | Dec 10, 2026 |
+| **Apple** | N/A | Systems Software Engineer, Compute | [Apply](https://jobs.apple.com/en-us/details/200699187-0836/systems-software-engineer-compute?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=9bc595264903262f) | [Careers](https://jobs.apple.com/en-us/search) | Dec 11, 2026 |
+| **Motorola Solutions** | Plantation, FL | Audio Software Engineering Intern (Summer 2027) | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=c40aad76e164c3d9) | [Careers](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers) | Posted Today |
+| **Nvidia** | US, CA, Santa Clara | Research Scientist, Advanced Packaging - PhD New College Grad 2027 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Advanced-Packaging---PhD-New-College-Grad-2027_JR2031378) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=921739810466eada) | [Careers](https://jobs.nvidia.com/) | Posted Today |
+| **PayPal** | Scottsdale, Arizona, United States of America | Software Engineer | [Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Scottsdale-Arizona-United-States-of-America/Software-Engineer_R0139624) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=2cd30205aaa0ca37) | [Careers](https://paypal.wd1.myworkdayjobs.com/en-US/jobs) | Posted Today |
+| **Roblox** | San Mateo, CA, United States | [2027] Data Scientist - PhD Early Career - Economy | [Apply](https://careers.roblox.com/jobs/8379556?gh_jid=8379556) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=0efc4eb7bfb5d587) | [Careers](https://careers.roblox.com/) | 2026-12-10T19:58:22-05:00 |
+| **Stripe** | US-Remote, Chicago, Atlanta | Recruiting Biz Ops - Business Analyst | [Apply](https://stripe.com/jobs/search?gh_jid=8404120) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=f22859815b24decd) | [Careers](https://stripe.com/careers/search) | 2026-12-07T16:21:25-05:00 |
+| **Target** | 7000 Target Pkwy N, Brooklyn Park,MN 55445-4301 | Sr Engineer - Database Platform Engineering | [Apply](https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/7000-Target-Pkwy-N-Brooklyn-ParkMN-55445-4301/Sr-Engineer---Database-Platform-Engineering_R0000454141) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=14c13dfe3f419053) | [Careers](https://target.wd5.myworkdayjobs.com/en-US/targetcareers) | Posted Today |
+| **Twilio** | Remote - US | Software Engineer (L3) | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8470849) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=3e6802b86f726afd) | [Careers](https://jobs.twilio.com/) | 2026-12-10T16:45:26-05:00 |
+| **Waymo** | Mountain View, CA, USA; San Francisco, CA, USA | Research Scientist, World Action Model | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8469964) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=bdac8ad8a71281ff) | [Careers](https://boards.greenhouse.io/waymo) | 2026-12-10T15:41:22-05:00 |
+
+---
+
 ### 🕐 Batch at 2026-12-10 12:54:05 MST
 
 📊 **17 new jobs this batch:**

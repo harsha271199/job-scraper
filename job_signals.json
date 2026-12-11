@@ -17,7 +17,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:37.790098+00:00"
+      "captured_at": "2026-12-11T03:55:51.328265+00:00"
     },
     "c08824076e31dd41": {
       "id": "c08824076e31dd41",
@@ -64,7 +64,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:36.215822+00:00"
+      "captured_at": "2026-12-11T03:55:47.072699+00:00"
     },
     "be0c8bf490de0b2b": {
       "id": "be0c8bf490de0b2b",
@@ -119,7 +119,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:35.887057+00:00"
+      "captured_at": "2026-12-11T03:55:46.741280+00:00"
     },
     "d4b6b235f116a543": {
       "id": "d4b6b235f116a543",
@@ -137,7 +137,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:35.656885+00:00"
+      "captured_at": "2026-12-11T03:55:46.461512+00:00"
     },
     "5bfe8ca82c85d1b7": {
       "id": "5bfe8ca82c85d1b7",
@@ -189,55 +189,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:35.334087+00:00"
-    },
-    "693cfd7b276f26b2": {
-      "id": "693cfd7b276f26b2",
-      "company": "Booz Allen Hamilton",
-      "title": "Data Analyst",
-      "location": "Arlington, VA",
-      "apply_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Arlington-VA/Data-Analyst_R0255034",
-      "official_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs",
-      "posted": "Posted Today",
-      "profile": "data-analytics",
-      "detected_skills": [
-        "Stakeholder Management",
-        "Data Visualization",
-        "Communication",
-        "SQL",
-        "Python",
-        "KPI Reporting",
-        "Collaboration"
-      ],
-      "top_jd_skills": [
-        "Stakeholder Management",
-        "Data Visualization",
-        "Communication",
-        "SQL",
-        "Python",
-        "KPI Reporting",
-        "Collaboration"
-      ],
-      "verified_skills": [
-        "SQL",
-        "Python",
-        "KPI Reporting"
-      ],
-      "unverified_skills": [
-        "Stakeholder Management",
-        "Data Visualization",
-        "Communication",
-        "Collaboration"
-      ],
-      "signal_terms": [
-        "api",
-        "analytics",
-        "sql",
-        "python"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:34.975749+00:00"
+      "captured_at": "2026-12-11T03:55:46.074362+00:00"
     },
     "0dcc6cbbb252f2eb": {
       "id": "0dcc6cbbb252f2eb",
@@ -255,7 +207,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:34.389517+00:00"
+      "captured_at": "2026-12-11T03:55:45.207679+00:00"
     },
     "0efbd1d688fbc32d": {
       "id": "0efbd1d688fbc32d",
@@ -307,7 +259,2229 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:34.043934+00:00"
+      "captured_at": "2026-12-11T03:55:44.830143+00:00"
+    },
+    "94ebb9bd2d073a61": {
+      "id": "94ebb9bd2d073a61",
+      "company": "Citi",
+      "title": "Digital Software Engineer Intermediate Analyst Officer",
+      "location": "Irving Texas United States",
+      "apply_url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Digital-Software-Engineer-Intermediate-Analyst-Officer_261012155",
+      "official_url": "https://citi.wd5.myworkdayjobs.com/en-US/2",
+      "posted": "Posted Today",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:44.167907+00:00"
+    },
+    "8fd4353c7243c750": {
+      "id": "8fd4353c7243c750",
+      "company": "Apple",
+      "title": "Sr Software Engineer, GenAI Platform & Practice",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200698900-0836/sr-software-engineer-genai-platform-practice?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 09, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Generative AI"
+      ],
+      "top_jd_skills": [
+        "Generative AI"
+      ],
+      "verified_skills": [],
+      "unverified_skills": [
+        "Generative AI"
+      ],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:44.015882+00:00"
+    },
+    "2f54191b946d4fa6": {
+      "id": "2f54191b946d4fa6",
+      "company": "Apple",
+      "title": "iOS Software Engineer Voice Input/Dictation, Siri Dictation",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200698868-0836/ios-software-engineer-voice-input-dictation-siri-dictation?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 09, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:42.489806+00:00"
+    },
+    "43cbbf76fadd7344": {
+      "id": "43cbbf76fadd7344",
+      "company": "Okta",
+      "title": "Sr Site Reliability Engineer",
+      "location": "Washington D.C.",
+      "apply_url": "https://www.okta.com/company/careers/opportunity/8464073?gh_jid=8464073",
+      "official_url": "https://boards.greenhouse.io/okta",
+      "posted": "2026-12-08T14:14:35-05:00",
+      "profile": "cloud-devops",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "api"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:40.400327+00:00"
+    },
+    "68373a21d2d0af11": {
+      "id": "68373a21d2d0af11",
+      "company": "Mercury",
+      "title": "Software Engineering Intern - Summer 2027",
+      "location": "New York, NY or San Francisco, CA",
+      "apply_url": "https://job-boards.greenhouse.io/mercury/jobs/6284031004",
+      "official_url": "https://boards.greenhouse.io/mercury",
+      "posted": "2026-12-08T15:22:15-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "TypeScript",
+        "SQL",
+        "REST APIs",
+        "React"
+      ],
+      "top_jd_skills": [
+        "TypeScript",
+        "SQL",
+        "REST APIs",
+        "React"
+      ],
+      "verified_skills": [
+        "SQL",
+        "REST APIs"
+      ],
+      "unverified_skills": [
+        "TypeScript",
+        "React"
+      ],
+      "signal_terms": [
+        "api",
+        "sql"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:39.457411+00:00"
+    },
+    "a22a46a361f9855f": {
+      "id": "a22a46a361f9855f",
+      "company": "Apple",
+      "title": "Software Engineer, OS and System Services",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200683813-3337/software-engineer-os-and-system-services?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 08, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:38.745488+00:00"
+    },
+    "deee68f80beb3209": {
+      "id": "deee68f80beb3209",
+      "company": "Apple",
+      "title": "Software Engineer - Core OS Telemetry, CoreOS",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200664148-3543/software-engineer-core-os-telemetry-coreos?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 08, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:37.213063+00:00"
+    },
+    "ff272621e026f19f": {
+      "id": "ff272621e026f19f",
+      "company": "Apple",
+      "title": "Software Engineer (Framework Solutions), AI & Data Platforms (AiDP)",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200680196-3956/software-engineer-framework-solutions-ai-data-platforms-aidp?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 08, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:35.082710+00:00"
+    },
+    "129f01899d674ecb": {
+      "id": "129f01899d674ecb",
+      "company": "Apple",
+      "title": "Software Engineer (Framework Solutions), AI & Data Platforms (AiDP)",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200680196-0836/software-engineer-framework-solutions-ai-data-platforms-aidp?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 08, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:32.989469+00:00"
+    },
+    "47130a3111400ea8": {
+      "id": "47130a3111400ea8",
+      "company": "Apple",
+      "title": "Software Engineer (Framework Solutions), AI & Data Platforms (AiDP)",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200680196-0157/software-engineer-framework-solutions-ai-data-platforms-aidp?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 08, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:31.133462+00:00"
+    },
+    "a0c5e7ef65668dbe": {
+      "id": "a0c5e7ef65668dbe",
+      "company": "Apple",
+      "title": "Machine Learning Engineer - Proactive",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200698377-0836/machine-learning-engineer-proactive?team=MLAI",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 08, 2026",
+      "profile": "machine-learning",
+      "detected_skills": [
+        "Machine Learning"
+      ],
+      "top_jd_skills": [
+        "Machine Learning"
+      ],
+      "verified_skills": [
+        "Machine Learning"
+      ],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud",
+        "machine learning"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:29.283537+00:00"
+    },
+    "da152a581b853494": {
+      "id": "da152a581b853494",
+      "company": "SpaceX",
+      "title": "Software Engineer (Thermal & Fluid Analysis)",
+      "location": "Starbase, TX",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8976476002?gh_jid=8976476002",
+      "official_url": "https://new.spacex.com/careers",
+      "posted": "2026-12-08T19:08:32-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Python",
+        "JavaScript",
+        "C++",
+        "Git",
+        "HPC",
+        "Communication",
+        "Testing"
+      ],
+      "top_jd_skills": [
+        "Python",
+        "JavaScript",
+        "C++",
+        "Git",
+        "HPC",
+        "Communication",
+        "Testing"
+      ],
+      "verified_skills": [
+        "Python",
+        "JavaScript",
+        "Git",
+        "HPC"
+      ],
+      "unverified_skills": [
+        "C++",
+        "Communication",
+        "Testing"
+      ],
+      "signal_terms": [
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:27.471473+00:00"
+    },
+    "17758e9a4fa95bba": {
+      "id": "17758e9a4fa95bba",
+      "company": "Apple",
+      "title": "iOS Software Engineer, Health Research",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200698642-3956/ios-software-engineer-health-research?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 09, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:27.016914+00:00"
+    },
+    "f622f54c309f11c0": {
+      "id": "f622f54c309f11c0",
+      "company": "Snowflake",
+      "title": "Senio Software Engineer",
+      "location": "US-CA-Menlo Park",
+      "apply_url": "https://jobs.ashbyhq.com/snowflake/0feab5e1-6c73-4fe6-818f-22abfc064c14",
+      "official_url": "https://careers.snowflake.com/us/en",
+      "posted": "2026-12-09T00:58:52.017+00:00",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:25.398823+00:00"
+    },
+    "35bdb87cd16120ef": {
+      "id": "35bdb87cd16120ef",
+      "company": "Snowflake",
+      "title": "Analytics Engineer",
+      "location": "US-CA-Dublin",
+      "apply_url": "https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a",
+      "official_url": "https://careers.snowflake.com/us/en",
+      "posted": "2026-12-09T00:59:46.013+00:00",
+      "profile": "data-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "analytics"
+      ],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:24.993596+00:00"
+    },
+    "149bf46a337a9313": {
+      "id": "149bf46a337a9313",
+      "company": "Snowflake",
+      "title": "Software Engineer - Cortex Tools",
+      "location": "US-CA-Menlo Park",
+      "apply_url": "https://jobs.ashbyhq.com/snowflake/c777f6ca-09f5-477c-80d9-39d5e677de83",
+      "official_url": "https://careers.snowflake.com/us/en",
+      "posted": "2026-12-07T16:10:10.661+00:00",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:24.474749+00:00"
+    },
+    "f5cd500af14d8425": {
+      "id": "f5cd500af14d8425",
+      "company": "Pinterest",
+      "title": "Software Engineer Intern, AI Enablement (USA)",
+      "location": "San Francisco, CA, US; Seattle, WA, US",
+      "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
+      "official_url": "https://www.pinterestcareers.com/jobs/",
+      "posted": "2026-12-07T12:07:52-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Go",
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++",
+        "GitHub",
+        "Machine Learning",
+        "Collaboration"
+      ],
+      "top_jd_skills": [
+        "Go",
+        "Python",
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "C++",
+        "GitHub",
+        "Machine Learning",
+        "Collaboration"
+      ],
+      "verified_skills": [
+        "Python",
+        "JavaScript",
+        "GitHub",
+        "Machine Learning"
+      ],
+      "unverified_skills": [
+        "Go",
+        "Java",
+        "TypeScript",
+        "C++",
+        "Collaboration"
+      ],
+      "signal_terms": [
+        "machine learning",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:24.068355+00:00"
+    },
+    "40198fce00b2414a": {
+      "id": "40198fce00b2414a",
+      "company": "Notion",
+      "title": "Software Engineer, Infrastructure Security",
+      "location": "San Francisco, California",
+      "apply_url": "https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d",
+      "official_url": "https://jobs.ashbyhq.com/notion",
+      "posted": "2026-12-07T16:28:09.299+00:00",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:23.648881+00:00"
+    },
+    "2edba28df61a9a8f": {
+      "id": "2edba28df61a9a8f",
+      "company": "G2",
+      "title": "AI Engineering Intern",
+      "location": "Chicago, IL",
+      "apply_url": "https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537",
+      "official_url": "https://jobs.ashbyhq.com/g2",
+      "posted": "2026-12-07T22:49:33.169+00:00",
+      "profile": "machine-learning",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:23.502243+00:00"
+    },
+    "cd74f98d550f6ec5": {
+      "id": "cd74f98d550f6ec5",
+      "company": "Apple",
+      "title": "Software Engineer, Production Systems",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200698235-3543/software-engineer-production-systems?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 07, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:22.921704+00:00"
+    },
+    "b61e3c93407190c4": {
+      "id": "b61e3c93407190c4",
+      "company": "Apple",
+      "title": "Software Engineer, AI Tools - Retail & Marcom Engineering",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200693630-0157/software-engineer-ai-tools-retail-marcom-engineering?team=CORSV",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 07, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:21.102556+00:00"
+    },
+    "4d04d209562f5c0a": {
+      "id": "4d04d209562f5c0a",
+      "company": "Apple",
+      "title": "Home Energy Software Engineer",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200693245-0836/home-energy-software-engineer?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 07, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:19.396806+00:00"
+    },
+    "b6196dc4ad025f29": {
+      "id": "b6196dc4ad025f29",
+      "company": "Woven by Toyota",
+      "title": "Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship)",
+      "location": "Palo Alto, CA",
+      "apply_url": "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd",
+      "official_url": "https://jobs.lever.co/woven-by-toyota",
+      "posted": "2026-12-08 00:07",
+      "profile": "machine-learning",
+      "detected_skills": [
+        "Machine Learning",
+        "Deep Learning",
+        "Computer Vision",
+        "Communication",
+        "Python",
+        "PyTorch",
+        "LLM Fine-Tuning",
+        "Collaboration",
+        "Testing"
+      ],
+      "top_jd_skills": [
+        "Machine Learning",
+        "Deep Learning",
+        "Computer Vision",
+        "Communication",
+        "Python",
+        "PyTorch",
+        "LLM Fine-Tuning",
+        "Collaboration",
+        "Testing"
+      ],
+      "verified_skills": [
+        "Machine Learning",
+        "Python",
+        "PyTorch",
+        "LLM Fine-Tuning"
+      ],
+      "unverified_skills": [
+        "Deep Learning",
+        "Computer Vision",
+        "Communication",
+        "Collaboration",
+        "Testing"
+      ],
+      "signal_terms": [
+        "cloud",
+        "machine learning",
+        "deep learning",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:17.408221+00:00"
+    },
+    "ed5369cc76e75b48": {
+      "id": "ed5369cc76e75b48",
+      "company": "Apple",
+      "title": "Wireless Bluetooth Software Engineer, Wireless Technologies & Ecosystems",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200694595-3543/wireless-bluetooth-software-engineer-wireless-technologies-ecosystems?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 07, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:17.191415+00:00"
+    },
+    "e43ee975219b48dd": {
+      "id": "e43ee975219b48dd",
+      "company": "Apple",
+      "title": "Systems Software Engineer, Vision Products Team",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200698017-3956/systems-software-engineer-vision-products-team?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 05, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:15.283679+00:00"
+    },
+    "c2d4df0777649193": {
+      "id": "c2d4df0777649193",
+      "company": "Motorola Solutions",
+      "title": "Portfolio Data Analyst",
+      "location": "Chicago, IL, More...",
+      "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Chicago-IL/Portfolio-Data-Analyst_R70384",
+      "official_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers",
+      "posted": "Posted Yesterday",
+      "profile": "data-analytics",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:13.405230+00:00"
+    },
+    "ba674f253d4166e0": {
+      "id": "ba674f253d4166e0",
+      "company": "Opendoor",
+      "title": "Applied Scientist, Growth",
+      "location": "Miami, FL · Seattle, WA",
+      "apply_url": "https://www.opendoor.com/careers/open-positions/jobs/applied-scientist-growth-d9e0a5b4-9768-4938-89d0-e9472547b23a",
+      "official_url": "https://www.opendoor.com/careers/open-positions",
+      "posted": "N/A",
+      "profile": "machine-learning",
+      "detected_skills": [
+        "Statistics",
+        "Machine Learning",
+        "Python",
+        "Apache Spark"
+      ],
+      "top_jd_skills": [
+        "Statistics",
+        "Machine Learning",
+        "Python",
+        "Apache Spark"
+      ],
+      "verified_skills": [
+        "Machine Learning",
+        "Python",
+        "Apache Spark"
+      ],
+      "unverified_skills": [
+        "Statistics"
+      ],
+      "signal_terms": [
+        "machine learning",
+        "dashboard",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:13.239789+00:00"
+    },
+    "e27e3f3945d3a146": {
+      "id": "e27e3f3945d3a146",
+      "company": "Zoox",
+      "title": "Machine Learning Engineer - Behavior Integration",
+      "location": "Foster City, CA",
+      "apply_url": "https://jobs.lever.co/zoox/efea385b-ccc1-4f07-b0be-0e9c82bd7b07",
+      "official_url": "https://jobs.lever.co/zoox",
+      "posted": "2026-12-01 23:51",
+      "profile": "machine-learning",
+      "detected_skills": [
+        "Machine Learning",
+        "LLM Fine-Tuning",
+        "C++",
+        "Python",
+        "Deep Learning"
+      ],
+      "top_jd_skills": [
+        "Machine Learning",
+        "LLM Fine-Tuning",
+        "C++",
+        "Python",
+        "Deep Learning"
+      ],
+      "verified_skills": [
+        "Machine Learning",
+        "LLM Fine-Tuning",
+        "Python"
+      ],
+      "unverified_skills": [
+        "C++",
+        "Deep Learning"
+      ],
+      "signal_terms": [
+        "machine learning",
+        "deep learning",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:13.055482+00:00"
+    },
+    "76340d1782767a00": {
+      "id": "76340d1782767a00",
+      "company": "SpaceX",
+      "title": "Software Engineer, Consumer Subscriptions",
+      "location": "Palo Alto, CA",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8971811002?gh_jid=8971811002",
+      "official_url": "https://new.spacex.com/careers",
+      "posted": "2026-12-03T18:42:33-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Distributed Systems",
+        "A/B Testing",
+        "Testing",
+        "Go",
+        "Python",
+        "Java"
+      ],
+      "top_jd_skills": [
+        "Distributed Systems",
+        "A/B Testing",
+        "Testing",
+        "Go",
+        "Python",
+        "Java"
+      ],
+      "verified_skills": [
+        "Python"
+      ],
+      "unverified_skills": [
+        "Distributed Systems",
+        "A/B Testing",
+        "Testing",
+        "Go",
+        "Java"
+      ],
+      "signal_terms": [
+        "distributed systems",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:12.636922+00:00"
+    },
+    "085b7ce2cb159e1d": {
+      "id": "085b7ce2cb159e1d",
+      "company": "SoFi",
+      "title": "Software Engineer, Data Platform",
+      "location": "Seattle, Washington",
+      "apply_url": "https://sofi.com/careers/job/8223788003?gh_jid=8223788003",
+      "official_url": "https://boards.greenhouse.io/sofi",
+      "posted": "2026-12-03T16:54:08-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Monitoring"
+      ],
+      "top_jd_skills": [
+        "Monitoring"
+      ],
+      "verified_skills": [],
+      "unverified_skills": [
+        "Monitoring"
+      ],
+      "signal_terms": [
+        "monitoring"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:12.212991+00:00"
+    },
+    "0776e5088fcb5c37": {
+      "id": "0776e5088fcb5c37",
+      "company": "Docker",
+      "title": "[CONTRACT] Part-Time Finance Data Analyst",
+      "location": "United States",
+      "apply_url": "https://jobs.ashbyhq.com/docker/a5d44ba7-1f43-43cf-bbc3-498c78acdb0a",
+      "official_url": "https://jobs.ashbyhq.com/docker",
+      "posted": "2026-12-04T00:04:05.432+00:00",
+      "profile": "data-analytics",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:10.129344+00:00"
+    },
+    "22ac3772a2cb11cc": {
+      "id": "22ac3772a2cb11cc",
+      "company": "Apple",
+      "title": "Software Engineer - Universal Media",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200670706-3543/software-engineer-universal-media?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 03, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:09.982999+00:00"
+    },
+    "788f0b9a4292a188": {
+      "id": "788f0b9a4292a188",
+      "company": "Apple",
+      "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200697834-3337/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 04, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Distributed Systems"
+      ],
+      "top_jd_skills": [
+        "Distributed Systems"
+      ],
+      "verified_skills": [],
+      "unverified_skills": [
+        "Distributed Systems"
+      ],
+      "signal_terms": [
+        "distributed systems",
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:07.862761+00:00"
+    },
+    "cee198320b91bb44": {
+      "id": "cee198320b91bb44",
+      "company": "Apple",
+      "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200697834-0776/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 04, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Distributed Systems"
+      ],
+      "top_jd_skills": [
+        "Distributed Systems"
+      ],
+      "verified_skills": [],
+      "unverified_skills": [
+        "Distributed Systems"
+      ],
+      "signal_terms": [
+        "distributed systems",
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:05.526672+00:00"
+    },
+    "f3d362e20a63d24e": {
+      "id": "f3d362e20a63d24e",
+      "company": "Apple",
+      "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200697834-0953/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 04, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Distributed Systems"
+      ],
+      "top_jd_skills": [
+        "Distributed Systems"
+      ],
+      "verified_skills": [],
+      "unverified_skills": [
+        "Distributed Systems"
+      ],
+      "signal_terms": [
+        "distributed systems",
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:03.056643+00:00"
+    },
+    "feea6ba2168cdb9f": {
+      "id": "feea6ba2168cdb9f",
+      "company": "Apple",
+      "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200697834-0157/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 04, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Distributed Systems"
+      ],
+      "top_jd_skills": [
+        "Distributed Systems"
+      ],
+      "verified_skills": [],
+      "unverified_skills": [
+        "Distributed Systems"
+      ],
+      "signal_terms": [
+        "distributed systems",
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:55:00.232043+00:00"
+    },
+    "5707ee58a03d680d": {
+      "id": "5707ee58a03d680d",
+      "company": "Apple",
+      "title": "DevOps Engineer, G&A Solutions Engineering (GSE)",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200697414-0157/devops-engineer-g-a-solutions-engineering-gse?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 04, 2026",
+      "profile": "cloud-devops",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:57.531028+00:00"
+    },
+    "4c7a3a40af3b6a8c": {
+      "id": "4c7a3a40af3b6a8c",
+      "company": "Twitch",
+      "title": "Software Engineer I, Ads",
+      "location": "San Francisco, CA",
+      "apply_url": "https://job-boards.greenhouse.io/twitch/jobs/8971865002",
+      "official_url": "https://boards.greenhouse.io/twitch",
+      "posted": "2026-12-04T13:45:32-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Data Modeling",
+        "Large Language Models",
+        "Go",
+        "TypeScript",
+        "React",
+        "AWS"
+      ],
+      "top_jd_skills": [
+        "Data Modeling",
+        "Large Language Models",
+        "Go",
+        "TypeScript",
+        "React",
+        "AWS"
+      ],
+      "verified_skills": [
+        "Data Modeling",
+        "AWS"
+      ],
+      "unverified_skills": [
+        "Large Language Models",
+        "Go",
+        "TypeScript",
+        "React"
+      ],
+      "signal_terms": [
+        "streaming",
+        "data modeling",
+        "schema design",
+        "llm"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:55.772476+00:00"
+    },
+    "affcf73d0c0ecc89": {
+      "id": "affcf73d0c0ecc89",
+      "company": "Spotify",
+      "title": "2027 Summer Internship, Research Scientist - PhD, Personalization (New York City)",
+      "location": "New York, NY",
+      "apply_url": "https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94",
+      "official_url": "https://jobs.lever.co/spotify",
+      "posted": "2026-11-30 20:53",
+      "profile": "machine-learning",
+      "detected_skills": [
+        "Machine Learning",
+        "Go",
+        "Large Language Models",
+        "Statistics",
+        "Networking",
+        "NLP",
+        "Collaboration"
+      ],
+      "top_jd_skills": [
+        "Machine Learning",
+        "Go",
+        "Large Language Models",
+        "Statistics",
+        "Networking",
+        "NLP",
+        "Collaboration"
+      ],
+      "verified_skills": [
+        "Machine Learning"
+      ],
+      "unverified_skills": [
+        "Go",
+        "Large Language Models",
+        "Statistics",
+        "Networking",
+        "NLP",
+        "Collaboration"
+      ],
+      "signal_terms": [
+        "machine learning",
+        "llm"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:55.499857+00:00"
+    },
+    "0ab333bb5d52f33f": {
+      "id": "0ab333bb5d52f33f",
+      "company": "Spotify",
+      "title": "2027 Summer Internship, Research Scientist - PhD, Content Platform (New York City)",
+      "location": "New York, NY",
+      "apply_url": "https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56",
+      "official_url": "https://jobs.lever.co/spotify",
+      "posted": "2026-11-30 20:54",
+      "profile": "machine-learning",
+      "detected_skills": [
+        "NLP",
+        "Large Language Models",
+        "Machine Learning",
+        "Go",
+        "Computer Vision",
+        "Statistics",
+        "Networking"
+      ],
+      "top_jd_skills": [
+        "NLP",
+        "Large Language Models",
+        "Machine Learning",
+        "Go",
+        "Computer Vision",
+        "Statistics",
+        "Networking"
+      ],
+      "verified_skills": [
+        "Machine Learning"
+      ],
+      "unverified_skills": [
+        "NLP",
+        "Large Language Models",
+        "Go",
+        "Computer Vision",
+        "Statistics",
+        "Networking"
+      ],
+      "signal_terms": [
+        "machine learning",
+        "llm"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:55.262965+00:00"
+    },
+    "70f83b4e7dedee1e": {
+      "id": "70f83b4e7dedee1e",
+      "company": "Instacart",
+      "title": "Software Engineer II, - Ads",
+      "location": "Canada - Remote (ON, AB, BC, or NS Only)",
+      "apply_url": "https://instacart.careers/job/?gh_jid=8435070",
+      "official_url": "https://boards.greenhouse.io/instacart",
+      "posted": "2026-12-04T12:29:04-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "llm",
+        "analytics"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:54.853363+00:00"
+    },
+    "e9d8fb8066f901c8": {
+      "id": "e9d8fb8066f901c8",
+      "company": "General Motors",
+      "title": "Product Software Engineering Designer - NX & CAD Designer",
+      "location": "Warren, Michigan, United States of America",
+      "apply_url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/Engineering-Designer_JR-202624033",
+      "official_url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM",
+      "posted": "Posted Today",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Testing",
+        "Git",
+        "Communication",
+        "C#",
+        "GitHub",
+        "Data Quality",
+        "Problem Solving",
+        "Stakeholder Management"
+      ],
+      "top_jd_skills": [
+        "Testing",
+        "Git",
+        "Communication",
+        "C#",
+        "GitHub",
+        "Data Quality",
+        "Problem Solving",
+        "Stakeholder Management"
+      ],
+      "verified_skills": [
+        "Git",
+        "GitHub",
+        "Data Quality"
+      ],
+      "unverified_skills": [
+        "Testing",
+        "Communication",
+        "C#",
+        "Problem Solving",
+        "Stakeholder Management"
+      ],
+      "signal_terms": [
+        "elt",
+        "api",
+        "data quality"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:53.789085+00:00"
+    },
+    "b0612a2864f0e80c": {
+      "id": "b0612a2864f0e80c",
+      "company": "Coinbase",
+      "title": "Software Engineer",
+      "location": "Remote - USA",
+      "apply_url": "https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733",
+      "official_url": "https://www.coinbase.com/careers/positions",
+      "posted": "2026-12-04T11:46:04-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Large Language Models",
+        "Go",
+        "Python",
+        "Snowflake",
+        "Looker",
+        "Generative AI",
+        "Statistics"
+      ],
+      "top_jd_skills": [
+        "Large Language Models",
+        "Go",
+        "Python",
+        "Snowflake",
+        "Looker",
+        "Generative AI",
+        "Statistics"
+      ],
+      "verified_skills": [
+        "Python"
+      ],
+      "unverified_skills": [
+        "Large Language Models",
+        "Go",
+        "Snowflake",
+        "Looker",
+        "Generative AI",
+        "Statistics"
+      ],
+      "signal_terms": [
+        "api",
+        "llm",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:53.176568+00:00"
+    },
+    "ea60f5dd95d7dee1": {
+      "id": "ea60f5dd95d7dee1",
+      "company": "Chime",
+      "title": "Software Engineer",
+      "location": "San Francisco, CA, USA",
+      "apply_url": "https://boards.greenhouse.io/chime/jobs/8944925002?gh_jid=8944925002",
+      "official_url": "https://boards.greenhouse.io/chime",
+      "posted": "2026-12-04T13:49:58-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Testing",
+        "Observability",
+        "Experimentation",
+        "NoSQL",
+        "Communication",
+        "REST APIs"
+      ],
+      "top_jd_skills": [
+        "Testing",
+        "Observability",
+        "Experimentation",
+        "NoSQL",
+        "Communication",
+        "REST APIs"
+      ],
+      "verified_skills": [
+        "REST APIs"
+      ],
+      "unverified_skills": [
+        "Testing",
+        "Observability",
+        "Experimentation",
+        "NoSQL",
+        "Communication"
+      ],
+      "signal_terms": [
+        "api",
+        "observability",
+        "sql"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:52.859412+00:00"
+    },
+    "b683c6ac4891d849": {
+      "id": "b683c6ac4891d849",
+      "company": "OpenAI",
+      "title": "Software Engineer, Safety Data Flywheel",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-12-04T23:03:52.380+00:00",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:52.217676+00:00"
+    },
+    "b8d04da139cc8ca3": {
+      "id": "b8d04da139cc8ca3",
+      "company": "OpenAI",
+      "title": "Data Scientist, Experimentation Partnerships",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-12-04T22:39:17.430+00:00",
+      "profile": "machine-learning",
+      "detected_skills": [
+        "Experimentation"
+      ],
+      "top_jd_skills": [
+        "Experimentation"
+      ],
+      "verified_skills": [],
+      "unverified_skills": [
+        "Experimentation"
+      ],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:51.870546+00:00"
+    },
+    "354a641f7655938f": {
+      "id": "354a641f7655938f",
+      "company": "Flexport",
+      "title": "Software Engineer II, Warehouse Management Systems",
+      "location": "Bellevue, Washington, United States",
+      "apply_url": "https://job-boards.greenhouse.io/flexport/jobs/8448613",
+      "official_url": "https://boards.greenhouse.io/flexport",
+      "posted": "2026-12-04T18:31:21-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "REST APIs",
+        "Testing",
+        "Monitoring",
+        "System Design",
+        "Machine Learning",
+        "Java",
+        "React",
+        "TypeScript",
+        "JavaScript"
+      ],
+      "top_jd_skills": [
+        "REST APIs",
+        "Testing",
+        "Monitoring",
+        "System Design",
+        "Machine Learning",
+        "Java",
+        "React",
+        "TypeScript",
+        "JavaScript"
+      ],
+      "verified_skills": [
+        "REST APIs",
+        "Machine Learning",
+        "JavaScript"
+      ],
+      "unverified_skills": [
+        "Testing",
+        "Monitoring",
+        "System Design",
+        "Java",
+        "React",
+        "TypeScript"
+      ],
+      "signal_terms": [
+        "api",
+        "monitoring",
+        "machine learning",
+        "llm"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:51.507625+00:00"
+    },
+    "754dbf11fd5ebd93": {
+      "id": "754dbf11fd5ebd93",
+      "company": "Apple",
+      "title": "Software Engineer, Applied ML Connected Experiences, Sensing & Connectivity",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200697971-3543/software-engineer-applied-ml-connected-experiences-sensing-connectivity?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 05, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Machine Learning"
+      ],
+      "top_jd_skills": [
+        "Machine Learning"
+      ],
+      "verified_skills": [
+        "Machine Learning"
+      ],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:51.230313+00:00"
+    },
+    "fe8592934050586f": {
+      "id": "fe8592934050586f",
+      "company": "Apple",
+      "title": "Software Engineer, Apple Services Engineering",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200697977-3337/software-engineer-apple-services-engineering?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 04, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:49.337680+00:00"
+    },
+    "0b5438b608381732": {
+      "id": "0b5438b608381732",
+      "company": "Apple",
+      "title": "Software Engineer, Apple Services Engineering",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200697977-3577/software-engineer-apple-services-engineering?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 04, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:47.338262+00:00"
+    },
+    "e7cf8d22f95ca408": {
+      "id": "e7cf8d22f95ca408",
+      "company": "Apple",
+      "title": "Incubation Software Engineer - Proactive",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200698026-0836/incubation-software-engineer-proactive?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 05, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:45.093315+00:00"
+    },
+    "5e0427fafe457ab6": {
+      "id": "5e0427fafe457ab6",
+      "company": "Snap",
+      "title": "Software Engineer, Audio, Level 4",
+      "location": "Los Angeles; San Diego",
+      "apply_url": "https://careers.snap.com/job?id=R0047695",
+      "official_url": "https://careers.snap.com/jobs",
+      "posted": "N/A",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Communication",
+        "Testing",
+        "Linux",
+        "C++",
+        "Python",
+        "Stakeholder Management",
+        "Collaboration"
+      ],
+      "top_jd_skills": [
+        "Communication",
+        "Testing",
+        "Linux",
+        "C++",
+        "Python",
+        "Stakeholder Management",
+        "Collaboration"
+      ],
+      "verified_skills": [
+        "Python"
+      ],
+      "unverified_skills": [
+        "Communication",
+        "Testing",
+        "Linux",
+        "C++",
+        "Stakeholder Management",
+        "Collaboration"
+      ],
+      "signal_terms": [
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:43.481277+00:00"
+    },
+    "db5abb40cd3f9ce8": {
+      "id": "db5abb40cd3f9ce8",
+      "company": "PayPal",
+      "title": "Sr Data Scientist",
+      "location": "San Jose, California, United States of America",
+      "apply_url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Data-Scientist_R0139612",
+      "official_url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs",
+      "posted": "Posted Yesterday",
+      "profile": "machine-learning",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:43.191080+00:00"
+    },
+    "249edc784e7e32ad": {
+      "id": "249edc784e7e32ad",
+      "company": "Snowflake",
+      "title": "Internal Audit Data Analyst",
+      "location": "US-CA-Menlo Park",
+      "apply_url": "https://jobs.ashbyhq.com/snowflake/5e632192-8da3-41e6-b024-c1940e4a4010",
+      "official_url": "https://careers.snowflake.com/us/en",
+      "posted": "2026-12-10T14:46:24.546+00:00",
+      "profile": "data-analytics",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:43.047814+00:00"
+    },
+    "0857ba5811e5fcc6": {
+      "id": "0857ba5811e5fcc6",
+      "company": "OpenAI",
+      "title": "Applied Scientist, Life Sciences - Small Molecular Design",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/402b4466-0318-4e4e-ae0e-16c12dc4d982",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-12-10T16:04:28.535+00:00",
+      "profile": "machine-learning",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:42.982309+00:00"
+    },
+    "4aba3bcbc726fc47": {
+      "id": "4aba3bcbc726fc47",
+      "company": "OpenAI",
+      "title": "Applied Scientist, Life Sciences - Protein Design",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/2ff4d4f2-2794-487c-ae9e-2e8119229a99",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-12-10T16:04:26.563+00:00",
+      "profile": "machine-learning",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:42.917705+00:00"
+    },
+    "899484f70550e5f1": {
+      "id": "899484f70550e5f1",
+      "company": "OpenAI",
+      "title": "Applied Scientist, Life Sciences - Molecular Biology",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/fd8dadd2-64c9-4465-8868-dc32cdc8271d",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-12-10T16:04:15.273+00:00",
+      "profile": "machine-learning",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:42.858004+00:00"
+    },
+    "9c65a5e0f8afddd8": {
+      "id": "9c65a5e0f8afddd8",
+      "company": "OpenAI",
+      "title": "Applied Scientist, Life Sciences - Microbiology",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/537d8432-d351-4bc8-9243-d9c7a47e707c",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-12-10T16:04:34.322+00:00",
+      "profile": "machine-learning",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:42.793638+00:00"
+    },
+    "2d0f6423ad34bcdc": {
+      "id": "2d0f6423ad34bcdc",
+      "company": "OpenAI",
+      "title": "Applied Scientist, Life Sciences - Medicinal Chemistry",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/b8e2e1ba-90b6-4d59-a145-69a3f9f6808a",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-12-10T16:04:32.126+00:00",
+      "profile": "machine-learning",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:42.742517+00:00"
+    },
+    "03151d7a252cd4f3": {
+      "id": "03151d7a252cd4f3",
+      "company": "OpenAI",
+      "title": "Applied Scientist, Life Sciences - Genomics",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/92427d56-1621-4662-b71e-c1166f51e5ed",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-12-10T16:04:30.262+00:00",
+      "profile": "machine-learning",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:42.685838+00:00"
+    },
+    "ca5dc30fab5817f0": {
+      "id": "ca5dc30fab5817f0",
+      "company": "OpenAI",
+      "title": "Applied Scientist, Life Sciences - Computational Chemistry",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/92762061-bc95-4569-b55e-8e019ec09018",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-12-10T16:04:36.276+00:00",
+      "profile": "machine-learning",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:42.637200+00:00"
+    },
+    "2efd9b6819543091": {
+      "id": "2efd9b6819543091",
+      "company": "OpenAI",
+      "title": "Applied Scientist, Life Sciences - Computational Biology",
+      "location": "San Francisco",
+      "apply_url": "https://jobs.ashbyhq.com/openai/d2b97783-e212-4914-beda-5646c14581e1",
+      "official_url": "https://openai.com/careers/search/",
+      "posted": "2026-12-10T16:04:38.881+00:00",
+      "profile": "machine-learning",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:42.585439+00:00"
+    },
+    "f12d3c497b87590d": {
+      "id": "f12d3c497b87590d",
+      "company": "Citi",
+      "title": "Forward Deployed AI Engineer, Credit, Officer",
+      "location": "New York New York United States",
+      "apply_url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Forward-Deployed-AI-Engineer--Credit--Officer_261013844",
+      "official_url": "https://citi.wd5.myworkdayjobs.com/en-US/2",
+      "posted": "Posted Today",
+      "profile": "machine-learning",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:42.525553+00:00"
+    },
+    "d9b43cdaf3a5d787": {
+      "id": "d9b43cdaf3a5d787",
+      "company": "Booz Allen Hamilton",
+      "title": "DevOps Engineer",
+      "location": "McLean, VA",
+      "apply_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/McLean-VA/DevOps-Engineer_R0253745",
+      "official_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs",
+      "posted": "Posted Today",
+      "profile": "cloud-devops",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:42.315283+00:00"
+    },
+    "a6871eb8f22e82df": {
+      "id": "a6871eb8f22e82df",
+      "company": "Booz Allen Hamilton",
+      "title": "DevOps Engineer",
+      "location": "Arlington, VA",
+      "apply_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Arlington-VA/DevOps-Engineer_R0253740",
+      "official_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs",
+      "posted": "Posted Today",
+      "profile": "cloud-devops",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:42.022518+00:00"
+    },
+    "ba913f024761c03e": {
+      "id": "ba913f024761c03e",
+      "company": "Booz Allen Hamilton",
+      "title": "DevOps Engineer",
+      "location": "McLean, VA",
+      "apply_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/McLean-VA/DevOps-Engineer_R0253779",
+      "official_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs",
+      "posted": "Posted Today",
+      "profile": "cloud-devops",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:41.874747+00:00"
+    },
+    "9c1353559e1497db": {
+      "id": "9c1353559e1497db",
+      "company": "Boeing",
+      "title": "Mission Systems Software Engineer (Associate or Experienced)",
+      "location": "USA - Mesa, AZ",
+      "apply_url": "https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Mesa-AZ/Mission-Systems-Software-Engineer--Associate-or-Experienced-_JR2026531533-1",
+      "official_url": "https://boeing.wd1.myworkdayjobs.com/en-US/external_careers",
+      "posted": "Posted Today",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:41.693262+00:00"
+    },
+    "c7cbda6078ac2335": {
+      "id": "c7cbda6078ac2335",
+      "company": "Boeing",
+      "title": "Data Scientist",
+      "location": "USA - Tukwila, WA",
+      "apply_url": "https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Tukwila-WA/Data-Scientist_JR2026530371-1",
+      "official_url": "https://boeing.wd1.myworkdayjobs.com/en-US/external_careers",
+      "posted": "Posted Today",
+      "profile": "machine-learning",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:41.564527+00:00"
+    },
+    "eaa88c7f599a6320": {
+      "id": "eaa88c7f599a6320",
+      "company": "Apple",
+      "title": "Data Engineer, Apple Ads",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200698920-0836/data-engineer-apple-ads?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 10, 2026",
+      "profile": "data-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:41.308079+00:00"
+    },
+    "14c13dfe3f419053": {
+      "id": "14c13dfe3f419053",
+      "company": "Target",
+      "title": "Sr Engineer - Database Platform Engineering",
+      "location": "7000 Target Pkwy N, Brooklyn Park,MN 55445-4301",
+      "apply_url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/7000-Target-Pkwy-N-Brooklyn-ParkMN-55445-4301/Sr-Engineer---Database-Platform-Engineering_R0000454141",
+      "official_url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers",
+      "posted": "Posted Today",
+      "profile": "cloud-devops",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:37.990874+00:00"
+    },
+    "f22859815b24decd": {
+      "id": "f22859815b24decd",
+      "company": "Stripe",
+      "title": "Recruiting Biz Ops - Business Analyst",
+      "location": "US-Remote, Chicago, Atlanta",
+      "apply_url": "https://stripe.com/jobs/search?gh_jid=8404120",
+      "official_url": "https://stripe.com/careers/search",
+      "posted": "2026-12-07T16:21:25-05:00",
+      "profile": "data-analytics",
+      "detected_skills": [
+        "Communication",
+        "Data Visualization",
+        "Dashboarding",
+        "Stakeholder Management",
+        "Data Quality",
+        "Business Intelligence",
+        "Go",
+        "ETL/ELT"
+      ],
+      "top_jd_skills": [
+        "Communication",
+        "Data Visualization",
+        "Dashboarding",
+        "Stakeholder Management",
+        "Data Quality",
+        "Business Intelligence",
+        "Go",
+        "ETL/ELT"
+      ],
+      "verified_skills": [
+        "Data Quality",
+        "ETL/ELT"
+      ],
+      "unverified_skills": [
+        "Communication",
+        "Data Visualization",
+        "Dashboarding",
+        "Stakeholder Management",
+        "Business Intelligence",
+        "Go"
+      ],
+      "signal_terms": [
+        "data pipeline",
+        "api",
+        "data quality",
+        "analytics",
+        "dashboard",
+        "business intelligence"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:37.775825+00:00"
+    },
+    "0efc4eb7bfb5d587": {
+      "id": "0efc4eb7bfb5d587",
+      "company": "Roblox",
+      "title": "[2027] Data Scientist - PhD Early Career - Economy",
+      "location": "San Mateo, CA, United States",
+      "apply_url": "https://careers.roblox.com/jobs/8379556?gh_jid=8379556",
+      "official_url": "https://careers.roblox.com/",
+      "posted": "2026-12-10T19:58:22-05:00",
+      "profile": "machine-learning",
+      "detected_skills": [
+        "Machine Learning",
+        "Statistics",
+        "Experimentation",
+        "A/B Testing",
+        "Testing",
+        "Python",
+        "Data Quality",
+        "Data Validation",
+        "Communication"
+      ],
+      "top_jd_skills": [
+        "Machine Learning",
+        "Statistics",
+        "Experimentation",
+        "A/B Testing",
+        "Testing",
+        "Python",
+        "Data Quality",
+        "Data Validation",
+        "Communication"
+      ],
+      "verified_skills": [
+        "Machine Learning",
+        "Python",
+        "Data Quality",
+        "Data Validation"
+      ],
+      "unverified_skills": [
+        "Statistics",
+        "Experimentation",
+        "A/B Testing",
+        "Testing",
+        "Communication"
+      ],
+      "signal_terms": [
+        "elt",
+        "machine learning",
+        "analytics",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:37.363232+00:00"
+    },
+    "2cd30205aaa0ca37": {
+      "id": "2cd30205aaa0ca37",
+      "company": "PayPal",
+      "title": "Software Engineer",
+      "location": "Scottsdale, Arizona, United States of America",
+      "apply_url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Scottsdale-Arizona-United-States-of-America/Software-Engineer_R0139624",
+      "official_url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs",
+      "posted": "Posted Today",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:36.996015+00:00"
+    },
+    "921739810466eada": {
+      "id": "921739810466eada",
+      "company": "Nvidia",
+      "title": "Research Scientist, Advanced Packaging - PhD New College Grad 2027",
+      "location": "US, CA, Santa Clara",
+      "apply_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Advanced-Packaging---PhD-New-College-Grad-2027_JR2031378",
+      "official_url": "https://jobs.nvidia.com/",
+      "posted": "Posted Today",
+      "profile": "general-technical",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:36.237222+00:00"
+    },
+    "c40aad76e164c3d9": {
+      "id": "c40aad76e164c3d9",
+      "company": "Motorola Solutions",
+      "title": "Audio Software Engineering Intern (Summer 2027)",
+      "location": "Plantation, FL",
+      "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567",
+      "official_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers",
+      "posted": "Posted Today",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:36.079485+00:00"
+    },
+    "9bc595264903262f": {
+      "id": "9bc595264903262f",
+      "company": "Apple",
+      "title": "Systems Software Engineer, Compute",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200699187-0836/systems-software-engineer-compute?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 11, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:35.958737+00:00"
+    },
+    "87ee440c3fa874e2": {
+      "id": "87ee440c3fa874e2",
+      "company": "Apple",
+      "title": "Sr Software Engineer",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200699096-3337/sr-software-engineer?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 10, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:34.101531+00:00"
+    },
+    "d7b029662674640c": {
+      "id": "d7b029662674640c",
+      "company": "Apple",
+      "title": "Software Engineer, Enterprise Technology Services",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200647370-0157/software-engineer-enterprise-technology-services?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 10, 2026",
+      "profile": "software-engineering",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:32.254873+00:00"
+    },
+    "18f8618fb4057a59": {
+      "id": "18f8618fb4057a59",
+      "company": "Apple",
+      "title": "Security SRE",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200698625-3337/security-sre?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 11, 2026",
+      "profile": "cloud-devops",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:30.738387+00:00"
+    },
+    "a421e1506eb100de": {
+      "id": "a421e1506eb100de",
+      "company": "Apple",
+      "title": "Mgr, Engineering Program Management, AI Platforms & Infrastructure",
+      "location": "N/A",
+      "apply_url": "https://jobs.apple.com/en-us/details/200683527-0836/mgr-engineering-program-management-ai-platforms-infrastructure?team=SFTWR",
+      "official_url": "https://jobs.apple.com/en-us/search",
+      "posted": "Dec 10, 2026",
+      "profile": "general-technical",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [
+        "cloud"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:28.987190+00:00"
+    },
+    "bdac8ad8a71281ff": {
+      "id": "bdac8ad8a71281ff",
+      "company": "Waymo",
+      "title": "Research Scientist, World Action Model",
+      "location": "Mountain View, CA, USA; San Francisco, CA, USA",
+      "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8469964",
+      "official_url": "https://boards.greenhouse.io/waymo",
+      "posted": "2026-12-10T15:41:22-05:00",
+      "profile": "machine-learning",
+      "detected_skills": [
+        "Deep Learning",
+        "Machine Learning",
+        "Python",
+        "TensorFlow",
+        "PyTorch",
+        "ETL/ELT"
+      ],
+      "top_jd_skills": [
+        "Deep Learning",
+        "Machine Learning",
+        "Python",
+        "TensorFlow",
+        "PyTorch",
+        "ETL/ELT"
+      ],
+      "verified_skills": [
+        "Machine Learning",
+        "Python",
+        "PyTorch",
+        "ETL/ELT"
+      ],
+      "unverified_skills": [
+        "Deep Learning",
+        "TensorFlow"
+      ],
+      "signal_terms": [
+        "data pipeline",
+        "data pipelines",
+        "machine learning",
+        "deep learning",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:19.620653+00:00"
+    },
+    "3e6802b86f726afd": {
+      "id": "3e6802b86f726afd",
+      "company": "Twilio",
+      "title": "Software Engineer (L3)",
+      "location": "Remote - US",
+      "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8470849",
+      "official_url": "https://jobs.twilio.com/",
+      "posted": "2026-12-10T16:45:26-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "REST APIs",
+        "Observability",
+        "Terraform",
+        "Go",
+        "Data Lakes",
+        "Distributed Systems",
+        "AWS",
+        "Apache Spark",
+        "Amazon S3",
+        "Docker",
+        "CI/CD",
+        "ETL/ELT",
+        "Kafka",
+        "Kubernetes"
+      ],
+      "top_jd_skills": [
+        "REST APIs",
+        "Observability",
+        "Terraform",
+        "Go",
+        "Data Lakes",
+        "Distributed Systems",
+        "AWS",
+        "Apache Spark",
+        "Amazon S3",
+        "Docker"
+      ],
+      "verified_skills": [
+        "REST APIs",
+        "Terraform",
+        "AWS",
+        "Apache Spark",
+        "Amazon S3",
+        "Docker",
+        "CI/CD",
+        "ETL/ELT",
+        "Kafka",
+        "Kubernetes"
+      ],
+      "unverified_skills": [
+        "Observability",
+        "Go",
+        "Data Lakes",
+        "Distributed Systems"
+      ],
+      "signal_terms": [
+        "data pipeline",
+        "data pipelines",
+        "data lake",
+        "distributed systems",
+        "kafka",
+        "api",
+        "infrastructure as code",
+        "ci/cd",
+        "observability",
+        "analytics",
+        "sql"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-11T03:54:07.560419+00:00"
+    },
+    "693cfd7b276f26b2": {
+      "id": "693cfd7b276f26b2",
+      "company": "Booz Allen Hamilton",
+      "title": "Data Analyst",
+      "location": "Arlington, VA",
+      "apply_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Arlington-VA/Data-Analyst_R0255034",
+      "official_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs",
+      "posted": "Posted Today",
+      "profile": "data-analytics",
+      "detected_skills": [
+        "Stakeholder Management",
+        "Data Visualization",
+        "Communication",
+        "SQL",
+        "Python",
+        "KPI Reporting",
+        "Collaboration"
+      ],
+      "top_jd_skills": [
+        "Stakeholder Management",
+        "Data Visualization",
+        "Communication",
+        "SQL",
+        "Python",
+        "KPI Reporting",
+        "Collaboration"
+      ],
+      "verified_skills": [
+        "SQL",
+        "Python",
+        "KPI Reporting"
+      ],
+      "unverified_skills": [
+        "Stakeholder Management",
+        "Data Visualization",
+        "Communication",
+        "Collaboration"
+      ],
+      "signal_terms": [
+        "api",
+        "analytics",
+        "sql",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-10T19:55:34.975749+00:00"
     },
     "8cea324657f97985": {
       "id": "8cea324657f97985",
@@ -391,24 +2565,6 @@
       "signal_source": "job-page",
       "jd_skill_version": 4,
       "captured_at": "2026-12-10T19:55:33.613907+00:00"
-    },
-    "94ebb9bd2d073a61": {
-      "id": "94ebb9bd2d073a61",
-      "company": "Citi",
-      "title": "Digital Software Engineer Intermediate Analyst Officer",
-      "location": "Irving Texas United States",
-      "apply_url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Digital-Software-Engineer-Intermediate-Analyst-Officer_261012155",
-      "official_url": "https://citi.wd5.myworkdayjobs.com/en-US/2",
-      "posted": "Posted Today",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:33.185818+00:00"
     },
     "722848dcca942520": {
       "id": "722848dcca942520",
@@ -503,52 +2659,6 @@
       "jd_skill_version": 4,
       "captured_at": "2026-12-10T19:55:32.678896+00:00"
     },
-    "8fd4353c7243c750": {
-      "id": "8fd4353c7243c750",
-      "company": "Apple",
-      "title": "Sr Software Engineer, GenAI Platform & Practice",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200698900-0836/sr-software-engineer-genai-platform-practice?team=SFTWR",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Dec 09, 2026",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Generative AI"
-      ],
-      "top_jd_skills": [
-        "Generative AI"
-      ],
-      "verified_skills": [],
-      "unverified_skills": [
-        "Generative AI"
-      ],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:32.263127+00:00"
-    },
-    "2f54191b946d4fa6": {
-      "id": "2f54191b946d4fa6",
-      "company": "Apple",
-      "title": "iOS Software Engineer Voice Input/Dictation, Siri Dictation",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200698868-0836/ios-software-engineer-voice-input-dictation-siri-dictation?team=SFTWR",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Dec 09, 2026",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:30.575126+00:00"
-    },
     "72cc2dd910da0a6c": {
       "id": "72cc2dd910da0a6c",
       "company": "Broadcom",
@@ -638,63 +2748,6 @@
       "jd_skill_version": 4,
       "captured_at": "2026-12-10T19:55:28.492660+00:00"
     },
-    "43cbbf76fadd7344": {
-      "id": "43cbbf76fadd7344",
-      "company": "Okta",
-      "title": "Sr Site Reliability Engineer",
-      "location": "Washington D.C.",
-      "apply_url": "https://www.okta.com/company/careers/opportunity/8464073?gh_jid=8464073",
-      "official_url": "https://boards.greenhouse.io/okta",
-      "posted": "2026-12-08T14:14:35-05:00",
-      "profile": "cloud-devops",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "api"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:27.533993+00:00"
-    },
-    "68373a21d2d0af11": {
-      "id": "68373a21d2d0af11",
-      "company": "Mercury",
-      "title": "Software Engineering Intern - Summer 2027",
-      "location": "New York, NY or San Francisco, CA",
-      "apply_url": "https://job-boards.greenhouse.io/mercury/jobs/6284031004",
-      "official_url": "https://boards.greenhouse.io/mercury",
-      "posted": "2026-12-08T15:22:15-05:00",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "TypeScript",
-        "SQL",
-        "REST APIs",
-        "React"
-      ],
-      "top_jd_skills": [
-        "TypeScript",
-        "SQL",
-        "REST APIs",
-        "React"
-      ],
-      "verified_skills": [
-        "SQL",
-        "REST APIs"
-      ],
-      "unverified_skills": [
-        "TypeScript",
-        "React"
-      ],
-      "signal_terms": [
-        "api",
-        "sql"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:26.389777+00:00"
-    },
     "f2e69029b1b7ab7f": {
       "id": "f2e69029b1b7ab7f",
       "company": "Coinbase",
@@ -723,236 +2776,6 @@
       "signal_source": "job-page",
       "jd_skill_version": 4,
       "captured_at": "2026-12-10T19:55:26.116954+00:00"
-    },
-    "a22a46a361f9855f": {
-      "id": "a22a46a361f9855f",
-      "company": "Apple",
-      "title": "Software Engineer, OS and System Services",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200683813-3337/software-engineer-os-and-system-services?team=SFTWR",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Dec 08, 2026",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:25.820672+00:00"
-    },
-    "deee68f80beb3209": {
-      "id": "deee68f80beb3209",
-      "company": "Apple",
-      "title": "Software Engineer - Core OS Telemetry, CoreOS",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200664148-3543/software-engineer-core-os-telemetry-coreos?team=SFTWR",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Dec 08, 2026",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:24.167994+00:00"
-    },
-    "ff272621e026f19f": {
-      "id": "ff272621e026f19f",
-      "company": "Apple",
-      "title": "Software Engineer (Framework Solutions), AI & Data Platforms (AiDP)",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200680196-3956/software-engineer-framework-solutions-ai-data-platforms-aidp?team=SFTWR",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Dec 08, 2026",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:22.796288+00:00"
-    },
-    "129f01899d674ecb": {
-      "id": "129f01899d674ecb",
-      "company": "Apple",
-      "title": "Software Engineer (Framework Solutions), AI & Data Platforms (AiDP)",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200680196-0836/software-engineer-framework-solutions-ai-data-platforms-aidp?team=SFTWR",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Dec 08, 2026",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:20.183409+00:00"
-    },
-    "47130a3111400ea8": {
-      "id": "47130a3111400ea8",
-      "company": "Apple",
-      "title": "Software Engineer (Framework Solutions), AI & Data Platforms (AiDP)",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200680196-0157/software-engineer-framework-solutions-ai-data-platforms-aidp?team=SFTWR",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Dec 08, 2026",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:18.381110+00:00"
-    },
-    "a0c5e7ef65668dbe": {
-      "id": "a0c5e7ef65668dbe",
-      "company": "Apple",
-      "title": "Machine Learning Engineer - Proactive",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200698377-0836/machine-learning-engineer-proactive?team=MLAI",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Dec 08, 2026",
-      "profile": "machine-learning",
-      "detected_skills": [
-        "Machine Learning"
-      ],
-      "top_jd_skills": [
-        "Machine Learning"
-      ],
-      "verified_skills": [
-        "Machine Learning"
-      ],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud",
-        "machine learning"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:16.217683+00:00"
-    },
-    "da152a581b853494": {
-      "id": "da152a581b853494",
-      "company": "SpaceX",
-      "title": "Software Engineer (Thermal & Fluid Analysis)",
-      "location": "Starbase, TX",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8976476002?gh_jid=8976476002",
-      "official_url": "https://new.spacex.com/careers",
-      "posted": "2026-12-08T19:08:32-05:00",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Python",
-        "JavaScript",
-        "C++",
-        "Git",
-        "HPC",
-        "Communication",
-        "Testing"
-      ],
-      "top_jd_skills": [
-        "Python",
-        "JavaScript",
-        "C++",
-        "Git",
-        "HPC",
-        "Communication",
-        "Testing"
-      ],
-      "verified_skills": [
-        "Python",
-        "JavaScript",
-        "Git",
-        "HPC"
-      ],
-      "unverified_skills": [
-        "C++",
-        "Communication",
-        "Testing"
-      ],
-      "signal_terms": [
-        "python"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:14.526168+00:00"
-    },
-    "17758e9a4fa95bba": {
-      "id": "17758e9a4fa95bba",
-      "company": "Apple",
-      "title": "iOS Software Engineer, Health Research",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200698642-3956/ios-software-engineer-health-research?team=SFTWR",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Dec 09, 2026",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:14.084718+00:00"
-    },
-    "f622f54c309f11c0": {
-      "id": "f622f54c309f11c0",
-      "company": "Snowflake",
-      "title": "Senio Software Engineer",
-      "location": "US-CA-Menlo Park",
-      "apply_url": "https://jobs.ashbyhq.com/snowflake/0feab5e1-6c73-4fe6-818f-22abfc064c14",
-      "official_url": "https://careers.snowflake.com/us/en",
-      "posted": "2026-12-09T00:58:52.017+00:00",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:12.176151+00:00"
-    },
-    "35bdb87cd16120ef": {
-      "id": "35bdb87cd16120ef",
-      "company": "Snowflake",
-      "title": "Analytics Engineer",
-      "location": "US-CA-Dublin",
-      "apply_url": "https://jobs.ashbyhq.com/snowflake/aed3879e-4337-469d-ae9a-97c9fd308f9a",
-      "official_url": "https://careers.snowflake.com/us/en",
-      "posted": "2026-12-09T00:59:46.013+00:00",
-      "profile": "data-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "analytics"
-      ],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:11.686071+00:00"
     },
     "094f24550afd35d6": {
       "id": "094f24550afd35d6",
@@ -1002,112 +2825,6 @@
       "jd_skill_version": 4,
       "captured_at": "2026-12-10T19:55:10.747420+00:00"
     },
-    "149bf46a337a9313": {
-      "id": "149bf46a337a9313",
-      "company": "Snowflake",
-      "title": "Software Engineer - Cortex Tools",
-      "location": "US-CA-Menlo Park",
-      "apply_url": "https://jobs.ashbyhq.com/snowflake/c777f6ca-09f5-477c-80d9-39d5e677de83",
-      "official_url": "https://careers.snowflake.com/us/en",
-      "posted": "2026-12-07T16:10:10.661+00:00",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:10.025720+00:00"
-    },
-    "f5cd500af14d8425": {
-      "id": "f5cd500af14d8425",
-      "company": "Pinterest",
-      "title": "Software Engineer Intern, AI Enablement (USA)",
-      "location": "San Francisco, CA, US; Seattle, WA, US",
-      "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
-      "official_url": "https://www.pinterestcareers.com/jobs/",
-      "posted": "2026-12-07T12:07:52-05:00",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Go",
-        "Python",
-        "Java",
-        "JavaScript",
-        "TypeScript",
-        "C++",
-        "GitHub",
-        "Machine Learning",
-        "Collaboration"
-      ],
-      "top_jd_skills": [
-        "Go",
-        "Python",
-        "Java",
-        "JavaScript",
-        "TypeScript",
-        "C++",
-        "GitHub",
-        "Machine Learning",
-        "Collaboration"
-      ],
-      "verified_skills": [
-        "Python",
-        "JavaScript",
-        "GitHub",
-        "Machine Learning"
-      ],
-      "unverified_skills": [
-        "Go",
-        "Java",
-        "TypeScript",
-        "C++",
-        "Collaboration"
-      ],
-      "signal_terms": [
-        "machine learning",
-        "python"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:09.623441+00:00"
-    },
-    "40198fce00b2414a": {
-      "id": "40198fce00b2414a",
-      "company": "Notion",
-      "title": "Software Engineer, Infrastructure Security",
-      "location": "San Francisco, California",
-      "apply_url": "https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d",
-      "official_url": "https://jobs.ashbyhq.com/notion",
-      "posted": "2026-12-07T16:28:09.299+00:00",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:09.243334+00:00"
-    },
-    "2edba28df61a9a8f": {
-      "id": "2edba28df61a9a8f",
-      "company": "G2",
-      "title": "AI Engineering Intern",
-      "location": "Chicago, IL",
-      "apply_url": "https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537",
-      "official_url": "https://jobs.ashbyhq.com/g2",
-      "posted": "2026-12-07T22:49:33.169+00:00",
-      "profile": "machine-learning",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:09.119858+00:00"
-    },
     "04d5a37a9c483b85": {
       "id": "04d5a37a9c483b85",
       "company": "Blue Origin",
@@ -1152,1235 +2869,6 @@
       "signal_source": "job-page",
       "jd_skill_version": 4,
       "captured_at": "2026-12-10T19:55:08.679063+00:00"
-    },
-    "cd74f98d550f6ec5": {
-      "id": "cd74f98d550f6ec5",
-      "company": "Apple",
-      "title": "Software Engineer, Production Systems",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200698235-3543/software-engineer-production-systems?team=SFTWR",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Dec 07, 2026",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:08.262304+00:00"
-    },
-    "b61e3c93407190c4": {
-      "id": "b61e3c93407190c4",
-      "company": "Apple",
-      "title": "Software Engineer, AI Tools - Retail & Marcom Engineering",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200693630-0157/software-engineer-ai-tools-retail-marcom-engineering?team=CORSV",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Dec 07, 2026",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:06.683286+00:00"
-    },
-    "4d04d209562f5c0a": {
-      "id": "4d04d209562f5c0a",
-      "company": "Apple",
-      "title": "Home Energy Software Engineer",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200693245-0836/home-energy-software-engineer?team=SFTWR",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Dec 07, 2026",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:04.999580+00:00"
-    },
-    "b6196dc4ad025f29": {
-      "id": "b6196dc4ad025f29",
-      "company": "Woven by Toyota",
-      "title": "Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship)",
-      "location": "Palo Alto, CA",
-      "apply_url": "https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd",
-      "official_url": "https://jobs.lever.co/woven-by-toyota",
-      "posted": "2026-12-08 00:07",
-      "profile": "machine-learning",
-      "detected_skills": [
-        "Machine Learning",
-        "Deep Learning",
-        "Computer Vision",
-        "Communication",
-        "Python",
-        "PyTorch",
-        "LLM Fine-Tuning",
-        "Collaboration",
-        "Testing"
-      ],
-      "top_jd_skills": [
-        "Machine Learning",
-        "Deep Learning",
-        "Computer Vision",
-        "Communication",
-        "Python",
-        "PyTorch",
-        "LLM Fine-Tuning",
-        "Collaboration",
-        "Testing"
-      ],
-      "verified_skills": [
-        "Machine Learning",
-        "Python",
-        "PyTorch",
-        "LLM Fine-Tuning"
-      ],
-      "unverified_skills": [
-        "Deep Learning",
-        "Computer Vision",
-        "Communication",
-        "Collaboration",
-        "Testing"
-      ],
-      "signal_terms": [
-        "cloud",
-        "machine learning",
-        "deep learning",
-        "python"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:55:03.356712+00:00"
-    },
-    "ed5369cc76e75b48": {
-      "id": "ed5369cc76e75b48",
-      "company": "Apple",
-      "title": "Wireless Bluetooth Software Engineer, Wireless Technologies & Ecosystems",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200694595-3543/wireless-bluetooth-software-engineer-wireless-technologies-ecosystems?team=SFTWR",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Dec 07, 2026",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:58.600007+00:00"
-    },
-    "e43ee975219b48dd": {
-      "id": "e43ee975219b48dd",
-      "company": "Apple",
-      "title": "Systems Software Engineer, Vision Products Team",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200698017-3956/systems-software-engineer-vision-products-team?team=SFTWR",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Dec 05, 2026",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:55.978554+00:00"
-    },
-    "c2d4df0777649193": {
-      "id": "c2d4df0777649193",
-      "company": "Motorola Solutions",
-      "title": "Portfolio Data Analyst",
-      "location": "Chicago, IL, More...",
-      "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Chicago-IL/Portfolio-Data-Analyst_R70384",
-      "official_url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers",
-      "posted": "Posted Yesterday",
-      "profile": "data-analytics",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:53.978670+00:00"
-    },
-    "ba674f253d4166e0": {
-      "id": "ba674f253d4166e0",
-      "company": "Opendoor",
-      "title": "Applied Scientist, Growth",
-      "location": "Miami, FL · Seattle, WA",
-      "apply_url": "https://www.opendoor.com/careers/open-positions/jobs/applied-scientist-growth-d9e0a5b4-9768-4938-89d0-e9472547b23a",
-      "official_url": "https://www.opendoor.com/careers/open-positions",
-      "posted": "N/A",
-      "profile": "machine-learning",
-      "detected_skills": [
-        "Statistics",
-        "Machine Learning",
-        "Python",
-        "Apache Spark"
-      ],
-      "top_jd_skills": [
-        "Statistics",
-        "Machine Learning",
-        "Python",
-        "Apache Spark"
-      ],
-      "verified_skills": [
-        "Machine Learning",
-        "Python",
-        "Apache Spark"
-      ],
-      "unverified_skills": [
-        "Statistics"
-      ],
-      "signal_terms": [
-        "machine learning",
-        "dashboard",
-        "python"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:53.518920+00:00"
-    },
-    "76340d1782767a00": {
-      "id": "76340d1782767a00",
-      "company": "SpaceX",
-      "title": "Software Engineer, Consumer Subscriptions",
-      "location": "Palo Alto, CA",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8971811002?gh_jid=8971811002",
-      "official_url": "https://new.spacex.com/careers",
-      "posted": "2026-12-03T18:42:33-05:00",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Distributed Systems",
-        "A/B Testing",
-        "Testing",
-        "Go",
-        "Python",
-        "Java"
-      ],
-      "top_jd_skills": [
-        "Distributed Systems",
-        "A/B Testing",
-        "Testing",
-        "Go",
-        "Python",
-        "Java"
-      ],
-      "verified_skills": [
-        "Python"
-      ],
-      "unverified_skills": [
-        "Distributed Systems",
-        "A/B Testing",
-        "Testing",
-        "Go",
-        "Java"
-      ],
-      "signal_terms": [
-        "distributed systems",
-        "python"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:41.338640+00:00"
-    },
-    "085b7ce2cb159e1d": {
-      "id": "085b7ce2cb159e1d",
-      "company": "SoFi",
-      "title": "Software Engineer, Data Platform",
-      "location": "Seattle, Washington",
-      "apply_url": "https://sofi.com/careers/job/8223788003?gh_jid=8223788003",
-      "official_url": "https://boards.greenhouse.io/sofi",
-      "posted": "2026-12-03T16:54:08-05:00",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Monitoring"
-      ],
-      "top_jd_skills": [
-        "Monitoring"
-      ],
-      "verified_skills": [],
-      "unverified_skills": [
-        "Monitoring"
-      ],
-      "signal_terms": [
-        "monitoring"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:40.925236+00:00"
-    },
-    "0776e5088fcb5c37": {
-      "id": "0776e5088fcb5c37",
-      "company": "Docker",
-      "title": "[CONTRACT] Part-Time Finance Data Analyst",
-      "location": "United States",
-      "apply_url": "https://jobs.ashbyhq.com/docker/a5d44ba7-1f43-43cf-bbc3-498c78acdb0a",
-      "official_url": "https://jobs.ashbyhq.com/docker",
-      "posted": "2026-12-04T00:04:05.432+00:00",
-      "profile": "data-analytics",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:37.755069+00:00"
-    },
-    "22ac3772a2cb11cc": {
-      "id": "22ac3772a2cb11cc",
-      "company": "Apple",
-      "title": "Software Engineer - Universal Media",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200670706-3543/software-engineer-universal-media?team=SFTWR",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Dec 03, 2026",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:37.371067+00:00"
-    },
-    "788f0b9a4292a188": {
-      "id": "788f0b9a4292a188",
-      "company": "Apple",
-      "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200697834-3337/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Dec 04, 2026",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Distributed Systems"
-      ],
-      "top_jd_skills": [
-        "Distributed Systems"
-      ],
-      "verified_skills": [],
-      "unverified_skills": [
-        "Distributed Systems"
-      ],
-      "signal_terms": [
-        "distributed systems",
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:35.314591+00:00"
-    },
-    "cee198320b91bb44": {
-      "id": "cee198320b91bb44",
-      "company": "Apple",
-      "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200697834-0776/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Dec 04, 2026",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Distributed Systems"
-      ],
-      "top_jd_skills": [
-        "Distributed Systems"
-      ],
-      "verified_skills": [],
-      "unverified_skills": [
-        "Distributed Systems"
-      ],
-      "signal_terms": [
-        "distributed systems",
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:32.435921+00:00"
-    },
-    "f3d362e20a63d24e": {
-      "id": "f3d362e20a63d24e",
-      "company": "Apple",
-      "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200697834-0953/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Dec 04, 2026",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Distributed Systems"
-      ],
-      "top_jd_skills": [
-        "Distributed Systems"
-      ],
-      "verified_skills": [],
-      "unverified_skills": [
-        "Distributed Systems"
-      ],
-      "signal_terms": [
-        "distributed systems",
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:30.015310+00:00"
-    },
-    "feea6ba2168cdb9f": {
-      "id": "feea6ba2168cdb9f",
-      "company": "Apple",
-      "title": "Software Engineer (Distributed Systems & Reliability), Infrastructure Services",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200697834-0157/software-engineer-distributed-systems-reliability-infrastructure-services?team=SFTWR",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Dec 04, 2026",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Distributed Systems"
-      ],
-      "top_jd_skills": [
-        "Distributed Systems"
-      ],
-      "verified_skills": [],
-      "unverified_skills": [
-        "Distributed Systems"
-      ],
-      "signal_terms": [
-        "distributed systems",
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:27.919966+00:00"
-    },
-    "5707ee58a03d680d": {
-      "id": "5707ee58a03d680d",
-      "company": "Apple",
-      "title": "DevOps Engineer, G&A Solutions Engineering (GSE)",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200697414-0157/devops-engineer-g-a-solutions-engineering-gse?team=SFTWR",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Dec 04, 2026",
-      "profile": "cloud-devops",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:25.523731+00:00"
-    },
-    "4c7a3a40af3b6a8c": {
-      "id": "4c7a3a40af3b6a8c",
-      "company": "Twitch",
-      "title": "Software Engineer I, Ads",
-      "location": "San Francisco, CA",
-      "apply_url": "https://job-boards.greenhouse.io/twitch/jobs/8971865002",
-      "official_url": "https://boards.greenhouse.io/twitch",
-      "posted": "2026-12-04T13:45:32-05:00",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Data Modeling",
-        "Large Language Models",
-        "Go",
-        "TypeScript",
-        "React",
-        "AWS"
-      ],
-      "top_jd_skills": [
-        "Data Modeling",
-        "Large Language Models",
-        "Go",
-        "TypeScript",
-        "React",
-        "AWS"
-      ],
-      "verified_skills": [
-        "Data Modeling",
-        "AWS"
-      ],
-      "unverified_skills": [
-        "Large Language Models",
-        "Go",
-        "TypeScript",
-        "React"
-      ],
-      "signal_terms": [
-        "streaming",
-        "data modeling",
-        "schema design",
-        "llm"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:23.699972+00:00"
-    },
-    "affcf73d0c0ecc89": {
-      "id": "affcf73d0c0ecc89",
-      "company": "Spotify",
-      "title": "2027 Summer Internship, Research Scientist - PhD, Personalization (New York City)",
-      "location": "New York, NY",
-      "apply_url": "https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94",
-      "official_url": "https://jobs.lever.co/spotify",
-      "posted": "2026-11-30 20:53",
-      "profile": "machine-learning",
-      "detected_skills": [
-        "Machine Learning",
-        "Go",
-        "Large Language Models",
-        "Statistics",
-        "Networking",
-        "NLP",
-        "Collaboration"
-      ],
-      "top_jd_skills": [
-        "Machine Learning",
-        "Go",
-        "Large Language Models",
-        "Statistics",
-        "Networking",
-        "NLP",
-        "Collaboration"
-      ],
-      "verified_skills": [
-        "Machine Learning"
-      ],
-      "unverified_skills": [
-        "Go",
-        "Large Language Models",
-        "Statistics",
-        "Networking",
-        "NLP",
-        "Collaboration"
-      ],
-      "signal_terms": [
-        "machine learning",
-        "llm"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:23.397271+00:00"
-    },
-    "0ab333bb5d52f33f": {
-      "id": "0ab333bb5d52f33f",
-      "company": "Spotify",
-      "title": "2027 Summer Internship, Research Scientist - PhD, Content Platform (New York City)",
-      "location": "New York, NY",
-      "apply_url": "https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56",
-      "official_url": "https://jobs.lever.co/spotify",
-      "posted": "2026-11-30 20:54",
-      "profile": "machine-learning",
-      "detected_skills": [
-        "NLP",
-        "Large Language Models",
-        "Machine Learning",
-        "Go",
-        "Computer Vision",
-        "Statistics",
-        "Networking"
-      ],
-      "top_jd_skills": [
-        "NLP",
-        "Large Language Models",
-        "Machine Learning",
-        "Go",
-        "Computer Vision",
-        "Statistics",
-        "Networking"
-      ],
-      "verified_skills": [
-        "Machine Learning"
-      ],
-      "unverified_skills": [
-        "NLP",
-        "Large Language Models",
-        "Go",
-        "Computer Vision",
-        "Statistics",
-        "Networking"
-      ],
-      "signal_terms": [
-        "machine learning",
-        "llm"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:23.201897+00:00"
-    },
-    "70f83b4e7dedee1e": {
-      "id": "70f83b4e7dedee1e",
-      "company": "Instacart",
-      "title": "Software Engineer II, - Ads",
-      "location": "Canada - Remote (ON, AB, BC, or NS Only)",
-      "apply_url": "https://instacart.careers/job/?gh_jid=8435070",
-      "official_url": "https://boards.greenhouse.io/instacart",
-      "posted": "2026-12-04T12:29:04-05:00",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "llm",
-        "analytics"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:22.960052+00:00"
-    },
-    "b0612a2864f0e80c": {
-      "id": "b0612a2864f0e80c",
-      "company": "Coinbase",
-      "title": "Software Engineer",
-      "location": "Remote - USA",
-      "apply_url": "https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733",
-      "official_url": "https://www.coinbase.com/careers/positions",
-      "posted": "2026-12-04T11:46:04-05:00",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Large Language Models",
-        "Go",
-        "Python",
-        "Snowflake",
-        "Looker",
-        "Generative AI",
-        "Statistics"
-      ],
-      "top_jd_skills": [
-        "Large Language Models",
-        "Go",
-        "Python",
-        "Snowflake",
-        "Looker",
-        "Generative AI",
-        "Statistics"
-      ],
-      "verified_skills": [
-        "Python"
-      ],
-      "unverified_skills": [
-        "Large Language Models",
-        "Go",
-        "Snowflake",
-        "Looker",
-        "Generative AI",
-        "Statistics"
-      ],
-      "signal_terms": [
-        "api",
-        "llm",
-        "python"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:22.070706+00:00"
-    },
-    "ea60f5dd95d7dee1": {
-      "id": "ea60f5dd95d7dee1",
-      "company": "Chime",
-      "title": "Software Engineer",
-      "location": "San Francisco, CA, USA",
-      "apply_url": "https://boards.greenhouse.io/chime/jobs/8944925002?gh_jid=8944925002",
-      "official_url": "https://boards.greenhouse.io/chime",
-      "posted": "2026-12-04T13:49:58-05:00",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Testing",
-        "Observability",
-        "Experimentation",
-        "NoSQL",
-        "Communication",
-        "REST APIs"
-      ],
-      "top_jd_skills": [
-        "Testing",
-        "Observability",
-        "Experimentation",
-        "NoSQL",
-        "Communication",
-        "REST APIs"
-      ],
-      "verified_skills": [
-        "REST APIs"
-      ],
-      "unverified_skills": [
-        "Testing",
-        "Observability",
-        "Experimentation",
-        "NoSQL",
-        "Communication"
-      ],
-      "signal_terms": [
-        "api",
-        "observability",
-        "sql"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:21.699701+00:00"
-    },
-    "b683c6ac4891d849": {
-      "id": "b683c6ac4891d849",
-      "company": "OpenAI",
-      "title": "Software Engineer, Safety Data Flywheel",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-12-04T23:03:52.380+00:00",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:21.158109+00:00"
-    },
-    "b8d04da139cc8ca3": {
-      "id": "b8d04da139cc8ca3",
-      "company": "OpenAI",
-      "title": "Data Scientist, Experimentation Partnerships",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-12-04T22:39:17.430+00:00",
-      "profile": "machine-learning",
-      "detected_skills": [
-        "Experimentation"
-      ],
-      "top_jd_skills": [
-        "Experimentation"
-      ],
-      "verified_skills": [],
-      "unverified_skills": [
-        "Experimentation"
-      ],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:20.687681+00:00"
-    },
-    "354a641f7655938f": {
-      "id": "354a641f7655938f",
-      "company": "Flexport",
-      "title": "Software Engineer II, Warehouse Management Systems",
-      "location": "Bellevue, Washington, United States",
-      "apply_url": "https://job-boards.greenhouse.io/flexport/jobs/8448613",
-      "official_url": "https://boards.greenhouse.io/flexport",
-      "posted": "2026-12-04T18:31:21-05:00",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "REST APIs",
-        "Testing",
-        "Monitoring",
-        "System Design",
-        "Machine Learning",
-        "Java",
-        "React",
-        "TypeScript",
-        "JavaScript"
-      ],
-      "top_jd_skills": [
-        "REST APIs",
-        "Testing",
-        "Monitoring",
-        "System Design",
-        "Machine Learning",
-        "Java",
-        "React",
-        "TypeScript",
-        "JavaScript"
-      ],
-      "verified_skills": [
-        "REST APIs",
-        "Machine Learning",
-        "JavaScript"
-      ],
-      "unverified_skills": [
-        "Testing",
-        "Monitoring",
-        "System Design",
-        "Java",
-        "React",
-        "TypeScript"
-      ],
-      "signal_terms": [
-        "api",
-        "monitoring",
-        "machine learning",
-        "llm"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:20.018127+00:00"
-    },
-    "754dbf11fd5ebd93": {
-      "id": "754dbf11fd5ebd93",
-      "company": "Apple",
-      "title": "Software Engineer, Applied ML Connected Experiences, Sensing & Connectivity",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200697971-3543/software-engineer-applied-ml-connected-experiences-sensing-connectivity?team=SFTWR",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Dec 05, 2026",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Machine Learning"
-      ],
-      "top_jd_skills": [
-        "Machine Learning"
-      ],
-      "verified_skills": [
-        "Machine Learning"
-      ],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:19.758148+00:00"
-    },
-    "fe8592934050586f": {
-      "id": "fe8592934050586f",
-      "company": "Apple",
-      "title": "Software Engineer, Apple Services Engineering",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200697977-3337/software-engineer-apple-services-engineering?team=SFTWR",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Dec 04, 2026",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:17.973390+00:00"
-    },
-    "0b5438b608381732": {
-      "id": "0b5438b608381732",
-      "company": "Apple",
-      "title": "Software Engineer, Apple Services Engineering",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200697977-3577/software-engineer-apple-services-engineering?team=SFTWR",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Dec 04, 2026",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:16.174536+00:00"
-    },
-    "e7cf8d22f95ca408": {
-      "id": "e7cf8d22f95ca408",
-      "company": "Apple",
-      "title": "Incubation Software Engineer - Proactive",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200698026-0836/incubation-software-engineer-proactive?team=SFTWR",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Dec 05, 2026",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:14.055980+00:00"
-    },
-    "5e0427fafe457ab6": {
-      "id": "5e0427fafe457ab6",
-      "company": "Snap",
-      "title": "Software Engineer, Audio, Level 4",
-      "location": "Los Angeles; San Diego",
-      "apply_url": "https://careers.snap.com/job?id=R0047695",
-      "official_url": "https://careers.snap.com/jobs",
-      "posted": "N/A",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Communication",
-        "Testing",
-        "Linux",
-        "C++",
-        "Python",
-        "Stakeholder Management",
-        "Collaboration"
-      ],
-      "top_jd_skills": [
-        "Communication",
-        "Testing",
-        "Linux",
-        "C++",
-        "Python",
-        "Stakeholder Management",
-        "Collaboration"
-      ],
-      "verified_skills": [
-        "Python"
-      ],
-      "unverified_skills": [
-        "Communication",
-        "Testing",
-        "Linux",
-        "C++",
-        "Stakeholder Management",
-        "Collaboration"
-      ],
-      "signal_terms": [
-        "python"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:12.049628+00:00"
-    },
-    "db5abb40cd3f9ce8": {
-      "id": "db5abb40cd3f9ce8",
-      "company": "PayPal",
-      "title": "Sr Data Scientist",
-      "location": "San Jose, California, United States of America",
-      "apply_url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Sr-Data-Scientist_R0139612",
-      "official_url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs",
-      "posted": "Posted Yesterday",
-      "profile": "machine-learning",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:11.745218+00:00"
-    },
-    "249edc784e7e32ad": {
-      "id": "249edc784e7e32ad",
-      "company": "Snowflake",
-      "title": "Internal Audit Data Analyst",
-      "location": "US-CA-Menlo Park",
-      "apply_url": "https://jobs.ashbyhq.com/snowflake/5e632192-8da3-41e6-b024-c1940e4a4010",
-      "official_url": "https://careers.snowflake.com/us/en",
-      "posted": "2026-12-10T14:46:24.546+00:00",
-      "profile": "data-analytics",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:11.655208+00:00"
-    },
-    "0857ba5811e5fcc6": {
-      "id": "0857ba5811e5fcc6",
-      "company": "OpenAI",
-      "title": "Applied Scientist, Life Sciences - Small Molecular Design",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/402b4466-0318-4e4e-ae0e-16c12dc4d982",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-12-10T16:04:28.535+00:00",
-      "profile": "machine-learning",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:11.623040+00:00"
-    },
-    "4aba3bcbc726fc47": {
-      "id": "4aba3bcbc726fc47",
-      "company": "OpenAI",
-      "title": "Applied Scientist, Life Sciences - Protein Design",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/2ff4d4f2-2794-487c-ae9e-2e8119229a99",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-12-10T16:04:26.563+00:00",
-      "profile": "machine-learning",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:11.588478+00:00"
-    },
-    "899484f70550e5f1": {
-      "id": "899484f70550e5f1",
-      "company": "OpenAI",
-      "title": "Applied Scientist, Life Sciences - Molecular Biology",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/fd8dadd2-64c9-4465-8868-dc32cdc8271d",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-12-10T16:04:15.273+00:00",
-      "profile": "machine-learning",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:11.549073+00:00"
-    },
-    "9c65a5e0f8afddd8": {
-      "id": "9c65a5e0f8afddd8",
-      "company": "OpenAI",
-      "title": "Applied Scientist, Life Sciences - Microbiology",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/537d8432-d351-4bc8-9243-d9c7a47e707c",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-12-10T16:04:34.322+00:00",
-      "profile": "machine-learning",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:11.509362+00:00"
-    },
-    "2d0f6423ad34bcdc": {
-      "id": "2d0f6423ad34bcdc",
-      "company": "OpenAI",
-      "title": "Applied Scientist, Life Sciences - Medicinal Chemistry",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/b8e2e1ba-90b6-4d59-a145-69a3f9f6808a",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-12-10T16:04:32.126+00:00",
-      "profile": "machine-learning",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:11.479518+00:00"
-    },
-    "03151d7a252cd4f3": {
-      "id": "03151d7a252cd4f3",
-      "company": "OpenAI",
-      "title": "Applied Scientist, Life Sciences - Genomics",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/92427d56-1621-4662-b71e-c1166f51e5ed",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-12-10T16:04:30.262+00:00",
-      "profile": "machine-learning",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:11.443430+00:00"
-    },
-    "ca5dc30fab5817f0": {
-      "id": "ca5dc30fab5817f0",
-      "company": "OpenAI",
-      "title": "Applied Scientist, Life Sciences - Computational Chemistry",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/92762061-bc95-4569-b55e-8e019ec09018",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-12-10T16:04:36.276+00:00",
-      "profile": "machine-learning",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:11.406522+00:00"
-    },
-    "2efd9b6819543091": {
-      "id": "2efd9b6819543091",
-      "company": "OpenAI",
-      "title": "Applied Scientist, Life Sciences - Computational Biology",
-      "location": "San Francisco",
-      "apply_url": "https://jobs.ashbyhq.com/openai/d2b97783-e212-4914-beda-5646c14581e1",
-      "official_url": "https://openai.com/careers/search/",
-      "posted": "2026-12-10T16:04:38.881+00:00",
-      "profile": "machine-learning",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:11.371063+00:00"
-    },
-    "f12d3c497b87590d": {
-      "id": "f12d3c497b87590d",
-      "company": "Citi",
-      "title": "Forward Deployed AI Engineer, Credit, Officer",
-      "location": "New York New York United States",
-      "apply_url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-York-New-York-United-States/Forward-Deployed-AI-Engineer--Credit--Officer_261013844",
-      "official_url": "https://citi.wd5.myworkdayjobs.com/en-US/2",
-      "posted": "Posted Today",
-      "profile": "machine-learning",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:11.335121+00:00"
-    },
-    "d9b43cdaf3a5d787": {
-      "id": "d9b43cdaf3a5d787",
-      "company": "Booz Allen Hamilton",
-      "title": "DevOps Engineer",
-      "location": "McLean, VA",
-      "apply_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/McLean-VA/DevOps-Engineer_R0253745",
-      "official_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs",
-      "posted": "Posted Today",
-      "profile": "cloud-devops",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:11.248301+00:00"
-    },
-    "a6871eb8f22e82df": {
-      "id": "a6871eb8f22e82df",
-      "company": "Booz Allen Hamilton",
-      "title": "DevOps Engineer",
-      "location": "Arlington, VA",
-      "apply_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Arlington-VA/DevOps-Engineer_R0253740",
-      "official_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs",
-      "posted": "Posted Today",
-      "profile": "cloud-devops",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:11.156050+00:00"
-    },
-    "ba913f024761c03e": {
-      "id": "ba913f024761c03e",
-      "company": "Booz Allen Hamilton",
-      "title": "DevOps Engineer",
-      "location": "McLean, VA",
-      "apply_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/McLean-VA/DevOps-Engineer_R0253779",
-      "official_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs",
-      "posted": "Posted Today",
-      "profile": "cloud-devops",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:11.071550+00:00"
-    },
-    "9c1353559e1497db": {
-      "id": "9c1353559e1497db",
-      "company": "Boeing",
-      "title": "Mission Systems Software Engineer (Associate or Experienced)",
-      "location": "USA - Mesa, AZ",
-      "apply_url": "https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Mesa-AZ/Mission-Systems-Software-Engineer--Associate-or-Experienced-_JR2026531533-1",
-      "official_url": "https://boeing.wd1.myworkdayjobs.com/en-US/external_careers",
-      "posted": "Posted Today",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:11.013472+00:00"
-    },
-    "c7cbda6078ac2335": {
-      "id": "c7cbda6078ac2335",
-      "company": "Boeing",
-      "title": "Data Scientist",
-      "location": "USA - Tukwila, WA",
-      "apply_url": "https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Tukwila-WA/Data-Scientist_JR2026530371-1",
-      "official_url": "https://boeing.wd1.myworkdayjobs.com/en-US/external_careers",
-      "posted": "Posted Today",
-      "profile": "machine-learning",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:10.959574+00:00"
-    },
-    "eaa88c7f599a6320": {
-      "id": "eaa88c7f599a6320",
-      "company": "Apple",
-      "title": "Data Engineer, Apple Ads",
-      "location": "N/A",
-      "apply_url": "https://jobs.apple.com/en-us/details/200698920-0836/data-engineer-apple-ads?team=SFTWR",
-      "official_url": "https://jobs.apple.com/en-us/search",
-      "posted": "Dec 10, 2026",
-      "profile": "data-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [
-        "cloud"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T19:54:10.892933+00:00"
     },
     "e6f5b6c7cdbe706c": {
       "id": "e6f5b6c7cdbe706c",
@@ -2451,47 +2939,6 @@
       "signal_source": "job-page",
       "jd_skill_version": 4,
       "captured_at": "2026-12-10T19:54:04.948090+00:00"
-    },
-    "e27e3f3945d3a146": {
-      "id": "e27e3f3945d3a146",
-      "company": "Zoox",
-      "title": "Machine Learning Engineer - Behavior Integration",
-      "location": "Foster City, CA",
-      "apply_url": "https://jobs.lever.co/zoox/efea385b-ccc1-4f07-b0be-0e9c82bd7b07",
-      "official_url": "https://jobs.lever.co/zoox",
-      "posted": "2026-12-01 23:51",
-      "profile": "machine-learning",
-      "detected_skills": [
-        "Machine Learning",
-        "LLM Fine-Tuning",
-        "C++",
-        "Python",
-        "Deep Learning"
-      ],
-      "top_jd_skills": [
-        "Machine Learning",
-        "LLM Fine-Tuning",
-        "C++",
-        "Python",
-        "Deep Learning"
-      ],
-      "verified_skills": [
-        "Machine Learning",
-        "LLM Fine-Tuning",
-        "Python"
-      ],
-      "unverified_skills": [
-        "C++",
-        "Deep Learning"
-      ],
-      "signal_terms": [
-        "machine learning",
-        "deep learning",
-        "python"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-10T10:00:12.863112+00:00"
     },
     "75704cac8c933ccf": {
       "id": "75704cac8c933ccf",
@@ -3756,56 +4203,6 @@
       "signal_source": "job-page",
       "jd_skill_version": 4,
       "captured_at": "2026-12-09T21:45:35.898329+00:00"
-    },
-    "e9d8fb8066f901c8": {
-      "id": "e9d8fb8066f901c8",
-      "company": "General Motors",
-      "title": "Product Software Engineering Designer - NX & CAD Designer",
-      "location": "Warren, Michigan, United States of America",
-      "apply_url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/Engineering-Designer_JR-202624033",
-      "official_url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM",
-      "posted": "Posted Today",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Testing",
-        "Git",
-        "Communication",
-        "C#",
-        "GitHub",
-        "Data Quality",
-        "Problem Solving",
-        "Stakeholder Management"
-      ],
-      "top_jd_skills": [
-        "Testing",
-        "Git",
-        "Communication",
-        "C#",
-        "GitHub",
-        "Data Quality",
-        "Problem Solving",
-        "Stakeholder Management"
-      ],
-      "verified_skills": [
-        "Git",
-        "GitHub",
-        "Data Quality"
-      ],
-      "unverified_skills": [
-        "Testing",
-        "Communication",
-        "C#",
-        "Problem Solving",
-        "Stakeholder Management"
-      ],
-      "signal_terms": [
-        "elt",
-        "api",
-        "data quality"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-09T12:53:58.988179+00:00"
     },
     "713011014ccbec92": {
       "id": "713011014ccbec92",
@@ -121468,5 +121865,5 @@
     }
   },
   "portal_live": true,
-  "generated_at": "2026-12-10T19:54:05.047628+00:00"
+  "generated_at": "2026-12-11T03:54:07.678988+00:00"
 }
