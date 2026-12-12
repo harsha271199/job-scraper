@@ -1,6 +1,27 @@
 # 📢 Job Listings for Harsha — December 11, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-11 21:17:49 MST
+
+📊 **8 new jobs this batch:**
+- Apple: 4 jobs
+- Salesforce: 2 jobs
+- Snap: 1 job
+- SpaceX: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Apple** | N/A | Software Developer, AI Development Workflows | [Apply](https://jobs.apple.com/en-us/details/200699339-3956/software-developer-ai-development-workflows?team=HRDWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=6fb3392ed22f8abb) | [Careers](https://jobs.apple.com/en-us/search) | Dec 11, 2026 |
+| **Apple** | N/A | Software Developer, AI Development Workflows | [Apply](https://jobs.apple.com/en-us/details/200699328-3956/software-developer-ai-development-workflows?team=HRDWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=e3b053101672fef1) | [Careers](https://jobs.apple.com/en-us/search) | Dec 11, 2026 |
+| **Apple** | N/A | Software Engineer - Storage Substrate | [Apply](https://jobs.apple.com/en-us/details/200691280-3577/software-engineer-storage-substrate?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=aac0b536ad3bd55e) | [Careers](https://jobs.apple.com/en-us/search) | Dec 11, 2026 |
+| **Apple** | N/A | Software Engineer, Streaming Media Ecosystem Tech | [Apply](https://jobs.apple.com/en-us/details/200699352-0836/software-engineer-streaming-media-ecosystem-tech?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=0d531712a076f0ba) | [Careers](https://jobs.apple.com/en-us/search) | Dec 11, 2026 |
+| **Salesforce** | Georgia - Remote | Data Scientist Architect (Security Risk Assurance) | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Georgia---Remote/Data-Scientist-Architect--Security-Risk-Assurance-_JR368683) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=48a4749c95ecc00a) | [Careers](https://careers.salesforce.com/en/jobs/) | Posted Today |
+| **Salesforce** | California - San Francisco | Software Engineer | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineer_JR371805) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=5fe671c96fd2703e) | [Careers](https://careers.salesforce.com/en/jobs/) | Posted Today |
+| **Snap** | Los Angeles; San Francisco; Sunnyvale | Software Engineer, Augmented Reality, Level 3 | [Apply](https://careers.snap.com/job?id=R0047766) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=b9492a4d9eb42f5a) | [Careers](https://careers.snap.com/jobs) | N/A |
+| **SpaceX** | Hawthorne, CA | New Graduate Software Engineer (Starshield) | [Apply](https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=75fcbfdad737a4ac) | [Careers](https://new.spacex.com/careers) | 2026-12-11T18:28:17-05:00 |
+
+---
+
 ### 🕐 Batch at 2026-12-11 14:29:12 MST
 
 📊 **23 new jobs this batch:**
