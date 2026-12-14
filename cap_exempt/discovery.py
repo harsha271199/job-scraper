@@ -104,6 +104,32 @@ def import_ipeds(source):
             }
     return list(output.values())
 
+def fetch_description(job, js):
+    """Fetch public Workday job detail or explicit JSON-LD JobPosting description."""
+    from bs4 import BeautifulSoup
+    url = job["link"]
+    match = re.match(r"https://([\w-]+)\.(wd\d+)\.myworkdayjobs\.com/(?:[\w-]+/)?([\w-]+)(/job/[^?#]+)", url)
+    try:
+        if match:
+            tenant, host, site, jobpath = match.groups()
+            api = f"https://{tenant}.{host}.myworkdayjobs.com/wday/cxs/{tenant}/{site}{jobpath}"
+            info = js._request(api).json().get("jobPostingInfo", {})
+            html = info.get("jobDescription", "")
+            return BeautifulSoup(html, "html.parser").get_text(" ", strip=True), info.get("endDate")
+        page = BeautifulSoup(js._request(url).text, "html.parser")
+        for script in page.find_all("script", type="application/ld+json"):
+            try:
+                payload = json.loads(script.get_text())
+            except (ValueError, TypeError):
+                continue
+            for obj in js._walk_json(payload):
+                if isinstance(obj, dict) and obj.get("@type") == "JobPosting":
+                    desc = obj.get("description", "")
+                    return BeautifulSoup(desc, "html.parser").get_text(" ", strip=True), obj.get("validThrough")
+    except Exception as exc:
+        js.log_error(job["company"], f"Job detail: {exc}")
+    return "", None
+
 def discover(registry):
     """Reuse existing ATS adapters in an isolated CLI process. No writes to shared seen links."""
     import job_scraper as js
@@ -129,14 +155,16 @@ def discover(registry):
             continue
         seen.add(key)
         employer = by_name[job["company"]]
+        description, closing = fetch_description(job, js)
         jobs.append({**job, "track": "cap_exempt_candidate", "resume_recommendation": resume_for(job["title"]),
                      "cap_exempt_status": employer["cap_exempt_status"],
                      "staff_sponsorship_status": employer["staff_sponsorship_status"],
                      "policy_url": employer.get("policy_url"),
-                     "job_sponsorship": classify_job("", employer),
+                     "job_sponsorship": classify_job(description, employer),
+                     "description": description, "closing_date": closing,
                      "review_required": True})
     return {"attempted": attempted, "deferred": deferred, "errors": js.error_messages[:],
-            "jobs": jobs, "note": "Listings only; JD, expiration, experience, wages and sponsorship still require verification."}
+            "jobs": jobs, "note": "Public listing and available JD evidence; expiration, experience, wages and sponsorship still require review."}
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
