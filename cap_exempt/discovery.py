@@ -79,14 +79,23 @@ def load_registry(path=REGISTRY):
 
 def import_ipeds(source):
     """Read NCES HD CSV (unzip first). Candidate discovery, not cap verification."""
-    with open(source, encoding="latin-1", newline="") as f:
+    raw = Path(source).read_bytes()
+    try:
+        decoded = raw.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        decoded = raw.decode("cp1252", errors="replace")
+    import io
+    with io.StringIO(decoded, newline="") as f:
         reader = csv.DictReader(f)
+        reader.fieldnames = [x.strip().strip("\ufeff").upper() for x in reader.fieldnames or []]
         required = {"UNITID", "INSTNM", "CITY", "STABBR", "CONTROL", "ICLEVEL"}
         if not required <= set(reader.fieldnames or []):
-            raise ValueError("Expected IPEDS HD directory columns")
+            raise ValueError("Expected IPEDS HD directory columns; missing: " + str(sorted(required - set(reader.fieldnames or []))))
         output = {}
         for row in reader:
-            if row["CONTROL"] not in {"1", "2"} or row["ICLEVEL"] != "1":
+            if str(row["CONTROL"]).strip() not in {"1", "2"} or str(row["ICLEVEL"]).strip() != "1":
+                continue
+            if row.get("CYACTIVE", "1").strip() != "1" or row.get("DEGGRANT", "1").strip() != "1":
                 continue
             if row["STABBR"] not in set("AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY".split()):
                 continue
