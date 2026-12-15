@@ -15,7 +15,7 @@ from cap_exempt.discovery import import_ipeds, resume_for
 
 IPEDS_URL = "https://nces.ed.gov/ipeds/complete-data-files/HD2025.zip"
 USCIS_URL = "https://www.uscis.gov/sites/default/files/document/data/h1b_datahubexport-2023.csv"
-DOL_URL = "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2025_Q4.xlsx"
+DOL_URL = "https://www.dol.gov/media/LCA_Disclosure_Data_FY2026_Q4.xlsx"
 
 def norm(value):
     return " ".join(re.findall(r"[a-z0-9]+", str(value or "").casefold()))
@@ -92,7 +92,7 @@ def import_dol(path, targets):
 def dump(path, data):
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2, default=str) + "\n", encoding="utf-8")
 
-def run(output, ipeds_url=IPEDS_URL, uscis_url=USCIS_URL, dol_url=DOL_URL, uscis_year=2023, dol_year=2025):
+def run(output, ipeds_url=IPEDS_URL, uscis_url=USCIS_URL, dol_url=DOL_URL, uscis_year=2023, dol_year=2026):
     output.mkdir(parents=True, exist_ok=True)
     summary = {"sources": {}, "errors": {}, "verified_cap_exempt_employers": 0}
     with tempfile.TemporaryDirectory() as td:
@@ -150,7 +150,7 @@ if __name__ == "__main__":
     p.add_argument("--uscis-url", default=USCIS_URL)
     p.add_argument("--uscis-year", type=int, default=2023)
     p.add_argument("--dol-url", default=DOL_URL)
-    p.add_argument("--dol-year", type=int, default=2025)
+    p.add_argument("--dol-year", type=int, default=2026)
     a = p.parse_args()
     result = run(a.output, a.ipeds_url, a.uscis_url, a.dol_url, a.uscis_year, a.dol_year)
     if result["errors"]:
