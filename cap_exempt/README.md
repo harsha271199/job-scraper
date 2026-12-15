@@ -34,3 +34,18 @@ python -m cap_exempt.discovery --discover --output /tmp/cap_jobs.json
 5. Integrate with shared registry, existing alerts and tracker after tests and live validation. Track qualified recruiter screens/interviews by discovery lane and resume mode. Do not auto-apply or change production scheduler as part of this branch.
 
 Public records must not contain personal resumes, credentials, private recruiter data or immigration identifiers.
+
+## Data collection update — 2026-12-14
+
+- `data/visajobs_top100.json`: 100 reported employer records from VisaJobs, updated 2026-11-18. Reported FY2024–26 certified LCA totals and USCIS approvals are aggregate history, not verified initial approvals or technical cases.
+- `data/nsf_ffrdc_2026.json`: 41 FFRDCs and 30 distinct administrator names from the official NSF February 2026 list. Administrator name is not a verified legal petitioner. Overlap with the university and sponsorship directories must be reconciled.
+- `data/technical_lca_examples.json`: one official employer notice and three reported certified technical/administrative LCA examples; not vacancies.
+- `bulk_import.py`: reproducible ingestion of the NCES 2025 HD directory, USCIS FY2023 public CSV and DOL FY2025 Q4 disclosure XLSX. Uses name/state matches, retains evidence provenance and never marks candidate matches legally verified. Default USCIS file is historical, not the latest fiscal year. Provide a newer verified CSV and fiscal year via arguments when available. Title-based DOL matching is intentionally conservative and incomplete; exact legal entity linkage and alternate title mapping remain separate tasks.
+- `.github/workflows/cap-exempt-data.yml`: isolated import job with downloadable artifact and explicit failure reporting. No changes to the regular hourly scraper, Telegram or application execution.
+
+Run locally (network access required):
+```bash
+python -m pip install openpyxl
+python -m cap_exempt.bulk_import --output cap_exempt_output
+```
+Read summary.json for actual counts and source errors. A failed source must not be counted as zero filings. The registry is not ready for production and the target of 500 independently verified legal employers remains outstanding.
