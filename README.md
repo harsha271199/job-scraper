@@ -1,6 +1,28 @@
 # 📢 Job Listings for Harsha — December 17, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-17 14:31:46 MST
+
+📊 **8 new jobs this batch:**
+- Apple: 3 jobs
+- Epic Games: 1 job
+- OpenAI: 1 job
+- SpaceX: 1 job
+- Twitch: 2 jobs
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Apple** | N/A | Platform Engineer - Security (Platform Architecture Team) | [Apply](https://jobs.apple.com/en-us/details/200701105-0157/platform-engineer-security-platform-architecture-team?team=HRDWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=94349e34879efee3) | [Careers](https://jobs.apple.com/en-us/search) | Dec 17, 2026 |
+| **Apple** | N/A | Platform Engineer - Security (Platform Architecture Team) | [Apply](https://jobs.apple.com/en-us/details/200701105-0836/platform-engineer-security-platform-architecture-team?team=HRDWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=e0046d0aa8ec5c91) | [Careers](https://jobs.apple.com/en-us/search) | Dec 17, 2026 |
+| **Apple** | N/A | Software Engineer, System Services & Daemons, Core OS | [Apply](https://jobs.apple.com/en-us/details/200701142-0505/software-engineer-system-services-daemons-core-os?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=0deb86abcf18d3ff) | [Careers](https://jobs.apple.com/en-us/search) | Dec 17, 2026 |
+| **Epic Games** | Cary,North Carolina,United States | ML Engineer | [Apply](https://epicgames.com/careers/jobs/6298689004?gh_jid=6298689004) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=d992685b911ab21e) | [Careers](https://boards.greenhouse.io/epicgames) | 2026-12-17T16:03:53-05:00 |
+| **OpenAI** | Seattle | Software Engineer, Distributed Systems Reliability | [Apply](https://jobs.ashbyhq.com/openai/3403e819-6b6b-4127-abf2-027d28dcee23) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=096636df9e14725d) | [Careers](https://openai.com/careers/search/) | 2026-12-17T19:19:29.060+00:00 |
+| **SpaceX** | Washington, DC | Software Engineer (Starshield SI) | [Apply](https://boards.greenhouse.io/spacex/jobs/8980338002?gh_jid=8980338002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=659c8d6c4a3ef42c) | [Careers](https://new.spacex.com/careers) | 2026-12-17T14:43:37-05:00 |
+| **Twitch** | Seattle, WA | Software Engineer I, Creator Monetization | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8986193002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=9c3d206efffd8723) | [Careers](https://boards.greenhouse.io/twitch) | 2026-12-17T16:23:57-05:00 |
+| **Twitch** | San Francisco, CA | Software Engineer I, Creator Monetization | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8986120002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=c4e41f4971167297) | [Careers](https://boards.greenhouse.io/twitch) | 2026-12-17T16:23:55-05:00 |
+
+---
+
 ### 🕐 Batch at 2026-12-17 12:04:42 MST
 
 📊 **3 new jobs this batch:**
