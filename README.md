@@ -1,6 +1,17 @@
 # 📢 Job Listings for Harsha — December 16, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-16 23:07:25 MST
+
+📊 **1 new jobs this batch:**
+- Apple: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Apple** | N/A | Software Engineer, Accessibility | [Apply](https://jobs.apple.com/en-us/details/200700596-0836/software-engineer-accessibility?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=fb23be1a20659ff6) | [Careers](https://jobs.apple.com/en-us/search) | Dec 17, 2026 |
+
+---
+
 ### 🕐 Batch at 2026-12-16 19:51:06 MST
 
 📊 **2 new jobs this batch:**
