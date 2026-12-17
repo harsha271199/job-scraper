@@ -1,6 +1,21 @@
 # 📢 Job Listings for Harsha — December 17, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-17 12:04:42 MST
+
+📊 **3 new jobs this batch:**
+- Apple: 1 job
+- KLA: 1 job
+- Modern Treasury: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Apple** | N/A | Localization Software Engineer | [Apply](https://jobs.apple.com/en-us/details/200698326-0836/localization-software-engineer?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=7e5344cb86a2e254) | [Careers](https://jobs.apple.com/en-us/search) | Dec 17, 2026 |
+| **KLA** | Ann Arbor, MI | Full Stack Software Engineer | [Apply](https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Ann-Arbor-MI/Full-Stack-Software-Engineer_2644649) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=ab20b4059ea9748e) | [Careers](https://kla.wd1.myworkdayjobs.com/en-US/Search) | Posted 2 Days Ago |
+| **Modern Treasury** | San Francisco | Software Engineer - Infrastructure | [Apply](https://jobs.ashbyhq.com/moderntreasury/3fdb44fa-8285-4080-b840-bc645f8fef05) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=cebe4db9f794b84c) | [Careers](https://www.moderntreasury.com/careers) | 2026-12-17T18:15:49.029+00:00 |
+
+---
+
 ### 🕐 Batch at 2026-12-17 09:57:51 MST
 
 📊 **3 new jobs this batch:**
