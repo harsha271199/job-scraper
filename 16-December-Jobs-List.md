@@ -1,6 +1,19 @@
 # 📢 Job Listings for Harsha — December 16, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-16 19:51:06 MST
+
+📊 **2 new jobs this batch:**
+- Apple: 1 job
+- Handshake: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Apple** | N/A | Software Engineer (Forward Deployed Engineer), IS&T - SAP Cloud Platform | [Apply](https://jobs.apple.com/en-us/details/200700325-0240/software-engineer-forward-deployed-engineer-is-t-sap-cloud-platform?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=132b70c93b3b9522) | [Careers](https://jobs.apple.com/en-us/search) | Dec 17, 2026 |
+| **Handshake** | San Francisco, CA | Software Engineer Intern | [Apply](https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=b5bb55cd33fa37ac) | [Careers](https://jobs.ashbyhq.com/handshake) | 2026-12-17T00:53:09.088+00:00 |
+
+---
+
 ### 🕐 Batch at 2026-12-16 17:15:11 MST
 
 📊 **3 new jobs this batch:**
