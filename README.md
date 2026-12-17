@@ -1,6 +1,17 @@
 # 📢 Job Listings for Harsha — December 17, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-17 15:51:53 MST
+
+📊 **1 new jobs this batch:**
+- Gusto: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Gusto** | Denver, CO - Hybrid | Client Platform Engineer | [Apply](https://job-boards.greenhouse.io/gusto/jobs/8193619) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=8345219c923569fe) | [Careers](https://boards.greenhouse.io/gusto) | 2026-12-17T16:50:25-05:00 |
+
+---
+
 ### 🕐 Batch at 2026-12-17 14:31:46 MST
 
 📊 **8 new jobs this batch:**
