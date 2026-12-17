@@ -1,6 +1,21 @@
 # 📢 Job Listings for Harsha — December 16, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-16 17:15:11 MST
+
+📊 **3 new jobs this batch:**
+- Apple: 1 job
+- Intel: 1 job
+- Roblox: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Apple** | N/A | ASE Observability - Software Engineer | [Apply](https://jobs.apple.com/en-us/details/200699911-3337/ase-observability-software-engineer?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=93c1ea9d8e7ff1e5) | [Careers](https://jobs.apple.com/en-us/search) | Dec 16, 2026 |
+| **Intel** | US, Oregon, Hillsboro | AI/LLM Engineering PhD Intern | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Oregon-Hillsboro/AI-LLM-Engineering-PhD-Intern_JR0290233) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=321cdb18ac183eb8) | [Careers](https://jobs.intel.com/) | Posted Today |
+| **Roblox** | San Mateo, CA, United States | Software Engineer, Subscriptions | [Apply](https://careers.roblox.com/jobs/8431246?gh_jid=8431246) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=20edded55d1cc1c5) | [Careers](https://careers.roblox.com/) | 2026-12-16T17:56:10-05:00 |
+
+---
+
 ### 🕐 Batch at 2026-12-16 14:56:50 MST
 
 📊 **8 new jobs this batch:**
