@@ -1,6 +1,17 @@
 # 📢 Job Listings for Harsha — December 17, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-17 18:01:19 MST
+
+📊 **1 new jobs this batch:**
+- SpaceX: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **SpaceX** | Hawthorne, CA | Software Engineer (Falcon) | [Apply](https://boards.greenhouse.io/spacex/jobs/8991867002?gh_jid=8991867002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=6701b906b962e894) | [Careers](https://new.spacex.com/careers) | 2026-12-17T19:18:02-05:00 |
+
+---
+
 ### 🕐 Batch at 2026-12-17 15:51:53 MST
 
 📊 **1 new jobs this batch:**
