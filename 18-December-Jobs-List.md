@@ -1,6 +1,21 @@
 # 📢 Job Listings for Harsha — December 18, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-18 12:17:59 MST
+
+📊 **3 new jobs this batch:**
+- Databricks: 1 job
+- Esri: 1 job
+- Tanium: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Databricks** | United States | Specialist Solutions Architect - Data Engineering & Warehousing | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8783416002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=5a923ab23c9bd5d4) | [Careers](https://www.databricks.com/company/careers/open-positions) | 2026-12-18T11:30:20-05:00 |
+| **Esri** | Redlands, CA | Spatial Data Engineer I | [Apply](https://www.esri.com/careers/5330537007?gh_jid=5330537007) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=bd1917ad6f87d33e) | [Careers](https://boards.greenhouse.io/esri) | 2026-12-18T12:26:19-05:00 |
+| **Tanium** | Durham, NC (Hybrid); Emeryville, CA (Hybrid) | AI Data Scientist Intern - Summer 2027 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8176472) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=aa991f4b47f043ea) | [Careers](https://boards.greenhouse.io/tanium) | 2026-12-18T13:31:14-05:00 |
+
+---
+
 ### 🕐 Batch at 2026-12-18 07:26:40 MST
 
 📊 **5 new jobs this batch:**
