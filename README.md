@@ -1,6 +1,17 @@
 # 📢 Job Listings for Harsha — December 17, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-17 19:26:51 MST
+
+📊 **1 new jobs this batch:**
+- SpaceX: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **SpaceX** | Palo Alto, CA | Software Engineer, Human Data | [Apply](https://boards.greenhouse.io/spacex/jobs/8986955002?gh_jid=8986955002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=d747bcd0e144d861) | [Careers](https://new.spacex.com/careers) | 2026-12-17T20:04:03-05:00 |
+
+---
+
 ### 🕐 Batch at 2026-12-17 18:01:19 MST
 
 📊 **1 new jobs this batch:**
