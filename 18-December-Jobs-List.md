@@ -1,6 +1,25 @@
 # 📢 Job Listings for Harsha — December 18, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-18 07:26:40 MST
+
+📊 **5 new jobs this batch:**
+- Booz Allen Hamilton: 1 job
+- Broadcom: 1 job
+- GitLab: 1 job
+- Guidehouse: 1 job
+- Qualtrics: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Booz Allen Hamilton** | Washington, DC | Palantir Software Engineer | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Washington-DC/Palantir-Software-Engineer_R0255608) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=f3464979d5c847ff) | [Careers](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs) | Posted Today |
+| **Broadcom** | USA-IL Lisle Warrenville Road | R&D Software Development Engineer in Test (SDET) | [Apply](https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/USA-IL-Lisle-Warrenville-Road/R-D-Software-Development-Engineer-in-Test--SDET-_R028250) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=e7e690a97a155c98) | [Careers](https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career) | Posted 3 Days Ago |
+| **GitLab** | Remote, Canada; Remote, United States | Intermediate Backend Engineer (Python), AI Platform: Evaluations | [Apply](https://job-boards.greenhouse.io/gitlab/jobs/8973357002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=57c7b5cabe22c301) | [Careers](https://about.gitlab.com/jobs/) | 2026-12-18T07:09:16-05:00 |
+| **Guidehouse** | US - VA, Fairfax | Data Scientist - National Security | [Apply](https://guidehouse.wd1.myworkdayjobs.com/en-US/External/job/US---VA-Fairfax/Data-Scientist---National-Security_47304) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=30e9c395e0c8eb1c) | [Careers](https://guidehouse.wd1.myworkdayjobs.com/en-US/External) | Posted Yesterday |
+| **Qualtrics** | Seattle, Washington, United States | Software Engineer II - Persist & Connect | [Apply](https://www.qualtrics.com/careers/us/en/job/8448295?gh_jid=8448295) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=29804d5826790335) | [Careers](https://boards.greenhouse.io/qualtrics) | 2026-12-18T09:11:31-05:00 |
+
+---
+
 ### 🕐 Batch at 2026-12-18 00:15:40 MST
 
 📊 **1 new jobs this batch:**
