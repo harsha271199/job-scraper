@@ -17,43 +17,7 @@
       "signal_terms": [],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:19:22.767173+00:00"
-    },
-    "30e9c395e0c8eb1c": {
-      "id": "30e9c395e0c8eb1c",
-      "company": "Guidehouse",
-      "title": "Data Scientist - National Security",
-      "location": "US - VA, Fairfax",
-      "apply_url": "https://guidehouse.wd1.myworkdayjobs.com/en-US/External/job/US---VA-Fairfax/Data-Scientist---National-Security_47304",
-      "official_url": "https://guidehouse.wd1.myworkdayjobs.com/en-US/External",
-      "posted": "Posted Yesterday",
-      "profile": "machine-learning",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:19:22.405823+00:00"
-    },
-    "e7e690a97a155c98": {
-      "id": "e7e690a97a155c98",
-      "company": "Broadcom",
-      "title": "R&D Software Development Engineer in Test (SDET)",
-      "location": "USA-IL Lisle Warrenville Road",
-      "apply_url": "https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/USA-IL-Lisle-Warrenville-Road/R-D-Software-Development-Engineer-in-Test--SDET-_R028250",
-      "official_url": "https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career",
-      "posted": "Posted 3 Days Ago",
-      "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:19:22.285231+00:00"
+      "captured_at": "2026-12-18T21:13:53.759134+00:00"
     },
     "f3464979d5c847ff": {
       "id": "f3464979d5c847ff",
@@ -64,14 +28,45 @@
       "official_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs",
       "posted": "Posted Today",
       "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
+      "detected_skills": [
+        "Data Visualization",
+        "Agile",
+        "Collaboration",
+        "Data Modeling",
+        "Machine Learning",
+        "React",
+        "Communication",
+        "Problem Solving"
+      ],
+      "top_jd_skills": [
+        "Data Visualization",
+        "Agile",
+        "Collaboration",
+        "Data Modeling",
+        "Machine Learning",
+        "React",
+        "Communication",
+        "Problem Solving"
+      ],
+      "verified_skills": [
+        "Data Modeling",
+        "Machine Learning"
+      ],
+      "unverified_skills": [
+        "Data Visualization",
+        "Agile",
+        "Collaboration",
+        "React",
+        "Communication",
+        "Problem Solving"
+      ],
+      "signal_terms": [
+        "data modeling",
+        "analytics"
+      ],
+      "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:19:22.177166+00:00"
+      "captured_at": "2026-12-18T21:13:53.212288+00:00"
     },
     "bd1917ad6f87d33e": {
       "id": "bd1917ad6f87d33e",
@@ -112,7 +107,91 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:19:22.031971+00:00"
+      "captured_at": "2026-12-18T21:13:52.788054+00:00"
+    },
+    "6dbba39cc33c55ce": {
+      "id": "6dbba39cc33c55ce",
+      "company": "Roblox",
+      "title": "Software Engineer, Creator Content",
+      "location": "San Mateo, CA, United States",
+      "apply_url": "https://careers.roblox.com/jobs/8475761?gh_jid=8475761",
+      "official_url": "https://careers.roblox.com/",
+      "posted": "2026-12-18T14:29:30-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Generative AI",
+        "C++",
+        "C#",
+        "Machine Learning",
+        "Distributed Systems"
+      ],
+      "top_jd_skills": [
+        "Generative AI",
+        "C++",
+        "C#",
+        "Machine Learning",
+        "Distributed Systems"
+      ],
+      "verified_skills": [
+        "Machine Learning"
+      ],
+      "unverified_skills": [
+        "Generative AI",
+        "C++",
+        "C#",
+        "Distributed Systems"
+      ],
+      "signal_terms": [
+        "distributed systems"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-18T21:13:52.574676+00:00"
+    },
+    "9e160a3b013fefa0": {
+      "id": "9e160a3b013fefa0",
+      "company": "Roblox",
+      "title": "Software Engineer, Account Authentication",
+      "location": "San Mateo, CA, United States",
+      "apply_url": "https://careers.roblox.com/jobs/8469704?gh_jid=8469704",
+      "official_url": "https://careers.roblox.com/",
+      "posted": "2026-12-18T14:29:19-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Machine Learning",
+        "A/B Testing",
+        "C++",
+        "C#",
+        "JavaScript",
+        "Stakeholder Management",
+        "Experimentation"
+      ],
+      "top_jd_skills": [
+        "Machine Learning",
+        "A/B Testing",
+        "C++",
+        "C#",
+        "JavaScript",
+        "Stakeholder Management",
+        "Experimentation"
+      ],
+      "verified_skills": [
+        "Machine Learning",
+        "JavaScript"
+      ],
+      "unverified_skills": [
+        "A/B Testing",
+        "C++",
+        "C#",
+        "Stakeholder Management",
+        "Experimentation"
+      ],
+      "signal_terms": [
+        "machine learning"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-18T21:13:52.418896+00:00"
     },
     "0499db308af304bb": {
       "id": "0499db308af304bb",
@@ -163,7 +242,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:19:21.849003+00:00"
+      "captured_at": "2026-12-18T21:13:52.104944+00:00"
     },
     "cebe4db9f794b84c": {
       "id": "cebe4db9f794b84c",
@@ -181,7 +260,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:19:21.139776+00:00"
+      "captured_at": "2026-12-18T21:13:51.606740+00:00"
     },
     "ab20b4059ea9748e": {
       "id": "ab20b4059ea9748e",
@@ -199,7 +278,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:19:21.085376+00:00"
+      "captured_at": "2026-12-18T21:13:51.538347+00:00"
     },
     "7e5344cb86a2e254": {
       "id": "7e5344cb86a2e254",
@@ -219,7 +298,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:19:20.975291+00:00"
+      "captured_at": "2026-12-18T21:13:51.019409+00:00"
     },
     "c4e41f4971167297": {
       "id": "c4e41f4971167297",
@@ -271,7 +350,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:19:17.970124+00:00"
+      "captured_at": "2026-12-18T21:13:48.978550+00:00"
     },
     "096636df9e14725d": {
       "id": "096636df9e14725d",
@@ -297,7 +376,7 @@
       ],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:19:17.379709+00:00"
+      "captured_at": "2026-12-18T21:13:48.495057+00:00"
     },
     "d992685b911ab21e": {
       "id": "d992685b911ab21e",
@@ -321,7 +400,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:19:16.955442+00:00"
+      "captured_at": "2026-12-18T21:13:48.180703+00:00"
     },
     "0deb86abcf18d3ff": {
       "id": "0deb86abcf18d3ff",
@@ -341,7 +420,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:19:16.821192+00:00"
+      "captured_at": "2026-12-18T21:13:48.022513+00:00"
     },
     "e0046d0aa8ec5c91": {
       "id": "e0046d0aa8ec5c91",
@@ -361,7 +440,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:19:14.403630+00:00"
+      "captured_at": "2026-12-18T21:13:46.003682+00:00"
     },
     "94349e34879efee3": {
       "id": "94349e34879efee3",
@@ -381,7 +460,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:19:11.284506+00:00"
+      "captured_at": "2026-12-18T21:13:41.331514+00:00"
     },
     "8345219c923569fe": {
       "id": "8345219c923569fe",
@@ -435,7 +514,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:19:08.592054+00:00"
+      "captured_at": "2026-12-18T21:13:38.008219+00:00"
     },
     "6701b906b962e894": {
       "id": "6701b906b962e894",
@@ -474,7 +553,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:19:08.148665+00:00"
+      "captured_at": "2026-12-18T21:13:37.598801+00:00"
     },
     "e30e76044ef3b070": {
       "id": "e30e76044ef3b070",
@@ -494,55 +573,7 @@
       ],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:19:07.703828+00:00"
-    },
-    "4b72311fa086a1c6": {
-      "id": "4b72311fa086a1c6",
-      "company": "Nvidia",
-      "title": "Research Scientist, Robotics Research - PhD New College Grad 2027",
-      "location": "US, WA, Seattle",
-      "apply_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792",
-      "official_url": "https://jobs.nvidia.com/",
-      "posted": "Posted Today",
-      "profile": "machine-learning",
-      "detected_skills": [
-        "Collaboration",
-        "Machine Learning",
-        "Communication",
-        "Python",
-        "Deep Learning",
-        "PyTorch",
-        "C++"
-      ],
-      "top_jd_skills": [
-        "Collaboration",
-        "Machine Learning",
-        "Communication",
-        "Python",
-        "Deep Learning",
-        "PyTorch",
-        "C++"
-      ],
-      "verified_skills": [
-        "Machine Learning",
-        "Python",
-        "PyTorch"
-      ],
-      "unverified_skills": [
-        "Collaboration",
-        "Communication",
-        "Deep Learning",
-        "C++"
-      ],
-      "signal_terms": [
-        "api",
-        "machine learning",
-        "deep learning",
-        "python"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:19:07.636288+00:00"
+      "captured_at": "2026-12-18T21:13:37.117484+00:00"
     },
     "1d2747cb51f18501": {
       "id": "1d2747cb51f18501",
@@ -560,7 +591,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:19:07.080143+00:00"
+      "captured_at": "2026-12-18T21:13:36.904432+00:00"
     },
     "baf7a45aaaa6454f": {
       "id": "baf7a45aaaa6454f",
@@ -580,7 +611,7 @@
       ],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:19:06.738673+00:00"
+      "captured_at": "2026-12-18T21:13:36.471449+00:00"
     },
     "80746dd0911202b6": {
       "id": "80746dd0911202b6",
@@ -600,60 +631,7 @@
       ],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:19:06.700461+00:00"
-    },
-    "20edded55d1cc1c5": {
-      "id": "20edded55d1cc1c5",
-      "company": "Roblox",
-      "title": "Software Engineer, Subscriptions",
-      "location": "San Mateo, CA, United States",
-      "apply_url": "https://careers.roblox.com/jobs/8431246?gh_jid=8431246",
-      "official_url": "https://careers.roblox.com/",
-      "posted": "2026-12-16T17:56:10-05:00",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "System Design",
-        "C#",
-        "TypeScript",
-        "React",
-        "Distributed Systems",
-        "Docker",
-        "Kafka",
-        "Networking",
-        "Machine Learning"
-      ],
-      "top_jd_skills": [
-        "System Design",
-        "C#",
-        "TypeScript",
-        "React",
-        "Distributed Systems",
-        "Docker",
-        "Kafka",
-        "Networking",
-        "Machine Learning"
-      ],
-      "verified_skills": [
-        "Docker",
-        "Kafka",
-        "Machine Learning"
-      ],
-      "unverified_skills": [
-        "System Design",
-        "C#",
-        "TypeScript",
-        "React",
-        "Distributed Systems",
-        "Networking"
-      ],
-      "signal_terms": [
-        "distributed systems",
-        "kafka",
-        "machine learning"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:19:06.352530+00:00"
+      "captured_at": "2026-12-18T21:13:36.391682+00:00"
     },
     "93c1ea9d8e7ff1e5": {
       "id": "93c1ea9d8e7ff1e5",
@@ -680,7 +658,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:19:05.781429+00:00"
+      "captured_at": "2026-12-18T21:13:35.938339+00:00"
     },
     "b5bb55cd33fa37ac": {
       "id": "b5bb55cd33fa37ac",
@@ -698,7 +676,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:19:02.853249+00:00"
+      "captured_at": "2026-12-18T21:13:33.613187+00:00"
     },
     "132b70c93b3b9522": {
       "id": "132b70c93b3b9522",
@@ -718,7 +696,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:19:02.584968+00:00"
+      "captured_at": "2026-12-18T21:13:33.547077+00:00"
     },
     "fb23be1a20659ff6": {
       "id": "fb23be1a20659ff6",
@@ -738,7 +716,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:59.250943+00:00"
+      "captured_at": "2026-12-18T21:13:31.812280+00:00"
     },
     "35353f895d419a93": {
       "id": "35353f895d419a93",
@@ -793,7 +771,45 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:54.774947+00:00"
+      "captured_at": "2026-12-18T21:13:28.158055+00:00"
+    },
+    "4da53d5f2e84dd75": {
+      "id": "4da53d5f2e84dd75",
+      "company": "Roblox",
+      "title": "[2027] Security Software Engineer, Early Career",
+      "location": "San Mateo, CA, United States",
+      "apply_url": "https://careers.roblox.com/jobs/8431693?gh_jid=8431693",
+      "official_url": "https://careers.roblox.com/",
+      "posted": "2026-12-15T18:18:49-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Go",
+        "Python",
+        "Machine Learning",
+        "CI/CD"
+      ],
+      "top_jd_skills": [
+        "Go",
+        "Python",
+        "Machine Learning",
+        "CI/CD"
+      ],
+      "verified_skills": [
+        "Python",
+        "Machine Learning",
+        "CI/CD"
+      ],
+      "unverified_skills": [
+        "Go"
+      ],
+      "signal_terms": [
+        "cloud",
+        "machine learning",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-18T21:13:27.825633+00:00"
     },
     "119cba2a590016ca": {
       "id": "119cba2a590016ca",
@@ -827,7 +843,7 @@
       "signal_terms": [],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:54.101848+00:00"
+      "captured_at": "2026-12-18T21:13:27.280587+00:00"
     },
     "92dddd46407f7546": {
       "id": "92dddd46407f7546",
@@ -845,7 +861,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:53.259730+00:00"
+      "captured_at": "2026-12-18T21:13:26.140676+00:00"
     },
     "a9ff6609cb47df72": {
       "id": "a9ff6609cb47df72",
@@ -863,7 +879,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:52.872250+00:00"
+      "captured_at": "2026-12-18T21:13:25.771262+00:00"
     },
     "f1aab46102a4028e": {
       "id": "f1aab46102a4028e",
@@ -891,7 +907,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:52.712776+00:00"
+      "captured_at": "2026-12-18T21:13:25.502052+00:00"
     },
     "b795a9f1a9047125": {
       "id": "b795a9f1a9047125",
@@ -943,7 +959,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:52.066903+00:00"
+      "captured_at": "2026-12-18T21:13:24.615978+00:00"
     },
     "f62fc5be5aab1950": {
       "id": "f62fc5be5aab1950",
@@ -963,7 +979,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:51.365757+00:00"
+      "captured_at": "2026-12-18T21:13:23.848050+00:00"
     },
     "fa23ef5dd9a0c56f": {
       "id": "fa23ef5dd9a0c56f",
@@ -981,7 +997,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:49.203898+00:00"
+      "captured_at": "2026-12-18T21:13:20.617551+00:00"
     },
     "c1fc6076d17b3713": {
       "id": "c1fc6076d17b3713",
@@ -1001,7 +1017,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:47.952042+00:00"
+      "captured_at": "2026-12-18T21:13:19.190389+00:00"
     },
     "325572dd90973139": {
       "id": "325572dd90973139",
@@ -1049,7 +1065,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:44.968677+00:00"
+      "captured_at": "2026-12-18T21:13:16.096042+00:00"
     },
     "40326c4d7101831b": {
       "id": "40326c4d7101831b",
@@ -1067,7 +1083,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:44.692639+00:00"
+      "captured_at": "2026-12-18T21:13:14.916292+00:00"
     },
     "198ceb4a018ce2a5": {
       "id": "198ceb4a018ce2a5",
@@ -1104,7 +1120,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:44.446498+00:00"
+      "captured_at": "2026-12-18T21:13:14.850406+00:00"
     },
     "48cc66989892cf28": {
       "id": "48cc66989892cf28",
@@ -1122,7 +1138,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:35.810853+00:00"
+      "captured_at": "2026-12-18T21:13:14.527686+00:00"
     },
     "f91f6988a94d3080": {
       "id": "f91f6988a94d3080",
@@ -1142,7 +1158,7 @@
       ],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:35.514889+00:00"
+      "captured_at": "2026-12-18T21:13:14.446576+00:00"
     },
     "da3f0bb7a691e8ec": {
       "id": "da3f0bb7a691e8ec",
@@ -1160,7 +1176,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:35.222844+00:00"
+      "captured_at": "2026-12-18T21:13:14.096575+00:00"
     },
     "b2b8b1d432360fa6": {
       "id": "b2b8b1d432360fa6",
@@ -1178,7 +1194,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:34.904485+00:00"
+      "captured_at": "2026-12-18T21:13:13.745163+00:00"
     },
     "01ddd47f7c889239": {
       "id": "01ddd47f7c889239",
@@ -1205,7 +1221,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:34.852883+00:00"
+      "captured_at": "2026-12-18T21:13:13.444575+00:00"
     },
     "77704ab154ec83c1": {
       "id": "77704ab154ec83c1",
@@ -1225,7 +1241,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:32.020696+00:00"
+      "captured_at": "2026-12-18T21:13:11.283802+00:00"
     },
     "31f792cb2d082dcd": {
       "id": "31f792cb2d082dcd",
@@ -1245,7 +1261,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:29.753969+00:00"
+      "captured_at": "2026-12-18T21:13:08.462502+00:00"
     },
     "d64ce093f623403e": {
       "id": "d64ce093f623403e",
@@ -1265,7 +1281,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:26.945994+00:00"
+      "captured_at": "2026-12-18T21:13:06.497857+00:00"
     },
     "256748650a84156f": {
       "id": "256748650a84156f",
@@ -1285,7 +1301,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:23.923353+00:00"
+      "captured_at": "2026-12-18T21:13:03.789895+00:00"
     },
     "8b60117773bb7f4e": {
       "id": "8b60117773bb7f4e",
@@ -1305,7 +1321,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:20.107942+00:00"
+      "captured_at": "2026-12-18T21:13:00.303148+00:00"
     },
     "4aa5fd9004aa7f32": {
       "id": "4aa5fd9004aa7f32",
@@ -1325,7 +1341,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:16.841025+00:00"
+      "captured_at": "2026-12-18T21:12:57.411453+00:00"
     },
     "3daf26a5070e9627": {
       "id": "3daf26a5070e9627",
@@ -1345,7 +1361,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:12.439417+00:00"
+      "captured_at": "2026-12-18T21:12:53.720800+00:00"
     },
     "ebfcf6db459693ba": {
       "id": "ebfcf6db459693ba",
@@ -1365,7 +1381,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:07.989197+00:00"
+      "captured_at": "2026-12-18T21:12:50.111287+00:00"
     },
     "08193c4389fda529": {
       "id": "08193c4389fda529",
@@ -1385,7 +1401,332 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-18T19:18:04.586868+00:00"
+      "captured_at": "2026-12-18T21:12:46.399211+00:00"
+    },
+    "30e9c395e0c8eb1c": {
+      "id": "30e9c395e0c8eb1c",
+      "company": "Guidehouse",
+      "title": "Data Scientist - National Security",
+      "location": "US - VA, Fairfax",
+      "apply_url": "https://guidehouse.wd1.myworkdayjobs.com/en-US/External/job/US---VA-Fairfax/Data-Scientist---National-Security_47304",
+      "official_url": "https://guidehouse.wd1.myworkdayjobs.com/en-US/External",
+      "posted": "Posted Yesterday",
+      "profile": "machine-learning",
+      "detected_skills": [
+        "Communication",
+        "Data Visualization",
+        "TypeScript",
+        "Data Quality",
+        "Python",
+        "SQL",
+        "Power BI",
+        "Data Validation",
+        "Databricks",
+        "AWS",
+        "Microsoft Azure"
+      ],
+      "top_jd_skills": [
+        "Communication",
+        "Data Visualization",
+        "TypeScript",
+        "Data Quality",
+        "Python",
+        "SQL",
+        "Power BI",
+        "Data Validation",
+        "Databricks",
+        "AWS"
+      ],
+      "verified_skills": [
+        "Data Quality",
+        "Python",
+        "SQL",
+        "Data Validation",
+        "AWS",
+        "Microsoft Azure"
+      ],
+      "unverified_skills": [
+        "Communication",
+        "Data Visualization",
+        "TypeScript",
+        "Power BI",
+        "Databricks"
+      ],
+      "signal_terms": [
+        "cloud",
+        "data quality",
+        "analytics",
+        "dashboard",
+        "business intelligence",
+        "sql",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-18T21:12:42.863266+00:00"
+    },
+    "e7e690a97a155c98": {
+      "id": "e7e690a97a155c98",
+      "company": "Broadcom",
+      "title": "R&D Software Development Engineer in Test (SDET)",
+      "location": "USA-IL Lisle Warrenville Road",
+      "apply_url": "https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/USA-IL-Lisle-Warrenville-Road/R-D-Software-Development-Engineer-in-Test--SDET-_R028250",
+      "official_url": "https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career",
+      "posted": "Posted 3 Days Ago",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Testing",
+        "Python",
+        "CI/CD",
+        "Jenkins",
+        "Agile",
+        "Problem Solving"
+      ],
+      "top_jd_skills": [
+        "Testing",
+        "Python",
+        "CI/CD",
+        "Jenkins",
+        "Agile",
+        "Problem Solving"
+      ],
+      "verified_skills": [
+        "Python",
+        "CI/CD"
+      ],
+      "unverified_skills": [
+        "Testing",
+        "Jenkins",
+        "Agile",
+        "Problem Solving"
+      ],
+      "signal_terms": [
+        "ci/cd",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-18T21:12:42.496088+00:00"
+    },
+    "9c2d2dbe2ac7a406": {
+      "id": "9c2d2dbe2ac7a406",
+      "company": "Roblox",
+      "title": "Software Engineer, Continuous Integration",
+      "location": "San Mateo, CA, United States",
+      "apply_url": "https://careers.roblox.com/jobs/8448356?gh_jid=8448356",
+      "official_url": "https://careers.roblox.com/",
+      "posted": "2026-12-18T14:52:21-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "CI/CD",
+        "REST APIs",
+        "Python",
+        "Go",
+        "Distributed Systems",
+        "Terraform",
+        "Kubernetes",
+        "Grafana",
+        "Prometheus",
+        "GitHub",
+        "GitHub Actions"
+      ],
+      "top_jd_skills": [
+        "CI/CD",
+        "REST APIs",
+        "Python",
+        "Go",
+        "Distributed Systems",
+        "Terraform",
+        "Kubernetes",
+        "Grafana",
+        "Prometheus",
+        "GitHub"
+      ],
+      "verified_skills": [
+        "CI/CD",
+        "REST APIs",
+        "Python",
+        "Terraform",
+        "Kubernetes",
+        "GitHub",
+        "GitHub Actions"
+      ],
+      "unverified_skills": [
+        "Go",
+        "Distributed Systems",
+        "Grafana",
+        "Prometheus"
+      ],
+      "signal_terms": [
+        "distributed systems",
+        "api",
+        "cloud",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-18T21:12:39.691716+00:00"
+    },
+    "ea1bc420240935cc": {
+      "id": "ea1bc420240935cc",
+      "company": "Flatiron Health",
+      "title": "Applied AI Data Scientist",
+      "location": "NY office",
+      "apply_url": "https://flatiron.com/careers/open-positions/job?gh_jid=8499582",
+      "official_url": "https://boards.greenhouse.io/flatironhealth",
+      "posted": "2026-12-18T15:16:48-05:00",
+      "profile": "machine-learning",
+      "detected_skills": [
+        "Machine Learning",
+        "Stakeholder Management",
+        "Large Language Models",
+        "Git",
+        "Python",
+        "Pandas",
+        "SQL",
+        "Excel",
+        "dbt",
+        "ETL/ELT"
+      ],
+      "top_jd_skills": [
+        "Machine Learning",
+        "Stakeholder Management",
+        "Large Language Models",
+        "Git",
+        "Python",
+        "Pandas",
+        "SQL",
+        "Excel",
+        "dbt",
+        "ETL/ELT"
+      ],
+      "verified_skills": [
+        "Machine Learning",
+        "Git",
+        "Python",
+        "Pandas",
+        "SQL",
+        "Excel",
+        "dbt",
+        "ETL/ELT"
+      ],
+      "unverified_skills": [
+        "Stakeholder Management",
+        "Large Language Models"
+      ],
+      "signal_terms": [
+        "etl",
+        "machine learning",
+        "deep learning",
+        "nlp",
+        "llm",
+        "sql",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-18T21:12:38.677998+00:00"
+    },
+    "4b72311fa086a1c6": {
+      "id": "4b72311fa086a1c6",
+      "company": "Nvidia",
+      "title": "Research Scientist, Robotics Research - PhD New College Grad 2027",
+      "location": "US, WA, Seattle",
+      "apply_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792",
+      "official_url": "https://jobs.nvidia.com/",
+      "posted": "Posted Today",
+      "profile": "machine-learning",
+      "detected_skills": [
+        "Collaboration",
+        "Machine Learning",
+        "Communication",
+        "Python",
+        "Deep Learning",
+        "PyTorch",
+        "C++"
+      ],
+      "top_jd_skills": [
+        "Collaboration",
+        "Machine Learning",
+        "Communication",
+        "Python",
+        "Deep Learning",
+        "PyTorch",
+        "C++"
+      ],
+      "verified_skills": [
+        "Machine Learning",
+        "Python",
+        "PyTorch"
+      ],
+      "unverified_skills": [
+        "Collaboration",
+        "Communication",
+        "Deep Learning",
+        "C++"
+      ],
+      "signal_terms": [
+        "api",
+        "machine learning",
+        "deep learning",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-18T19:19:07.636288+00:00"
+    },
+    "20edded55d1cc1c5": {
+      "id": "20edded55d1cc1c5",
+      "company": "Roblox",
+      "title": "Software Engineer, Subscriptions",
+      "location": "San Mateo, CA, United States",
+      "apply_url": "https://careers.roblox.com/jobs/8431246?gh_jid=8431246",
+      "official_url": "https://careers.roblox.com/",
+      "posted": "2026-12-16T17:56:10-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "System Design",
+        "C#",
+        "TypeScript",
+        "React",
+        "Distributed Systems",
+        "Docker",
+        "Kafka",
+        "Networking",
+        "Machine Learning"
+      ],
+      "top_jd_skills": [
+        "System Design",
+        "C#",
+        "TypeScript",
+        "React",
+        "Distributed Systems",
+        "Docker",
+        "Kafka",
+        "Networking",
+        "Machine Learning"
+      ],
+      "verified_skills": [
+        "Docker",
+        "Kafka",
+        "Machine Learning"
+      ],
+      "unverified_skills": [
+        "System Design",
+        "C#",
+        "TypeScript",
+        "React",
+        "Distributed Systems",
+        "Networking"
+      ],
+      "signal_terms": [
+        "distributed systems",
+        "kafka",
+        "machine learning"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-18T19:19:06.352530+00:00"
     },
     "5a923ab23c9bd5d4": {
       "id": "5a923ab23c9bd5d4",
@@ -1566,44 +1907,6 @@
       "signal_source": "job-page",
       "jd_skill_version": 4,
       "captured_at": "2026-12-18T14:27:24.773316+00:00"
-    },
-    "4da53d5f2e84dd75": {
-      "id": "4da53d5f2e84dd75",
-      "company": "Roblox",
-      "title": "[2027] Security Software Engineer, Early Career",
-      "location": "San Mateo, CA, United States",
-      "apply_url": "https://careers.roblox.com/jobs/8431693?gh_jid=8431693",
-      "official_url": "https://careers.roblox.com/",
-      "posted": "2026-12-15T18:18:49-05:00",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Go",
-        "Python",
-        "Machine Learning",
-        "Communication"
-      ],
-      "top_jd_skills": [
-        "Go",
-        "Python",
-        "Machine Learning",
-        "Communication"
-      ],
-      "verified_skills": [
-        "Python",
-        "Machine Learning"
-      ],
-      "unverified_skills": [
-        "Go",
-        "Communication"
-      ],
-      "signal_terms": [
-        "cloud",
-        "machine learning",
-        "python"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-18T14:27:16.900521+00:00"
     },
     "b540ea97c9fbb345": {
       "id": "b540ea97c9fbb345",
@@ -126882,5 +127185,5 @@
     }
   },
   "portal_live": true,
-  "generated_at": "2026-12-18T19:17:59.813134+00:00"
+  "generated_at": "2026-12-18T21:12:40.123645+00:00"
 }

@@ -1,6 +1,21 @@
 # 📢 Job Listings for Harsha — December 18, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-18 14:12:40 MST
+
+📊 **4 new jobs this batch:**
+- Flatiron Health: 1 job
+- Roblox: 3 jobs
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Flatiron Health** | NY office | Applied AI Data Scientist | [Apply](https://flatiron.com/careers/open-positions/job?gh_jid=8499582) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=ea1bc420240935cc) | [Careers](https://boards.greenhouse.io/flatironhealth) | 2026-12-18T15:16:48-05:00 |
+| **Roblox** | San Mateo, CA, United States | Software Engineer, Account Authentication | [Apply](https://careers.roblox.com/jobs/8469704?gh_jid=8469704) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=9e160a3b013fefa0) | [Careers](https://careers.roblox.com/) | 2026-12-18T14:29:19-05:00 |
+| **Roblox** | San Mateo, CA, United States | Software Engineer, Continuous Integration | [Apply](https://careers.roblox.com/jobs/8448356?gh_jid=8448356) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=9c2d2dbe2ac7a406) | [Careers](https://careers.roblox.com/) | 2026-12-18T14:52:21-05:00 |
+| **Roblox** | San Mateo, CA, United States | Software Engineer, Creator Content | [Apply](https://careers.roblox.com/jobs/8475761?gh_jid=8475761) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=6dbba39cc33c55ce) | [Careers](https://careers.roblox.com/) | 2026-12-18T14:29:30-05:00 |
+
+---
+
 ### 🕐 Batch at 2026-12-18 12:17:59 MST
 
 📊 **3 new jobs this batch:**
