@@ -1,6 +1,17 @@
 # 📢 Job Listings for Harsha — December 18, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-18 16:07:07 MST
+
+📊 **1 new jobs this batch:**
+- Twitch: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Twitch** | San Francisco, CA | Software Engineer I, Product Engineering - Discovery & Recommendations | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8993679002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=ed4f212a32d54362) | [Careers](https://boards.greenhouse.io/twitch) | 2026-12-18T16:38:37-05:00 |
+
+---
+
 ### 🕐 Batch at 2026-12-18 14:12:40 MST
 
 📊 **4 new jobs this batch:**
