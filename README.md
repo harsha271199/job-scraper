@@ -1,6 +1,17 @@
 # 📢 Job Listings for Harsha — December 18, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-18 19:42:42 MST
+
+📊 **1 new jobs this batch:**
+- Apple: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Apple** | N/A | iOS & macOS Software Engineer, Screen Time | [Apply](https://jobs.apple.com/en-us/details/200701763-0836/ios-macos-software-engineer-screen-time?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=0f97c525db60fd8c) | [Careers](https://jobs.apple.com/en-us/search) | Dec 19, 2026 |
+
+---
+
 ### 🕐 Batch at 2026-12-18 17:37:11 MST
 
 📊 **6 new jobs this batch:**
