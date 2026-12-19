@@ -1,6 +1,25 @@
 # 📢 Job Listings for Harsha — December 18, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-18 17:37:11 MST
+
+📊 **6 new jobs this batch:**
+- Apple: 2 jobs
+- Benchling: 1 job
+- Block: 2 jobs
+- Salesforce: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Apple** | N/A | Software Engineer, Distributed Build Systems - PA&T | [Apply](https://jobs.apple.com/en-us/details/200701906-0836/software-engineer-distributed-build-systems-pa-t?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=9ea6de8fd546a79d) | [Careers](https://jobs.apple.com/en-us/search) | Dec 19, 2026 |
+| **Apple** | N/A | Systems Software Engineer | [Apply](https://jobs.apple.com/en-us/details/200700499-3543/systems-software-engineer?team=HRDWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=a1a56aee562dc496) | [Careers](https://jobs.apple.com/en-us/search) | Dec 18, 2026 |
+| **Benchling** | San Francisco, CA | Software Engineer, Data Platform | [Apply](https://jobs.ashbyhq.com/benchling/d82e6d15-38c5-401c-b5fb-62eee2567005) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=509de2b2deac2e52) | [Careers](https://jobs.ashbyhq.com/benchling) | 2026-12-18T23:21:54.320+00:00 |
+| **Block** | Bay Area, CA, United States of America | Software Engineer, Cloud Infrastructure — Platform Foundations | [Apply](http://block.xyz/careers/jobs/5514415008?gh_jid=5514415008) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=c0aef26c15767821) | [Careers](https://boards.greenhouse.io/block) | 2026-12-18T18:51:21-05:00 |
+| **Block** | New York, NY, United States of America | Software Engineer, Cloud Infrastructure — Platform Foundations | [Apply](http://block.xyz/careers/jobs/5516018008?gh_jid=5516018008) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=eeb1797e986c0391) | [Careers](https://boards.greenhouse.io/block) | 2026-12-18T18:53:33-05:00 |
+| **Salesforce** | California - San Francisco | Software Engineering LMTS | [Apply](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-LMTS_JR373317) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=7a5cab94f846dfd2) | [Careers](https://careers.salesforce.com/en/jobs/) | Posted Today |
+
+---
+
 ### 🕐 Batch at 2026-12-18 16:07:07 MST
 
 📊 **1 new jobs this batch:**
