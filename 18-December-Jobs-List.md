@@ -1,6 +1,19 @@
 # 📢 Job Listings for Harsha — December 18, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-18 23:22:48 MST
+
+📊 **3 new jobs this batch:**
+- Apple: 3 jobs
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Apple** | N/A | Applied AI Engineer - Health | [Apply](https://jobs.apple.com/en-us/details/200701684-0836/applied-ai-engineer-health?team=HRDWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=e96630f7328173a8) | [Careers](https://jobs.apple.com/en-us/search) | Dec 19, 2026 |
+| **Apple** | N/A | Data Scientist, Apple Wallet Analytics | [Apply](https://jobs.apple.com/en-us/details/200701448-0836/data-scientist-apple-wallet-analytics?team=MLAI) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=0639d007f254f30e) | [Careers](https://jobs.apple.com/en-us/search) | Dec 19, 2026 |
+| **Apple** | N/A | macOS/iOS Software Engineer, Sensing Software | [Apply](https://jobs.apple.com/en-us/details/200699654-3956/macos-ios-software-engineer-sensing-software?team=HRDWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=6a890252a2a99721) | [Careers](https://jobs.apple.com/en-us/search) | Dec 19, 2026 |
+
+---
+
 ### 🕐 Batch at 2026-12-18 19:42:42 MST
 
 📊 **1 new jobs this batch:**
