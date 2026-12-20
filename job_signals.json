@@ -11,19 +11,48 @@
       "posted": "Posted 2 Days Ago",
       "profile": "software-engineering",
       "detected_skills": [
-        "Java"
+        "Java",
+        "Testing",
+        "Microservices",
+        "SQL",
+        "NoSQL",
+        "Generative AI",
+        "Collaboration",
+        "REST APIs",
+        "Communication"
       ],
       "top_jd_skills": [
-        "Java"
+        "Java",
+        "Testing",
+        "Microservices",
+        "SQL",
+        "NoSQL",
+        "Generative AI",
+        "Collaboration",
+        "REST APIs",
+        "Communication"
       ],
-      "verified_skills": [],
+      "verified_skills": [
+        "SQL",
+        "REST APIs"
+      ],
       "unverified_skills": [
-        "Java"
+        "Java",
+        "Testing",
+        "Microservices",
+        "NoSQL",
+        "Generative AI",
+        "Collaboration",
+        "Communication"
       ],
-      "signal_terms": [],
-      "signal_source": "title-only",
+      "signal_terms": [
+        "api",
+        "microservices",
+        "sql"
+      ],
+      "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:42.472036+00:00"
+      "captured_at": "2026-12-20T22:54:08.627002+00:00"
     },
     "47e7bb475927d8c2": {
       "id": "47e7bb475927d8c2",
@@ -47,7 +76,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:42.382102+00:00"
+      "captured_at": "2026-12-20T22:54:08.277065+00:00"
     },
     "ad6969940cfecc6b": {
       "id": "ad6969940cfecc6b",
@@ -65,7 +94,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:42.299090+00:00"
+      "captured_at": "2026-12-20T22:54:08.141856+00:00"
     },
     "5209e3c0723f0195": {
       "id": "5209e3c0723f0195",
@@ -83,7 +112,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:42.224992+00:00"
+      "captured_at": "2026-12-20T22:54:08.051250+00:00"
     },
     "4af25104652f375c": {
       "id": "4af25104652f375c",
@@ -110,7 +139,7 @@
       ],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:42.130926+00:00"
+      "captured_at": "2026-12-20T22:54:07.938023+00:00"
     },
     "29804d5826790335": {
       "id": "29804d5826790335",
@@ -128,7 +157,7 @@
       "signal_terms": [],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:42.017800+00:00"
+      "captured_at": "2026-12-20T22:54:07.772009+00:00"
     },
     "bd1917ad6f87d33e": {
       "id": "bd1917ad6f87d33e",
@@ -169,7 +198,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:41.432238+00:00"
+      "captured_at": "2026-12-20T22:54:07.026132+00:00"
     },
     "7a5cab94f846dfd2": {
       "id": "7a5cab94f846dfd2",
@@ -204,7 +233,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:40.262193+00:00"
+      "captured_at": "2026-12-20T22:54:06.579795+00:00"
     },
     "eeb1797e986c0391": {
       "id": "eeb1797e986c0391",
@@ -250,7 +279,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:39.784754+00:00"
+      "captured_at": "2026-12-20T22:54:06.116312+00:00"
     },
     "c0aef26c15767821": {
       "id": "c0aef26c15767821",
@@ -296,7 +325,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:39.629333+00:00"
+      "captured_at": "2026-12-20T22:54:05.907669+00:00"
     },
     "509de2b2deac2e52": {
       "id": "509de2b2deac2e52",
@@ -314,7 +343,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:39.347853+00:00"
+      "captured_at": "2026-12-20T22:54:05.486022+00:00"
     },
     "a1a56aee562dc496": {
       "id": "a1a56aee562dc496",
@@ -334,7 +363,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:39.072550+00:00"
+      "captured_at": "2026-12-20T22:54:05.213709+00:00"
     },
     "9ea6de8fd546a79d": {
       "id": "9ea6de8fd546a79d",
@@ -354,7 +383,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:37.018373+00:00"
+      "captured_at": "2026-12-20T22:54:02.891635+00:00"
     },
     "0f97c525db60fd8c": {
       "id": "0f97c525db60fd8c",
@@ -374,7 +403,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:34.568530+00:00"
+      "captured_at": "2026-12-20T22:54:00.131809+00:00"
     },
     "6a890252a2a99721": {
       "id": "6a890252a2a99721",
@@ -394,7 +423,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:32.185058+00:00"
+      "captured_at": "2026-12-20T22:53:57.505495+00:00"
     },
     "0639d007f254f30e": {
       "id": "0639d007f254f30e",
@@ -415,7 +444,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:30.014497+00:00"
+      "captured_at": "2026-12-20T22:53:54.397393+00:00"
     },
     "e96630f7328173a8": {
       "id": "e96630f7328173a8",
@@ -435,7 +464,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:27.940793+00:00"
+      "captured_at": "2026-12-20T22:53:51.641331+00:00"
     },
     "0499db308af304bb": {
       "id": "0499db308af304bb",
@@ -486,7 +515,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:26.229176+00:00"
+      "captured_at": "2026-12-20T22:53:49.113366+00:00"
     },
     "cebe4db9f794b84c": {
       "id": "cebe4db9f794b84c",
@@ -504,7 +533,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:25.821578+00:00"
+      "captured_at": "2026-12-20T22:53:48.737839+00:00"
     },
     "ab20b4059ea9748e": {
       "id": "ab20b4059ea9748e",
@@ -522,7 +551,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:25.528542+00:00"
+      "captured_at": "2026-12-20T22:53:48.690891+00:00"
     },
     "7e5344cb86a2e254": {
       "id": "7e5344cb86a2e254",
@@ -542,7 +571,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:25.440233+00:00"
+      "captured_at": "2026-12-20T22:53:48.575995+00:00"
     },
     "c4e41f4971167297": {
       "id": "c4e41f4971167297",
@@ -594,7 +623,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:22.728940+00:00"
+      "captured_at": "2026-12-20T22:53:46.302622+00:00"
     },
     "096636df9e14725d": {
       "id": "096636df9e14725d",
@@ -620,7 +649,7 @@
       ],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:22.326057+00:00"
+      "captured_at": "2026-12-20T22:53:45.876528+00:00"
     },
     "d992685b911ab21e": {
       "id": "d992685b911ab21e",
@@ -644,7 +673,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:22.047792+00:00"
+      "captured_at": "2026-12-20T22:53:45.540000+00:00"
     },
     "0deb86abcf18d3ff": {
       "id": "0deb86abcf18d3ff",
@@ -664,7 +693,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:21.911444+00:00"
+      "captured_at": "2026-12-20T22:53:45.368614+00:00"
     },
     "e0046d0aa8ec5c91": {
       "id": "e0046d0aa8ec5c91",
@@ -684,7 +713,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:20.243101+00:00"
+      "captured_at": "2026-12-20T22:53:42.578419+00:00"
     },
     "94349e34879efee3": {
       "id": "94349e34879efee3",
@@ -704,7 +733,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:17.463447+00:00"
+      "captured_at": "2026-12-20T22:53:38.361618+00:00"
     },
     "8345219c923569fe": {
       "id": "8345219c923569fe",
@@ -758,7 +787,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:15.230635+00:00"
+      "captured_at": "2026-12-20T22:53:35.261140+00:00"
     },
     "6701b906b962e894": {
       "id": "6701b906b962e894",
@@ -797,7 +826,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:14.961026+00:00"
+      "captured_at": "2026-12-20T22:53:34.918449+00:00"
     },
     "e30e76044ef3b070": {
       "id": "e30e76044ef3b070",
@@ -817,55 +846,7 @@
       ],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:14.605616+00:00"
-    },
-    "4b72311fa086a1c6": {
-      "id": "4b72311fa086a1c6",
-      "company": "Nvidia",
-      "title": "Research Scientist, Robotics Research - PhD New College Grad 2027",
-      "location": "US, WA, Seattle",
-      "apply_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792",
-      "official_url": "https://jobs.nvidia.com/",
-      "posted": "Posted Today",
-      "profile": "machine-learning",
-      "detected_skills": [
-        "Collaboration",
-        "Machine Learning",
-        "Communication",
-        "Python",
-        "Deep Learning",
-        "PyTorch",
-        "C++"
-      ],
-      "top_jd_skills": [
-        "Collaboration",
-        "Machine Learning",
-        "Communication",
-        "Python",
-        "Deep Learning",
-        "PyTorch",
-        "C++"
-      ],
-      "verified_skills": [
-        "Machine Learning",
-        "Python",
-        "PyTorch"
-      ],
-      "unverified_skills": [
-        "Collaboration",
-        "Communication",
-        "Deep Learning",
-        "C++"
-      ],
-      "signal_terms": [
-        "api",
-        "machine learning",
-        "deep learning",
-        "python"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:14.537663+00:00"
+      "captured_at": "2026-12-20T22:53:34.416512+00:00"
     },
     "1d2747cb51f18501": {
       "id": "1d2747cb51f18501",
@@ -883,7 +864,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:14.155477+00:00"
+      "captured_at": "2026-12-20T22:53:34.247715+00:00"
     },
     "baf7a45aaaa6454f": {
       "id": "baf7a45aaaa6454f",
@@ -903,7 +884,7 @@
       ],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:13.879968+00:00"
+      "captured_at": "2026-12-20T22:53:33.974219+00:00"
     },
     "80746dd0911202b6": {
       "id": "80746dd0911202b6",
@@ -923,7 +904,7 @@
       ],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:13.538151+00:00"
+      "captured_at": "2026-12-20T22:53:33.078068+00:00"
     },
     "93c1ea9d8e7ff1e5": {
       "id": "93c1ea9d8e7ff1e5",
@@ -950,7 +931,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:13.037777+00:00"
+      "captured_at": "2026-12-20T22:53:31.999671+00:00"
     },
     "b5bb55cd33fa37ac": {
       "id": "b5bb55cd33fa37ac",
@@ -968,7 +949,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:10.992920+00:00"
+      "captured_at": "2026-12-20T22:53:29.622268+00:00"
     },
     "132b70c93b3b9522": {
       "id": "132b70c93b3b9522",
@@ -988,7 +969,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:10.716769+00:00"
+      "captured_at": "2026-12-20T22:53:29.579864+00:00"
     },
     "fb23be1a20659ff6": {
       "id": "fb23be1a20659ff6",
@@ -1008,7 +989,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:08.392358+00:00"
+      "captured_at": "2026-12-20T22:53:27.639897+00:00"
     },
     "35353f895d419a93": {
       "id": "35353f895d419a93",
@@ -1063,7 +1044,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:05.968483+00:00"
+      "captured_at": "2026-12-20T22:53:24.705393+00:00"
     },
     "4da53d5f2e84dd75": {
       "id": "4da53d5f2e84dd75",
@@ -1101,7 +1082,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:05.783875+00:00"
+      "captured_at": "2026-12-20T22:53:24.521536+00:00"
     },
     "92dddd46407f7546": {
       "id": "92dddd46407f7546",
@@ -1119,7 +1100,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:05.095210+00:00"
+      "captured_at": "2026-12-20T22:53:22.972400+00:00"
     },
     "a9ff6609cb47df72": {
       "id": "a9ff6609cb47df72",
@@ -1137,7 +1118,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:04.766280+00:00"
+      "captured_at": "2026-12-20T22:53:22.691741+00:00"
     },
     "f1aab46102a4028e": {
       "id": "f1aab46102a4028e",
@@ -1165,7 +1146,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:04.558733+00:00"
+      "captured_at": "2026-12-20T22:53:22.500708+00:00"
     },
     "b795a9f1a9047125": {
       "id": "b795a9f1a9047125",
@@ -1217,7 +1198,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:03.267078+00:00"
+      "captured_at": "2026-12-20T22:53:21.631035+00:00"
     },
     "f62fc5be5aab1950": {
       "id": "f62fc5be5aab1950",
@@ -1237,7 +1218,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:31:02.166055+00:00"
+      "captured_at": "2026-12-20T22:53:20.966510+00:00"
     },
     "fa23ef5dd9a0c56f": {
       "id": "fa23ef5dd9a0c56f",
@@ -1255,7 +1236,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:30:59.736516+00:00"
+      "captured_at": "2026-12-20T22:53:18.387238+00:00"
     },
     "c1fc6076d17b3713": {
       "id": "c1fc6076d17b3713",
@@ -1275,7 +1256,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:30:58.277181+00:00"
+      "captured_at": "2026-12-20T22:53:14.778480+00:00"
     },
     "325572dd90973139": {
       "id": "325572dd90973139",
@@ -1323,7 +1304,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:30:56.362718+00:00"
+      "captured_at": "2026-12-20T22:53:11.911784+00:00"
     },
     "40326c4d7101831b": {
       "id": "40326c4d7101831b",
@@ -1341,7 +1322,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:30:55.258535+00:00"
+      "captured_at": "2026-12-20T22:53:10.433376+00:00"
     },
     "198ceb4a018ce2a5": {
       "id": "198ceb4a018ce2a5",
@@ -1378,7 +1359,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:30:54.981408+00:00"
+      "captured_at": "2026-12-20T22:53:10.390890+00:00"
     },
     "48cc66989892cf28": {
       "id": "48cc66989892cf28",
@@ -1396,7 +1377,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:30:54.696683+00:00"
+      "captured_at": "2026-12-20T22:53:10.001063+00:00"
     },
     "f91f6988a94d3080": {
       "id": "f91f6988a94d3080",
@@ -1416,7 +1397,7 @@
       ],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:30:54.488711+00:00"
+      "captured_at": "2026-12-20T22:53:09.714494+00:00"
     },
     "da3f0bb7a691e8ec": {
       "id": "da3f0bb7a691e8ec",
@@ -1434,7 +1415,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:30:54.257675+00:00"
+      "captured_at": "2026-12-20T22:53:09.409925+00:00"
     },
     "b2b8b1d432360fa6": {
       "id": "b2b8b1d432360fa6",
@@ -1452,7 +1433,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:30:53.944505+00:00"
+      "captured_at": "2026-12-20T22:53:09.137142+00:00"
     },
     "01ddd47f7c889239": {
       "id": "01ddd47f7c889239",
@@ -1479,7 +1460,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:30:53.671490+00:00"
+      "captured_at": "2026-12-20T22:53:08.795770+00:00"
     },
     "77704ab154ec83c1": {
       "id": "77704ab154ec83c1",
@@ -1499,7 +1480,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:30:51.591754+00:00"
+      "captured_at": "2026-12-20T22:53:06.437198+00:00"
     },
     "31f792cb2d082dcd": {
       "id": "31f792cb2d082dcd",
@@ -1519,7 +1500,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:30:49.508747+00:00"
+      "captured_at": "2026-12-20T22:53:04.088317+00:00"
     },
     "d64ce093f623403e": {
       "id": "d64ce093f623403e",
@@ -1539,7 +1520,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:30:47.225865+00:00"
+      "captured_at": "2026-12-20T22:53:01.530990+00:00"
     },
     "256748650a84156f": {
       "id": "256748650a84156f",
@@ -1559,7 +1540,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:30:43.425919+00:00"
+      "captured_at": "2026-12-20T22:52:58.932271+00:00"
     },
     "8b60117773bb7f4e": {
       "id": "8b60117773bb7f4e",
@@ -1579,7 +1560,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:30:40.818293+00:00"
+      "captured_at": "2026-12-20T22:52:55.819491+00:00"
     },
     "4aa5fd9004aa7f32": {
       "id": "4aa5fd9004aa7f32",
@@ -1599,7 +1580,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:30:37.281046+00:00"
+      "captured_at": "2026-12-20T22:52:52.014357+00:00"
     },
     "3daf26a5070e9627": {
       "id": "3daf26a5070e9627",
@@ -1619,7 +1600,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:30:35.065323+00:00"
+      "captured_at": "2026-12-20T22:52:47.562062+00:00"
     },
     "ebfcf6db459693ba": {
       "id": "ebfcf6db459693ba",
@@ -1639,7 +1620,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:30:32.891037+00:00"
+      "captured_at": "2026-12-20T22:52:44.309384+00:00"
     },
     "08193c4389fda529": {
       "id": "08193c4389fda529",
@@ -1659,7 +1640,55 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T22:30:30.216566+00:00"
+      "captured_at": "2026-12-20T22:52:40.236401+00:00"
+    },
+    "4b72311fa086a1c6": {
+      "id": "4b72311fa086a1c6",
+      "company": "Nvidia",
+      "title": "Research Scientist, Robotics Research - PhD New College Grad 2027",
+      "location": "US, WA, Seattle",
+      "apply_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792",
+      "official_url": "https://jobs.nvidia.com/",
+      "posted": "Posted Today",
+      "profile": "machine-learning",
+      "detected_skills": [
+        "Collaboration",
+        "Machine Learning",
+        "Communication",
+        "Python",
+        "Deep Learning",
+        "PyTorch",
+        "C++"
+      ],
+      "top_jd_skills": [
+        "Collaboration",
+        "Machine Learning",
+        "Communication",
+        "Python",
+        "Deep Learning",
+        "PyTorch",
+        "C++"
+      ],
+      "verified_skills": [
+        "Machine Learning",
+        "Python",
+        "PyTorch"
+      ],
+      "unverified_skills": [
+        "Collaboration",
+        "Communication",
+        "Deep Learning",
+        "C++"
+      ],
+      "signal_terms": [
+        "api",
+        "machine learning",
+        "deep learning",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-20T22:31:14.537663+00:00"
     },
     "6dbba39cc33c55ce": {
       "id": "6dbba39cc33c55ce",
