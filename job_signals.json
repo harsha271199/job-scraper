@@ -1,6 +1,33 @@
 {
   "version": 1,
   "jobs": {
+    "4af25104652f375c": {
+      "id": "4af25104652f375c",
+      "company": "Cox Enterprises",
+      "title": "Sr Analyst, Business Intelligence & AI Analytics",
+      "location": "Remote - Georgia",
+      "apply_url": "https://cox.wd1.myworkdayjobs.com/en-US/Cox_External_Career_Site_1/job/Remote---Georgia/Sr-Analyst--Business-Intelligence---AI-Analytics_R202685870",
+      "official_url": "https://cox.wd1.myworkdayjobs.com/en-US/Cox_External_Career_Site_1",
+      "posted": "Posted Yesterday",
+      "profile": "data-analytics",
+      "detected_skills": [
+        "Business Intelligence"
+      ],
+      "top_jd_skills": [
+        "Business Intelligence"
+      ],
+      "verified_skills": [],
+      "unverified_skills": [
+        "Business Intelligence"
+      ],
+      "signal_terms": [
+        "analytics",
+        "business intelligence"
+      ],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-20T06:31:15.630353+00:00"
+    },
     "29804d5826790335": {
       "id": "29804d5826790335",
       "company": "Qualtrics",
@@ -17,7 +44,99 @@
       "signal_terms": [],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:29:09.777531+00:00"
+      "captured_at": "2026-12-20T06:31:15.508966+00:00"
+    },
+    "e7e690a97a155c98": {
+      "id": "e7e690a97a155c98",
+      "company": "Broadcom",
+      "title": "R&D Software Development Engineer in Test (SDET)",
+      "location": "USA-IL Lisle Warrenville Road",
+      "apply_url": "https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/USA-IL-Lisle-Warrenville-Road/R-D-Software-Development-Engineer-in-Test--SDET-_R028250",
+      "official_url": "https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career",
+      "posted": "Posted 3 Days Ago",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Testing",
+        "Python",
+        "CI/CD",
+        "Jenkins",
+        "Agile",
+        "Problem Solving"
+      ],
+      "top_jd_skills": [
+        "Testing",
+        "Python",
+        "CI/CD",
+        "Jenkins",
+        "Agile",
+        "Problem Solving"
+      ],
+      "verified_skills": [
+        "Python",
+        "CI/CD"
+      ],
+      "unverified_skills": [
+        "Testing",
+        "Jenkins",
+        "Agile",
+        "Problem Solving"
+      ],
+      "signal_terms": [
+        "ci/cd",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-20T06:31:15.016914+00:00"
+    },
+    "f3464979d5c847ff": {
+      "id": "f3464979d5c847ff",
+      "company": "Booz Allen Hamilton",
+      "title": "Palantir Software Engineer",
+      "location": "Washington, DC",
+      "apply_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Washington-DC/Palantir-Software-Engineer_R0255608",
+      "official_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs",
+      "posted": "Posted Today",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Data Visualization",
+        "Agile",
+        "Collaboration",
+        "Data Modeling",
+        "Machine Learning",
+        "React",
+        "Communication",
+        "Problem Solving"
+      ],
+      "top_jd_skills": [
+        "Data Visualization",
+        "Agile",
+        "Collaboration",
+        "Data Modeling",
+        "Machine Learning",
+        "React",
+        "Communication",
+        "Problem Solving"
+      ],
+      "verified_skills": [
+        "Data Modeling",
+        "Machine Learning"
+      ],
+      "unverified_skills": [
+        "Data Visualization",
+        "Agile",
+        "Collaboration",
+        "React",
+        "Communication",
+        "Problem Solving"
+      ],
+      "signal_terms": [
+        "data modeling",
+        "analytics"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-20T06:31:14.661684+00:00"
     },
     "bd1917ad6f87d33e": {
       "id": "bd1917ad6f87d33e",
@@ -58,7 +177,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:29:09.090379+00:00"
+      "captured_at": "2026-12-20T06:31:14.266349+00:00"
     },
     "7a5cab94f846dfd2": {
       "id": "7a5cab94f846dfd2",
@@ -93,7 +212,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:29:08.479052+00:00"
+      "captured_at": "2026-12-20T06:31:12.582034+00:00"
     },
     "eeb1797e986c0391": {
       "id": "eeb1797e986c0391",
@@ -139,7 +258,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:29:08.195666+00:00"
+      "captured_at": "2026-12-20T06:31:12.094392+00:00"
     },
     "c0aef26c15767821": {
       "id": "c0aef26c15767821",
@@ -185,7 +304,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:29:07.944023+00:00"
+      "captured_at": "2026-12-20T06:31:11.650664+00:00"
     },
     "509de2b2deac2e52": {
       "id": "509de2b2deac2e52",
@@ -203,7 +322,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:29:07.748771+00:00"
+      "captured_at": "2026-12-20T06:31:11.159943+00:00"
     },
     "a1a56aee562dc496": {
       "id": "a1a56aee562dc496",
@@ -223,7 +342,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:29:07.711044+00:00"
+      "captured_at": "2026-12-20T06:31:11.078354+00:00"
     },
     "9ea6de8fd546a79d": {
       "id": "9ea6de8fd546a79d",
@@ -243,7 +362,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:29:06.337102+00:00"
+      "captured_at": "2026-12-20T06:31:07.657336+00:00"
     },
     "0f97c525db60fd8c": {
       "id": "0f97c525db60fd8c",
@@ -263,7 +382,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:29:05.018892+00:00"
+      "captured_at": "2026-12-20T06:31:04.885904+00:00"
     },
     "6a890252a2a99721": {
       "id": "6a890252a2a99721",
@@ -283,7 +402,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:29:03.721996+00:00"
+      "captured_at": "2026-12-20T06:31:02.326771+00:00"
     },
     "0639d007f254f30e": {
       "id": "0639d007f254f30e",
@@ -304,7 +423,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:29:02.509463+00:00"
+      "captured_at": "2026-12-20T06:30:58.791075+00:00"
     },
     "e96630f7328173a8": {
       "id": "e96630f7328173a8",
@@ -324,7 +443,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:29:01.118294+00:00"
+      "captured_at": "2026-12-20T06:30:55.907306+00:00"
     },
     "0499db308af304bb": {
       "id": "0499db308af304bb",
@@ -375,7 +494,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:59.802570+00:00"
+      "captured_at": "2026-12-20T06:30:53.360906+00:00"
     },
     "cebe4db9f794b84c": {
       "id": "cebe4db9f794b84c",
@@ -393,7 +512,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:59.413012+00:00"
+      "captured_at": "2026-12-20T06:30:52.854653+00:00"
     },
     "ab20b4059ea9748e": {
       "id": "ab20b4059ea9748e",
@@ -411,7 +530,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:59.051600+00:00"
+      "captured_at": "2026-12-20T06:30:52.766615+00:00"
     },
     "7e5344cb86a2e254": {
       "id": "7e5344cb86a2e254",
@@ -431,7 +550,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:58.956448+00:00"
+      "captured_at": "2026-12-20T06:30:52.237127+00:00"
     },
     "c4e41f4971167297": {
       "id": "c4e41f4971167297",
@@ -483,7 +602,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:57.737496+00:00"
+      "captured_at": "2026-12-20T06:30:49.760791+00:00"
     },
     "096636df9e14725d": {
       "id": "096636df9e14725d",
@@ -509,7 +628,7 @@
       ],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:57.332736+00:00"
+      "captured_at": "2026-12-20T06:30:49.160756+00:00"
     },
     "d992685b911ab21e": {
       "id": "d992685b911ab21e",
@@ -533,7 +652,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:57.189072+00:00"
+      "captured_at": "2026-12-20T06:30:48.869804+00:00"
     },
     "0deb86abcf18d3ff": {
       "id": "0deb86abcf18d3ff",
@@ -553,7 +672,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:56.941768+00:00"
+      "captured_at": "2026-12-20T06:30:48.618829+00:00"
     },
     "e0046d0aa8ec5c91": {
       "id": "e0046d0aa8ec5c91",
@@ -573,7 +692,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:55.778556+00:00"
+      "captured_at": "2026-12-20T06:30:46.864099+00:00"
     },
     "94349e34879efee3": {
       "id": "94349e34879efee3",
@@ -593,7 +712,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:54.439390+00:00"
+      "captured_at": "2026-12-20T06:30:43.527510+00:00"
     },
     "8345219c923569fe": {
       "id": "8345219c923569fe",
@@ -647,7 +766,46 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:53.045304+00:00"
+      "captured_at": "2026-12-20T06:30:40.642407+00:00"
+    },
+    "6701b906b962e894": {
+      "id": "6701b906b962e894",
+      "company": "SpaceX",
+      "title": "Software Engineer (Falcon)",
+      "location": "Hawthorne, CA",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8991867002?gh_jid=8991867002",
+      "official_url": "https://new.spacex.com/careers",
+      "posted": "2026-12-17T19:18:02-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Bash",
+        "Testing",
+        "Python",
+        "C++",
+        "Linux"
+      ],
+      "top_jd_skills": [
+        "Bash",
+        "Testing",
+        "Python",
+        "C++",
+        "Linux"
+      ],
+      "verified_skills": [
+        "Bash",
+        "Python"
+      ],
+      "unverified_skills": [
+        "Testing",
+        "C++",
+        "Linux"
+      ],
+      "signal_terms": [
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-20T06:30:40.372491+00:00"
     },
     "e30e76044ef3b070": {
       "id": "e30e76044ef3b070",
@@ -667,7 +825,7 @@
       ],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:52.760262+00:00"
+      "captured_at": "2026-12-20T06:30:39.910228+00:00"
     },
     "1d2747cb51f18501": {
       "id": "1d2747cb51f18501",
@@ -685,7 +843,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:52.528603+00:00"
+      "captured_at": "2026-12-20T06:30:39.623148+00:00"
     },
     "baf7a45aaaa6454f": {
       "id": "baf7a45aaaa6454f",
@@ -705,7 +863,7 @@
       ],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:52.116384+00:00"
+      "captured_at": "2026-12-20T06:30:38.856738+00:00"
     },
     "80746dd0911202b6": {
       "id": "80746dd0911202b6",
@@ -725,7 +883,7 @@
       ],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:51.764133+00:00"
+      "captured_at": "2026-12-20T06:30:38.521667+00:00"
     },
     "93c1ea9d8e7ff1e5": {
       "id": "93c1ea9d8e7ff1e5",
@@ -752,7 +910,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:50.947492+00:00"
+      "captured_at": "2026-12-20T06:30:37.596386+00:00"
     },
     "b5bb55cd33fa37ac": {
       "id": "b5bb55cd33fa37ac",
@@ -770,7 +928,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:49.626602+00:00"
+      "captured_at": "2026-12-20T06:30:35.217113+00:00"
     },
     "132b70c93b3b9522": {
       "id": "132b70c93b3b9522",
@@ -790,7 +948,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:49.294880+00:00"
+      "captured_at": "2026-12-20T06:30:34.947097+00:00"
     },
     "fb23be1a20659ff6": {
       "id": "fb23be1a20659ff6",
@@ -810,7 +968,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:48.050828+00:00"
+      "captured_at": "2026-12-20T06:30:33.290060+00:00"
     },
     "35353f895d419a93": {
       "id": "35353f895d419a93",
@@ -865,7 +1023,46 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:46.649462+00:00"
+      "captured_at": "2026-12-20T06:30:30.572173+00:00"
+    },
+    "119cba2a590016ca": {
+      "id": "119cba2a590016ca",
+      "company": "Roblox",
+      "title": "[2027] Frontend Software Engineer, Early Career",
+      "location": "San Mateo, CA, United States",
+      "apply_url": "https://careers.roblox.com/jobs/8430269?gh_jid=8430269",
+      "official_url": "https://careers.roblox.com/",
+      "posted": "2026-12-15T18:19:17-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Machine Learning",
+        "React",
+        "Experimentation",
+        "CI/CD",
+        "Communication"
+      ],
+      "top_jd_skills": [
+        "Machine Learning",
+        "React",
+        "Experimentation",
+        "CI/CD",
+        "Communication"
+      ],
+      "verified_skills": [
+        "Machine Learning",
+        "CI/CD"
+      ],
+      "unverified_skills": [
+        "React",
+        "Experimentation",
+        "Communication"
+      ],
+      "signal_terms": [
+        "machine learning"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-20T06:30:29.835774+00:00"
     },
     "92dddd46407f7546": {
       "id": "92dddd46407f7546",
@@ -883,7 +1080,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:44.949223+00:00"
+      "captured_at": "2026-12-20T06:30:28.784220+00:00"
     },
     "a9ff6609cb47df72": {
       "id": "a9ff6609cb47df72",
@@ -901,7 +1098,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:44.607179+00:00"
+      "captured_at": "2026-12-20T06:30:28.685197+00:00"
     },
     "f1aab46102a4028e": {
       "id": "f1aab46102a4028e",
@@ -929,7 +1126,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:44.090325+00:00"
+      "captured_at": "2026-12-20T06:30:28.433030+00:00"
     },
     "b795a9f1a9047125": {
       "id": "b795a9f1a9047125",
@@ -981,7 +1178,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:43.545289+00:00"
+      "captured_at": "2026-12-20T06:30:27.255287+00:00"
     },
     "f62fc5be5aab1950": {
       "id": "f62fc5be5aab1950",
@@ -1001,7 +1198,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:42.615168+00:00"
+      "captured_at": "2026-12-20T06:30:26.700315+00:00"
     },
     "fa23ef5dd9a0c56f": {
       "id": "fa23ef5dd9a0c56f",
@@ -1019,7 +1216,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:41.210966+00:00"
+      "captured_at": "2026-12-20T06:30:24.307483+00:00"
     },
     "c1fc6076d17b3713": {
       "id": "c1fc6076d17b3713",
@@ -1039,7 +1236,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:40.334794+00:00"
+      "captured_at": "2026-12-20T06:30:22.677971+00:00"
     },
     "325572dd90973139": {
       "id": "325572dd90973139",
@@ -1087,7 +1284,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:38.809013+00:00"
+      "captured_at": "2026-12-20T06:30:20.398380+00:00"
     },
     "40326c4d7101831b": {
       "id": "40326c4d7101831b",
@@ -1105,7 +1302,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:38.625922+00:00"
+      "captured_at": "2026-12-20T06:30:20.129364+00:00"
     },
     "198ceb4a018ce2a5": {
       "id": "198ceb4a018ce2a5",
@@ -1142,7 +1339,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:38.488641+00:00"
+      "captured_at": "2026-12-20T06:30:20.039214+00:00"
     },
     "48cc66989892cf28": {
       "id": "48cc66989892cf28",
@@ -1160,7 +1357,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:37.637374+00:00"
+      "captured_at": "2026-12-20T06:30:19.668418+00:00"
     },
     "f91f6988a94d3080": {
       "id": "f91f6988a94d3080",
@@ -1180,7 +1377,7 @@
       ],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:37.265685+00:00"
+      "captured_at": "2026-12-20T06:30:19.584679+00:00"
     },
     "da3f0bb7a691e8ec": {
       "id": "da3f0bb7a691e8ec",
@@ -1198,7 +1395,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:37.111662+00:00"
+      "captured_at": "2026-12-20T06:30:19.288610+00:00"
     },
     "b2b8b1d432360fa6": {
       "id": "b2b8b1d432360fa6",
@@ -1216,7 +1413,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:36.706890+00:00"
+      "captured_at": "2026-12-20T06:30:18.981600+00:00"
     },
     "01ddd47f7c889239": {
       "id": "01ddd47f7c889239",
@@ -1243,7 +1440,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:36.348173+00:00"
+      "captured_at": "2026-12-20T06:30:18.630788+00:00"
     },
     "77704ab154ec83c1": {
       "id": "77704ab154ec83c1",
@@ -1263,7 +1460,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:34.912836+00:00"
+      "captured_at": "2026-12-20T06:30:16.712879+00:00"
     },
     "31f792cb2d082dcd": {
       "id": "31f792cb2d082dcd",
@@ -1283,7 +1480,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:33.480521+00:00"
+      "captured_at": "2026-12-20T06:30:14.321104+00:00"
     },
     "d64ce093f623403e": {
       "id": "d64ce093f623403e",
@@ -1303,7 +1500,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:31.979809+00:00"
+      "captured_at": "2026-12-20T06:30:12.460926+00:00"
     },
     "256748650a84156f": {
       "id": "256748650a84156f",
@@ -1323,7 +1520,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:30.567118+00:00"
+      "captured_at": "2026-12-20T06:30:10.135084+00:00"
     },
     "8b60117773bb7f4e": {
       "id": "8b60117773bb7f4e",
@@ -1343,7 +1540,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:29.212087+00:00"
+      "captured_at": "2026-12-20T06:30:07.450660+00:00"
     },
     "4aa5fd9004aa7f32": {
       "id": "4aa5fd9004aa7f32",
@@ -1363,7 +1560,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:27.716601+00:00"
+      "captured_at": "2026-12-20T06:30:05.183036+00:00"
     },
     "3daf26a5070e9627": {
       "id": "3daf26a5070e9627",
@@ -1383,7 +1580,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:26.223762+00:00"
+      "captured_at": "2026-12-20T06:29:58.850247+00:00"
     },
     "ebfcf6db459693ba": {
       "id": "ebfcf6db459693ba",
@@ -1403,7 +1600,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:24.689868+00:00"
+      "captured_at": "2026-12-20T06:29:56.101330+00:00"
     },
     "08193c4389fda529": {
       "id": "08193c4389fda529",
@@ -1423,46 +1620,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:28:23.263984+00:00"
-    },
-    "6701b906b962e894": {
-      "id": "6701b906b962e894",
-      "company": "SpaceX",
-      "title": "Software Engineer (Falcon)",
-      "location": "Hawthorne, CA",
-      "apply_url": "https://boards.greenhouse.io/spacex/jobs/8991867002?gh_jid=8991867002",
-      "official_url": "https://new.spacex.com/careers",
-      "posted": "2026-12-17T19:18:02-05:00",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Bash",
-        "Testing",
-        "Python",
-        "C++",
-        "Linux"
-      ],
-      "top_jd_skills": [
-        "Bash",
-        "Testing",
-        "Python",
-        "C++",
-        "Linux"
-      ],
-      "verified_skills": [
-        "Bash",
-        "Python"
-      ],
-      "unverified_skills": [
-        "Testing",
-        "C++",
-        "Linux"
-      ],
-      "signal_terms": [
-        "python"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:08:16.411895+00:00"
+      "captured_at": "2026-12-20T06:29:53.409383+00:00"
     },
     "4da53d5f2e84dd75": {
       "id": "4da53d5f2e84dd75",
@@ -1501,40 +1659,6 @@
       "signal_source": "job-page",
       "jd_skill_version": 4,
       "captured_at": "2026-12-20T01:08:08.384371+00:00"
-    },
-    "119cba2a590016ca": {
-      "id": "119cba2a590016ca",
-      "company": "Roblox",
-      "title": "[2027] Frontend Software Engineer, Early Career",
-      "location": "San Mateo, CA, United States",
-      "apply_url": "https://careers.roblox.com/jobs/8430269?gh_jid=8430269",
-      "official_url": "https://careers.roblox.com/",
-      "posted": "2026-12-15T18:19:17-05:00",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Machine Learning",
-        "React",
-        "Experimentation",
-        "CI/CD"
-      ],
-      "top_jd_skills": [
-        "Machine Learning",
-        "React",
-        "Experimentation",
-        "CI/CD"
-      ],
-      "verified_skills": [
-        "Machine Learning",
-        "CI/CD"
-      ],
-      "unverified_skills": [
-        "React",
-        "Experimentation"
-      ],
-      "signal_terms": [],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-20T01:08:07.917913+00:00"
     },
     "9e160a3b013fefa0": {
       "id": "9e160a3b013fefa0",
@@ -1586,98 +1710,6 @@
       "signal_source": "job-page",
       "jd_skill_version": 4,
       "captured_at": "2026-12-19T22:35:58.910779+00:00"
-    },
-    "f3464979d5c847ff": {
-      "id": "f3464979d5c847ff",
-      "company": "Booz Allen Hamilton",
-      "title": "Palantir Software Engineer",
-      "location": "Washington, DC",
-      "apply_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Washington-DC/Palantir-Software-Engineer_R0255608",
-      "official_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs",
-      "posted": "Posted Today",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Data Visualization",
-        "Agile",
-        "Collaboration",
-        "Data Modeling",
-        "Machine Learning",
-        "React",
-        "Communication",
-        "Problem Solving"
-      ],
-      "top_jd_skills": [
-        "Data Visualization",
-        "Agile",
-        "Collaboration",
-        "Data Modeling",
-        "Machine Learning",
-        "React",
-        "Communication",
-        "Problem Solving"
-      ],
-      "verified_skills": [
-        "Data Modeling",
-        "Machine Learning"
-      ],
-      "unverified_skills": [
-        "Data Visualization",
-        "Agile",
-        "Collaboration",
-        "React",
-        "Communication",
-        "Problem Solving"
-      ],
-      "signal_terms": [
-        "data modeling",
-        "analytics"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-19T22:16:43.246562+00:00"
-    },
-    "e7e690a97a155c98": {
-      "id": "e7e690a97a155c98",
-      "company": "Broadcom",
-      "title": "R&D Software Development Engineer in Test (SDET)",
-      "location": "USA-IL Lisle Warrenville Road",
-      "apply_url": "https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/USA-IL-Lisle-Warrenville-Road/R-D-Software-Development-Engineer-in-Test--SDET-_R028250",
-      "official_url": "https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career",
-      "posted": "Posted 3 Days Ago",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Testing",
-        "Python",
-        "CI/CD",
-        "Jenkins",
-        "Agile",
-        "Problem Solving"
-      ],
-      "top_jd_skills": [
-        "Testing",
-        "Python",
-        "CI/CD",
-        "Jenkins",
-        "Agile",
-        "Problem Solving"
-      ],
-      "verified_skills": [
-        "Python",
-        "CI/CD"
-      ],
-      "unverified_skills": [
-        "Testing",
-        "Jenkins",
-        "Agile",
-        "Problem Solving"
-      ],
-      "signal_terms": [
-        "ci/cd",
-        "python"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 4,
-      "captured_at": "2026-12-19T22:15:30.051541+00:00"
     },
     "20edded55d1cc1c5": {
       "id": "20edded55d1cc1c5",
@@ -127524,5 +127556,5 @@
     }
   },
   "portal_live": true,
-  "generated_at": "2026-12-19T06:22:48.057160+00:00"
+  "generated_at": "2026-12-20T06:29:48.964652+00:00"
 }
