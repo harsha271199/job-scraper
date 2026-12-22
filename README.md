@@ -1,6 +1,23 @@
 # 📢 Job Listings for Harsha — December 22, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-22 15:05:14 MST
+
+📊 **6 new jobs this batch:**
+- Apple: 5 jobs
+- Yugabyte: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Apple** | N/A | Computational Photography/Computer Vision Machine Learning Engineer | [Apply](https://jobs.apple.com/en-us/details/200702572-3401/computational-photography-computer-vision-machine-learning-engineer?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=99012817b0b944ee) | [Careers](https://jobs.apple.com/en-us/search) | Dec 22, 2026 |
+| **Apple** | N/A | Compute Runtime Software Engineer | [Apply](https://jobs.apple.com/en-us/details/200702418-3337/compute-runtime-software-engineer?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=9593fe4cdb801817) | [Careers](https://jobs.apple.com/en-us/search) | Dec 22, 2026 |
+| **Apple** | N/A | Software Engineer - Device Management & Partners, CoreOS | [Apply](https://jobs.apple.com/en-us/details/200702580-3543/software-engineer-device-management-partners-coreos?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=1042f9b72825c945) | [Careers](https://jobs.apple.com/en-us/search) | Dec 22, 2026 |
+| **Apple** | N/A | Sr Software Engineer (Security) - AI & Data Platforms (AiDP) | [Apply](https://jobs.apple.com/en-us/details/200701849-0157/sr-software-engineer-security-ai-data-platforms-aidp?team=CORSV) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=e25dbe7870f9506a) | [Careers](https://jobs.apple.com/en-us/search) | Dec 22, 2026 |
+| **Apple** | N/A | WPC Apple Card Data Scientist | [Apply](https://jobs.apple.com/en-us/details/200671949-0836/wpc-apple-card-data-scientist?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=3980e97111e6463e) | [Careers](https://jobs.apple.com/en-us/search) | Dec 22, 2026 |
+| **Yugabyte** | Sunnyvale, CA | Applied AI Engineer | [Apply](https://job-boards.greenhouse.io/yugabyte/jobs/4738153006) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=be57d2ea806f2d4a) | [Careers](https://boards.greenhouse.io/yugabyte) | 2026-12-22T12:38:35-05:00 |
+
+---
+
 ### 🕐 Batch at 2026-12-22 09:54:31 MST
 
 📊 **1 new jobs this batch:**
