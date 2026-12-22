@@ -1,6 +1,17 @@
 # 📢 Job Listings for Harsha — December 22, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-22 09:54:31 MST
+
+📊 **1 new jobs this batch:**
+- Apple: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Apple** | N/A | AIML - Machine Learning Engineer, Foundation Models | [Apply](https://jobs.apple.com/en-us/details/200618377-0836/aiml-machine-learning-engineer-foundation-models?team=MLAI) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=78f505b6ace6eb48) | [Careers](https://jobs.apple.com/en-us/search) | Dec 22, 2026 |
+
+---
+
 ### 🕐 Batch at 2026-12-22 02:35:41 MST
 
 📊 **6 new jobs this batch:**
