@@ -1,0 +1,19 @@
+name: Cap-exempt discovery tests
+on:
+  pull_request:
+    paths:
+      - 'cap_exempt/**'
+      - 'test_cap_exempt.py'
+      - '.github/workflows/cap-exempt-tests.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest test_cap_exempt
