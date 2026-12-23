@@ -1,6 +1,22 @@
 # 📢 Job Listings for Harsha — December 22, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-22 19:57:26 MST
+
+📊 **5 new jobs this batch:**
+- Booz Allen Hamilton: 4 jobs
+- Fiserv: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Booz Allen Hamilton** | Arlington, VA | Data Scientist, Mid | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Arlington-VA/Data-Scientist--Mid_R0255482) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=c19c3779efc59f3b) | [Careers](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs) | Posted Today |
+| **Booz Allen Hamilton** | Chantilly, VA | DevOps Engineer, Mid | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Chantilly-VA/DevOps-Engineer--Mid_R0255843) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=fa411d3a74e85639) | [Careers](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs) | Posted Today |
+| **Booz Allen Hamilton** | Aberdeen Proving Ground, MD | Software Developer, Mid | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Aberdeen-Proving-Ground-MD/Software-Developer--Mid_R0255839) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=f72e7d3471329162) | [Careers](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs) | Posted Today |
+| **Booz Allen Hamilton** | Lexington, MA | Software Engineer | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Lexington-MA/Software-Engineer_R0255827) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=cc1b850d907eb806) | [Careers](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs) | Posted Today |
+| **Fiserv** | Alpharetta, Georgia | SDET / QA Automation Engineer | [Apply](https://fiserv.wd5.myworkdayjobs.com/en-US/EXT/job/Alpharetta-Georgia/SDET---QA-Automation-Engineer_R-10407617-1) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=ee93afb45624c346) | [Careers](https://fiserv.wd5.myworkdayjobs.com/en-US/EXT) | Posted Today |
+
+---
+
 ### 🕐 Batch at 2026-12-22 19:30:51 MST
 
 📊 **2 new jobs this batch:**
