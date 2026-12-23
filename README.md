@@ -1,6 +1,19 @@
 # 📢 Job Listings for Harsha — December 22, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-22 19:30:51 MST
+
+📊 **2 new jobs this batch:**
+- Apple: 1 job
+- Twilio: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Apple** | N/A | WPC Apple Card Data Scientist | [Apply](https://jobs.apple.com/en-us/details/200671949-1435/wpc-apple-card-data-scientist?team=SFTWR) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=4bd79229eee5be8b) | [Careers](https://jobs.apple.com/en-us/search) | Dec 22, 2026 |
+| **Twilio** | Remote - US | Software Engineer (L3) | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8476928) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=2f49d3c1dc5c28a0) | [Careers](https://jobs.twilio.com/) | 2026-12-22T19:56:08-05:00 |
+
+---
+
 ### 🕐 Batch at 2026-12-22 15:05:14 MST
 
 📊 **6 new jobs this batch:**
