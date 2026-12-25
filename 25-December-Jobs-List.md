@@ -1,6 +1,17 @@
 # 📢 Job Listings for Harsha — December 25, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-25 16:13:25 MST
+
+📊 **1 new jobs this batch:**
+- Morgan Stanley: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Morgan Stanley** | Alpharetta, Georgia, United States of America | Site Reliability Engineer – Caching Platforms, Vice-President / Alpharetta, GA (hybrid) | [Apply](https://ms.wd5.myworkdayjobs.com/en-US/External/job/Alpharetta-Georgia-United-States-of-America/Site-Reliability-Engineer---Caching-Platforms--Vice-President---Alpharetta--GA--hybrid-_PT-JR047574-1) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=1732cbbe8853a91d) | [Careers](https://ms.wd5.myworkdayjobs.com/en-US/External) | Posted Yesterday |
+
+---
+
 ### 🕐 Batch at 2026-12-25 07:05:14 MST
 
 📊 **1 new jobs this batch:**
