@@ -1,15 +1,15 @@
-# 📢 Job Listings for Harsha — December 28, 2026
+# 📢 Job Listings for Harsha — December 29, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
-### 🕐 Batch at 2026-12-28 15:36:25 MST
+### 🕐 Batch at 2026-12-29 06:38:21 MST
 
-📊 **2 new jobs this batch:**
-- Snap: 1 job
-- Verkada: 1 job
+📊 **3 new jobs this batch:**
+- Booz Allen Hamilton: 3 jobs
 
 | 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
 |---|---|---|---|---|---|---|
-| **Snap** | Bellevue; Santa Monica | Research Scientist, Research | [Apply](https://careers.snap.com/job?id=R0047874) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=8dd3eb1ea9a54a07) | [Careers](https://careers.snap.com/jobs) | N/A |
-| **Verkada** | San Mateo, CA United States | Backend Engineer - Intercom | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5328023007) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=c7d1a79544aaa4b8) | [Careers](https://boards.greenhouse.io/verkada) | 2026-12-28T13:16:48-05:00 |
+| **Booz Allen Hamilton** | Arlington, VA | Data Analyst, Mid | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Arlington-VA/Data-Analyst--Mid_R0255947) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=b463329fe4c84f4b) | [Careers](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs) | Posted Yesterday |
+| **Booz Allen Hamilton** | Huntsville, AL | Software Developer | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Huntsville-AL/Software-Developer_R0250386) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=36f08428809f21e5) | [Careers](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs) | Posted Yesterday |
+| **Booz Allen Hamilton** | Laurel, MD | Software Engineer, Mid | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Laurel-MD/Software-Engineer--Mid_R0255848-1) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=91585b2fd760b46e) | [Careers](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs) | Posted Yesterday |
 
 ---
