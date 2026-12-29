@@ -1,6 +1,23 @@
 # 📢 Job Listings for Harsha — December 29, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-29 14:16:18 MST
+
+📊 **4 new jobs this batch:**
+- Esri: 1 job
+- Faire: 1 job
+- Verkada: 1 job
+- Woven by Toyota: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Esri** | Redlands, CA | Python DevOps Engineer II, Security | [Apply](https://www.esri.com/careers/5328146007?gh_jid=5328146007) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=fadc7a833c4ed5f2) | [Careers](https://boards.greenhouse.io/esri) | 2026-12-29T11:48:31-05:00 |
+| **Faire** | San Francisco, CA | GTM AI Engineer | [Apply](https://boards.greenhouse.io/faire/jobs/8996138002?gh_jid=8996138002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=ecf089bc584929f6) | [Careers](https://boards.greenhouse.io/faire) | 2026-12-29T11:33:37-05:00 |
+| **Verkada** | San Mateo, CA United States | Analytics Engineer | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5331670007) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=a72c18dde23e6c18) | [Careers](https://boards.greenhouse.io/verkada) | 2026-12-29T14:42:11-05:00 |
+| **Woven by Toyota** | Ann Arbor, MI | Software Engineer, Tooling (Internship) | [Apply](https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=6f65ea3e1ce99633) | [Careers](https://jobs.lever.co/woven-by-toyota) | 2026-12-29 15:13 |
+
+---
+
 ### 🕐 Batch at 2026-12-29 06:38:21 MST
 
 📊 **3 new jobs this batch:**
