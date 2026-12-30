@@ -17,7 +17,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-30T18:05:34.238526+00:00"
+      "captured_at": "2026-12-30T23:42:14.328110+00:00"
     },
     "36f08428809f21e5": {
       "id": "36f08428809f21e5",
@@ -35,7 +35,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-30T18:05:34.083074+00:00"
+      "captured_at": "2026-12-30T23:42:14.216791+00:00"
     },
     "b463329fe4c84f4b": {
       "id": "b463329fe4c84f4b",
@@ -53,7 +53,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-30T18:05:33.939123+00:00"
+      "captured_at": "2026-12-30T23:42:14.067507+00:00"
     },
     "ce8bdd52b807cd4a": {
       "id": "ce8bdd52b807cd4a",
@@ -71,7 +71,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-30T18:05:33.823001+00:00"
+      "captured_at": "2026-12-30T23:42:13.940263+00:00"
     },
     "ff7980c27c110101": {
       "id": "ff7980c27c110101",
@@ -89,7 +89,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-30T18:05:33.763777+00:00"
+      "captured_at": "2026-12-30T23:42:13.857915+00:00"
     },
     "183d0e6c2c05041d": {
       "id": "183d0e6c2c05041d",
@@ -107,7 +107,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-30T18:05:33.696728+00:00"
+      "captured_at": "2026-12-30T23:42:13.776181+00:00"
     },
     "a7b809310226b5c3": {
       "id": "a7b809310226b5c3",
@@ -125,7 +125,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-30T18:05:33.637435+00:00"
+      "captured_at": "2026-12-30T23:42:13.441797+00:00"
     },
     "f7e9cf02429661f2": {
       "id": "f7e9cf02429661f2",
@@ -143,7 +143,83 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-30T18:05:33.574965+00:00"
+      "captured_at": "2026-12-30T23:42:13.228324+00:00"
+    },
+    "36f74843ad9b5b5e": {
+      "id": "36f74843ad9b5b5e",
+      "company": "Woven by Toyota",
+      "title": "Software Engineer, Full Stack (Internship)",
+      "location": "Ann Arbor, MI",
+      "apply_url": "https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd",
+      "official_url": "https://jobs.lever.co/woven-by-toyota",
+      "posted": "2026-12-30 21:14",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "REST APIs",
+        "React",
+        "Communication",
+        "ETL/ELT",
+        "Python",
+        "SQL",
+        "Git",
+        "Data Visualization",
+        "Microsoft Azure",
+        "JavaScript",
+        "AWS",
+        "CSS",
+        "Google Cloud Platform",
+        "HTML5",
+        "Responsive Web Design",
+        "TypeScript"
+      ],
+      "top_jd_skills": [
+        "REST APIs",
+        "React",
+        "Communication",
+        "ETL/ELT",
+        "Python",
+        "SQL",
+        "Git",
+        "Data Visualization",
+        "Microsoft Azure",
+        "JavaScript"
+      ],
+      "verified_skills": [
+        "REST APIs",
+        "ETL/ELT",
+        "Python",
+        "SQL",
+        "Git",
+        "Microsoft Azure",
+        "JavaScript",
+        "AWS",
+        "CSS",
+        "HTML5",
+        "Responsive Web Design"
+      ],
+      "unverified_skills": [
+        "React",
+        "Communication",
+        "Data Visualization",
+        "Google Cloud Platform",
+        "TypeScript"
+      ],
+      "signal_terms": [
+        "data pipeline",
+        "data pipelines",
+        "etl",
+        "api",
+        "rest api",
+        "microservices",
+        "cloud",
+        "analytics",
+        "dashboard",
+        "sql",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-30T23:42:11.873752+00:00"
     },
     "567c210636467703": {
       "id": "567c210636467703",
@@ -127297,67 +127373,8 @@
       "signal_source": "job-page",
       "jd_skill_version": 2,
       "captured_at": "2026-09-11T02:48:35.781655+00:00"
-    },
-    "53381485c61ade6f": {
-      "id": "53381485c61ade6f",
-      "company": "Booz Allen Hamilton",
-      "title": "Data Scientist, Mid",
-      "location": "Arlington, VA",
-      "apply_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Arlington-VA/Data-Scientist--Mid_R0248921",
-      "official_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Arlington-VA/Data-Scientist--Mid_R0248921",
-      "posted": "Posted Today",
-      "profile": "machine-learning",
-      "detected_skills": [
-        "Data Visualization",
-        "Machine Learning",
-        "Python",
-        "SQL",
-        "NoSQL",
-        "Hadoop",
-        "Hive",
-        "Kafka",
-        "Apache Spark",
-        "MySQL",
-        "TypeScript"
-      ],
-      "top_jd_skills": [
-        "Data Visualization",
-        "Machine Learning",
-        "Python",
-        "SQL",
-        "NoSQL",
-        "Hadoop",
-        "Hive",
-        "Kafka",
-        "Apache Spark",
-        "MySQL"
-      ],
-      "verified_skills": [
-        "Machine Learning",
-        "Python",
-        "SQL",
-        "Kafka",
-        "Apache Spark"
-      ],
-      "unverified_skills": [
-        "Data Visualization",
-        "NoSQL",
-        "Hadoop",
-        "Hive",
-        "MySQL",
-        "TypeScript"
-      ],
-      "signal_terms": [
-        "kafka",
-        "machine learning",
-        "sql",
-        "python"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 2,
-      "captured_at": "2026-09-11T02:48:35.408561+00:00"
     }
   },
   "portal_live": true,
-  "generated_at": "2026-12-30T01:57:30.037455+00:00"
+  "generated_at": "2026-12-30T23:42:11.959086+00:00"
 }
