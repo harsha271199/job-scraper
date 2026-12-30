@@ -1,6 +1,20 @@
 # 📢 Job Listings for Harsha — December 29, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-29 18:57:30 MST
+
+📊 **4 new jobs this batch:**
+- Lyft: 4 jobs
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Lyft** | Seattle, WA | Data Scientist | [Apply](https://app.careerpuck.com/job-board/lyft/job/9003096002?gh_jid=9003096002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=a7b809310226b5c3) | [Careers](https://boards.greenhouse.io/lyft) | 2026-12-29T19:25:40-05:00 |
+| **Lyft** | San Francisco, CA | Software Engineer | [Apply](https://app.careerpuck.com/job-board/lyft/job/9003091002?gh_jid=9003091002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=183d0e6c2c05041d) | [Careers](https://boards.greenhouse.io/lyft) | 2026-12-29T19:16:23-05:00 |
+| **Lyft** | New York, NY | Software Engineer | [Apply](https://app.careerpuck.com/job-board/lyft/job/9003112002?gh_jid=9003112002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=ff7980c27c110101) | [Careers](https://boards.greenhouse.io/lyft) | 2026-12-29T19:48:07-05:00 |
+| **Lyft** | San Francisco, CA | Software Engineer | [Apply](https://app.careerpuck.com/job-board/lyft/job/9003104002?gh_jid=9003104002) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=ce8bdd52b807cd4a) | [Careers](https://boards.greenhouse.io/lyft) | 2026-12-29T19:36:09-05:00 |
+
+---
+
 ### 🕐 Batch at 2026-12-29 14:16:18 MST
 
 📊 **4 new jobs this batch:**
