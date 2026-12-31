@@ -1,6 +1,24 @@
 {
   "version": 1,
   "jobs": {
+    "f509ed73e91a2316": {
+      "id": "f509ed73e91a2316",
+      "company": "Booz Allen Hamilton",
+      "title": "Data Scientist",
+      "location": "Arlington, VA",
+      "apply_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Arlington-VA/Data-Scientist_R0254829",
+      "official_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs",
+      "posted": "Posted Today",
+      "profile": "machine-learning",
+      "detected_skills": [],
+      "top_jd_skills": [],
+      "verified_skills": [],
+      "unverified_skills": [],
+      "signal_terms": [],
+      "signal_source": "title-only",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-31T07:25:56.989284+00:00"
+    },
     "91585b2fd760b46e": {
       "id": "91585b2fd760b46e",
       "company": "Booz Allen Hamilton",
@@ -17,7 +35,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-31T06:38:40.920373+00:00"
+      "captured_at": "2026-12-31T07:25:56.383850+00:00"
     },
     "36f08428809f21e5": {
       "id": "36f08428809f21e5",
@@ -35,7 +53,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-31T06:38:40.842010+00:00"
+      "captured_at": "2026-12-31T07:25:56.257546+00:00"
     },
     "b463329fe4c84f4b": {
       "id": "b463329fe4c84f4b",
@@ -53,7 +71,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-31T06:38:40.760093+00:00"
+      "captured_at": "2026-12-31T07:25:56.122465+00:00"
     },
     "ce8bdd52b807cd4a": {
       "id": "ce8bdd52b807cd4a",
@@ -71,7 +89,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-31T06:38:40.685430+00:00"
+      "captured_at": "2026-12-31T07:25:55.916759+00:00"
     },
     "ff7980c27c110101": {
       "id": "ff7980c27c110101",
@@ -89,7 +107,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-31T06:38:40.412732+00:00"
+      "captured_at": "2026-12-31T07:25:55.814978+00:00"
     },
     "183d0e6c2c05041d": {
       "id": "183d0e6c2c05041d",
@@ -107,7 +125,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-31T06:38:40.322440+00:00"
+      "captured_at": "2026-12-31T07:25:55.711114+00:00"
     },
     "a7b809310226b5c3": {
       "id": "a7b809310226b5c3",
@@ -125,7 +143,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-31T06:38:40.228764+00:00"
+      "captured_at": "2026-12-31T07:25:55.459123+00:00"
     },
     "f7e9cf02429661f2": {
       "id": "f7e9cf02429661f2",
@@ -127313,72 +127331,8 @@
       "signal_source": "job-page",
       "jd_skill_version": 2,
       "captured_at": "2026-09-11T02:48:36.784454+00:00"
-    },
-    "ef4e1460ceaeb8b4": {
-      "id": "ef4e1460ceaeb8b4",
-      "company": "Booz Allen Hamilton",
-      "title": "Data Scientist",
-      "location": "Arlington, VA",
-      "apply_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Arlington-VA/Data-Scientist_R0248936",
-      "official_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Arlington-VA/Data-Scientist_R0248936",
-      "posted": "Posted Today",
-      "profile": "machine-learning",
-      "detected_skills": [
-        "Data Visualization",
-        "NLP",
-        "Stakeholder Management",
-        "Dashboarding",
-        "Python",
-        "SQL",
-        "Pandas",
-        "NumPy",
-        "TypeScript",
-        "Communication",
-        "Machine Learning",
-        "Tableau"
-      ],
-      "top_jd_skills": [
-        "Data Visualization",
-        "NLP",
-        "Stakeholder Management",
-        "Dashboarding",
-        "Python",
-        "SQL",
-        "Pandas",
-        "NumPy",
-        "TypeScript",
-        "Communication"
-      ],
-      "verified_skills": [
-        "Python",
-        "SQL",
-        "Pandas",
-        "NumPy",
-        "Machine Learning",
-        "Tableau"
-      ],
-      "unverified_skills": [
-        "Data Visualization",
-        "NLP",
-        "Stakeholder Management",
-        "Dashboarding",
-        "TypeScript",
-        "Communication"
-      ],
-      "signal_terms": [
-        "monitoring",
-        "machine learning",
-        "nlp",
-        "dashboard",
-        "business intelligence",
-        "sql",
-        "python"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 2,
-      "captured_at": "2026-09-11T02:48:36.219930+00:00"
     }
   },
   "portal_live": true,
-  "generated_at": "2026-12-31T00:05:31.585041+00:00"
+  "generated_at": "2026-12-31T07:25:53.406562+00:00"
 }
