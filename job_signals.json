@@ -17,7 +17,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-31T21:35:24.851010+00:00"
+      "captured_at": "2026-12-31T21:54:29.978120+00:00"
     },
     "41b1b7d5a074b058": {
       "id": "41b1b7d5a074b058",
@@ -35,7 +35,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-31T21:35:24.787434+00:00"
+      "captured_at": "2026-12-31T21:54:29.914185+00:00"
     },
     "919cb971124da7d9": {
       "id": "919cb971124da7d9",
@@ -87,7 +87,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-31T21:35:24.721361+00:00"
+      "captured_at": "2026-12-31T21:54:29.850086+00:00"
     },
     "91585b2fd760b46e": {
       "id": "91585b2fd760b46e",
@@ -98,14 +98,52 @@
       "official_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs",
       "posted": "Posted Yesterday",
       "profile": "software-engineering",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
+      "detected_skills": [
+        "Testing",
+        "TypeScript",
+        "Agile",
+        "Collaboration",
+        "Java",
+        "Python",
+        "C#",
+        "C++",
+        ".NET",
+        "JavaScript",
+        "React"
+      ],
+      "top_jd_skills": [
+        "Testing",
+        "TypeScript",
+        "Agile",
+        "Collaboration",
+        "Java",
+        "Python",
+        "C#",
+        "C++",
+        ".NET",
+        "JavaScript"
+      ],
+      "verified_skills": [
+        "Python",
+        "JavaScript"
+      ],
+      "unverified_skills": [
+        "Testing",
+        "TypeScript",
+        "Agile",
+        "Collaboration",
+        "Java",
+        "C#",
+        "C++",
+        ".NET",
+        "React"
+      ],
+      "signal_terms": [
+        "python"
+      ],
+      "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-31T21:35:24.097643+00:00"
+      "captured_at": "2026-12-31T21:54:29.410446+00:00"
     },
     "36f08428809f21e5": {
       "id": "36f08428809f21e5",
@@ -123,7 +161,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-31T21:35:24.032324+00:00"
+      "captured_at": "2026-12-31T21:54:28.830487+00:00"
     },
     "b463329fe4c84f4b": {
       "id": "b463329fe4c84f4b",
@@ -134,14 +172,53 @@
       "official_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs",
       "posted": "Posted Yesterday",
       "profile": "data-analytics",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
+      "detected_skills": [
+        "Data Visualization",
+        "Python",
+        "KPI Reporting",
+        "Dashboarding",
+        "Machine Learning",
+        "Stakeholder Management",
+        "Communication",
+        "Power BI",
+        "Tableau",
+        "Statistics"
+      ],
+      "top_jd_skills": [
+        "Data Visualization",
+        "Python",
+        "KPI Reporting",
+        "Dashboarding",
+        "Machine Learning",
+        "Stakeholder Management",
+        "Communication",
+        "Power BI",
+        "Tableau",
+        "Statistics"
+      ],
+      "verified_skills": [
+        "Python",
+        "KPI Reporting",
+        "Machine Learning",
+        "Tableau"
+      ],
+      "unverified_skills": [
+        "Data Visualization",
+        "Dashboarding",
+        "Stakeholder Management",
+        "Communication",
+        "Power BI",
+        "Statistics"
+      ],
+      "signal_terms": [
+        "machine learning",
+        "analytics",
+        "dashboard",
+        "python"
+      ],
+      "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-31T21:35:23.907819+00:00"
+      "captured_at": "2026-12-31T21:54:28.363525+00:00"
     },
     "ce8bdd52b807cd4a": {
       "id": "ce8bdd52b807cd4a",
@@ -159,7 +236,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-31T21:35:23.836349+00:00"
+      "captured_at": "2026-12-31T21:54:27.954771+00:00"
     },
     "ff7980c27c110101": {
       "id": "ff7980c27c110101",
@@ -177,7 +254,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-31T21:35:23.764026+00:00"
+      "captured_at": "2026-12-31T21:54:27.900934+00:00"
     },
     "183d0e6c2c05041d": {
       "id": "183d0e6c2c05041d",
@@ -195,7 +272,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-31T21:35:23.720982+00:00"
+      "captured_at": "2026-12-31T21:54:27.828573+00:00"
     },
     "a7b809310226b5c3": {
       "id": "a7b809310226b5c3",
@@ -213,7 +290,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-31T21:35:23.677728+00:00"
+      "captured_at": "2026-12-31T21:54:27.778299+00:00"
     },
     "f7e9cf02429661f2": {
       "id": "f7e9cf02429661f2",
