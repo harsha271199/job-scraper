@@ -17,7 +17,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-30T23:42:14.328110+00:00"
+      "captured_at": "2026-12-31T00:05:34.243572+00:00"
     },
     "36f08428809f21e5": {
       "id": "36f08428809f21e5",
@@ -35,7 +35,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-30T23:42:14.216791+00:00"
+      "captured_at": "2026-12-31T00:05:34.135969+00:00"
     },
     "b463329fe4c84f4b": {
       "id": "b463329fe4c84f4b",
@@ -53,7 +53,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-30T23:42:14.067507+00:00"
+      "captured_at": "2026-12-31T00:05:34.017949+00:00"
     },
     "ce8bdd52b807cd4a": {
       "id": "ce8bdd52b807cd4a",
@@ -71,7 +71,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-30T23:42:13.940263+00:00"
+      "captured_at": "2026-12-31T00:05:33.885708+00:00"
     },
     "ff7980c27c110101": {
       "id": "ff7980c27c110101",
@@ -89,7 +89,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-30T23:42:13.857915+00:00"
+      "captured_at": "2026-12-31T00:05:33.610457+00:00"
     },
     "183d0e6c2c05041d": {
       "id": "183d0e6c2c05041d",
@@ -107,7 +107,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-30T23:42:13.776181+00:00"
+      "captured_at": "2026-12-31T00:05:33.317152+00:00"
     },
     "a7b809310226b5c3": {
       "id": "a7b809310226b5c3",
@@ -125,7 +125,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-30T23:42:13.441797+00:00"
+      "captured_at": "2026-12-31T00:05:33.205837+00:00"
     },
     "f7e9cf02429661f2": {
       "id": "f7e9cf02429661f2",
@@ -143,7 +143,67 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-30T23:42:13.228324+00:00"
+      "captured_at": "2026-12-31T00:05:32.801005+00:00"
+    },
+    "31ebdb54ed807f8f": {
+      "id": "31ebdb54ed807f8f",
+      "company": "SpaceX",
+      "title": "Software Engineer, Hardware Test & Automation (Starlink)",
+      "location": "Redmond, WA",
+      "apply_url": "https://boards.greenhouse.io/spacex/jobs/9003982002?gh_jid=9003982002",
+      "official_url": "https://new.spacex.com/careers",
+      "posted": "2026-12-30T19:00:14-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "CI/CD",
+        "REST APIs",
+        "Agile",
+        "Testing",
+        "Python",
+        "C++",
+        "Linux",
+        "Git",
+        "SQL",
+        "HTML5",
+        "CSS"
+      ],
+      "top_jd_skills": [
+        "CI/CD",
+        "REST APIs",
+        "Agile",
+        "Testing",
+        "Python",
+        "C++",
+        "Linux",
+        "Git",
+        "SQL",
+        "HTML5"
+      ],
+      "verified_skills": [
+        "CI/CD",
+        "REST APIs",
+        "Python",
+        "Git",
+        "SQL",
+        "HTML5",
+        "CSS"
+      ],
+      "unverified_skills": [
+        "Agile",
+        "Testing",
+        "C++",
+        "Linux"
+      ],
+      "signal_terms": [
+        "api",
+        "rest api",
+        "dashboard",
+        "sql",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-31T00:05:31.496753+00:00"
     },
     "36f74843ad9b5b5e": {
       "id": "36f74843ad9b5b5e",
@@ -127317,64 +127377,8 @@
       "signal_source": "job-page",
       "jd_skill_version": 2,
       "captured_at": "2026-09-11T02:48:36.219930+00:00"
-    },
-    "3d996ac9efb67a2b": {
-      "id": "3d996ac9efb67a2b",
-      "company": "Boeing",
-      "title": "Boeing Engineering & Technology Innovation Graduate Researcher Program, Software Engineering Artificial Intelligence Intern",
-      "location": "USA - Tukwila, WA",
-      "apply_url": "https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Tukwila-WA/Boeing-Engineering---Technology-Innovation-Graduate-Researcher-Program--Software-Engineering-Artificial-Intelligence-Intern_JR2026523687",
-      "official_url": "https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Tukwila-WA/Boeing-Engineering---Technology-Innovation-Graduate-Researcher-Program--Software-Engineering-Artificial-Intelligence-Intern_JR2026523687",
-      "posted": "Posted Today",
-      "profile": "software-engineering",
-      "detected_skills": [
-        "Machine Learning",
-        "Communication",
-        "Excel",
-        "Python",
-        "C++",
-        "Java",
-        "SQL",
-        "Tableau",
-        "Apache Airflow",
-        "Git"
-      ],
-      "top_jd_skills": [
-        "Machine Learning",
-        "Communication",
-        "Excel",
-        "Python",
-        "C++",
-        "Java",
-        "SQL",
-        "Tableau",
-        "Apache Airflow",
-        "Git"
-      ],
-      "verified_skills": [
-        "Machine Learning",
-        "Excel",
-        "Python",
-        "SQL",
-        "Tableau",
-        "Apache Airflow",
-        "Git"
-      ],
-      "unverified_skills": [
-        "Communication",
-        "C++",
-        "Java"
-      ],
-      "signal_terms": [
-        "machine learning",
-        "sql",
-        "python"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 2,
-      "captured_at": "2026-09-11T02:48:35.781655+00:00"
     }
   },
   "portal_live": true,
-  "generated_at": "2026-12-30T23:42:11.959086+00:00"
+  "generated_at": "2026-12-31T00:05:31.585041+00:00"
 }
