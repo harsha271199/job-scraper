@@ -1,6 +1,17 @@
 # 📢 Job Listings for Harsha — December 31, 2026
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2026-12-31 14:35:21 MST
+
+📊 **1 new jobs this batch:**
+- Dropbox: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Dropbox** | Remote - US: Select locations | Infrastructure Software Engineer, Fleet Automation | [Apply](https://jobs.dropbox.com/listing/8522670?gh_jid=8522670) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=919cb971124da7d9) | [Careers](https://jobs.dropbox.com/) | 2026-12-31T15:51:35-05:00 |
+
+---
+
 ### 🕐 Batch at 2026-12-31 08:46:41 MST
 
 📊 **1 new jobs this batch:**

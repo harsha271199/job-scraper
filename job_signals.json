@@ -17,7 +17,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-31T15:46:44.629974+00:00"
+      "captured_at": "2026-12-31T21:35:24.851010+00:00"
     },
     "41b1b7d5a074b058": {
       "id": "41b1b7d5a074b058",
@@ -35,7 +35,59 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-31T15:46:44.479382+00:00"
+      "captured_at": "2026-12-31T21:35:24.787434+00:00"
+    },
+    "919cb971124da7d9": {
+      "id": "919cb971124da7d9",
+      "company": "Dropbox",
+      "title": "Infrastructure Software Engineer, Fleet Automation",
+      "location": "Remote - US: Select locations",
+      "apply_url": "https://jobs.dropbox.com/listing/8522670?gh_jid=8522670",
+      "official_url": "https://jobs.dropbox.com/",
+      "posted": "2026-12-31T15:51:35-05:00",
+      "profile": "software-engineering",
+      "detected_skills": [
+        "Go",
+        "Python",
+        "C++",
+        "Java",
+        "Experimentation",
+        "Machine Learning",
+        "Collaboration",
+        "Communication"
+      ],
+      "top_jd_skills": [
+        "Go",
+        "Python",
+        "C++",
+        "Java",
+        "Experimentation",
+        "Machine Learning",
+        "Collaboration",
+        "Communication"
+      ],
+      "verified_skills": [
+        "Python",
+        "Machine Learning"
+      ],
+      "unverified_skills": [
+        "Go",
+        "C++",
+        "Java",
+        "Experimentation",
+        "Collaboration",
+        "Communication"
+      ],
+      "signal_terms": [
+        "api",
+        "cloud",
+        "machine learning",
+        "analytics",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2026-12-31T21:35:24.721361+00:00"
     },
     "91585b2fd760b46e": {
       "id": "91585b2fd760b46e",
@@ -53,7 +105,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-31T15:46:44.266564+00:00"
+      "captured_at": "2026-12-31T21:35:24.097643+00:00"
     },
     "36f08428809f21e5": {
       "id": "36f08428809f21e5",
@@ -71,7 +123,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-31T15:46:44.126483+00:00"
+      "captured_at": "2026-12-31T21:35:24.032324+00:00"
     },
     "b463329fe4c84f4b": {
       "id": "b463329fe4c84f4b",
@@ -89,7 +141,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-31T15:46:43.987576+00:00"
+      "captured_at": "2026-12-31T21:35:23.907819+00:00"
     },
     "ce8bdd52b807cd4a": {
       "id": "ce8bdd52b807cd4a",
@@ -107,7 +159,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-31T15:46:43.874571+00:00"
+      "captured_at": "2026-12-31T21:35:23.836349+00:00"
     },
     "ff7980c27c110101": {
       "id": "ff7980c27c110101",
@@ -125,7 +177,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-31T15:46:43.755766+00:00"
+      "captured_at": "2026-12-31T21:35:23.764026+00:00"
     },
     "183d0e6c2c05041d": {
       "id": "183d0e6c2c05041d",
@@ -143,7 +195,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-31T15:46:43.646071+00:00"
+      "captured_at": "2026-12-31T21:35:23.720982+00:00"
     },
     "a7b809310226b5c3": {
       "id": "a7b809310226b5c3",
@@ -161,7 +213,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2026-12-31T15:46:43.402805+00:00"
+      "captured_at": "2026-12-31T21:35:23.677728+00:00"
     },
     "f7e9cf02429661f2": {
       "id": "f7e9cf02429661f2",
@@ -127223,70 +127275,8 @@
       "signal_source": "job-page",
       "jd_skill_version": 2,
       "captured_at": "2026-09-11T02:48:37.718235+00:00"
-    },
-    "167192a98edb4f38": {
-      "id": "167192a98edb4f38",
-      "company": "Booz Allen Hamilton",
-      "title": "ICAM Data Scientist",
-      "location": "McLean, VA",
-      "apply_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/McLean-VA/ICAM-Data-Scientist_R0248916",
-      "official_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/McLean-VA/ICAM-Data-Scientist_R0248916",
-      "posted": "Posted Today",
-      "profile": "machine-learning",
-      "detected_skills": [
-        "Data Quality",
-        "Machine Learning",
-        "Statistics",
-        "Dashboarding",
-        "SQL",
-        "Python",
-        "Tableau",
-        "Power BI",
-        "REST APIs",
-        "Large Language Models"
-      ],
-      "top_jd_skills": [
-        "Data Quality",
-        "Machine Learning",
-        "Statistics",
-        "Dashboarding",
-        "SQL",
-        "Python",
-        "Tableau",
-        "Power BI",
-        "REST APIs",
-        "Large Language Models"
-      ],
-      "verified_skills": [
-        "Data Quality",
-        "Machine Learning",
-        "SQL",
-        "Python",
-        "Tableau",
-        "REST APIs"
-      ],
-      "unverified_skills": [
-        "Statistics",
-        "Dashboarding",
-        "Power BI",
-        "Large Language Models"
-      ],
-      "signal_terms": [
-        "api",
-        "monitoring",
-        "data quality",
-        "machine learning",
-        "llm",
-        "analytics",
-        "dashboard",
-        "sql",
-        "python"
-      ],
-      "signal_source": "job-page",
-      "jd_skill_version": 2,
-      "captured_at": "2026-09-11T02:48:37.213794+00:00"
     }
   },
   "portal_live": true,
-  "generated_at": "2026-12-31T15:46:41.336569+00:00"
+  "generated_at": "2026-12-31T21:35:21.802728+00:00"
 }
