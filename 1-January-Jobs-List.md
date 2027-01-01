@@ -1,6 +1,17 @@
 # 📢 Job Listings for Harsha — January 01, 2027
 > Updated every hour. Newest batch first. Times shown in America/Phoenix.
 
+### 🕐 Batch at 2027-01-01 11:56:04 MST
+
+📊 **1 new jobs this batch:**
+- Motorola Solutions: 1 job
+
+| 🏢 Company | 📍 Location | 💼 Role | 🔗 Apply | 📄 Resume + Apply | 🏠 Official Careers | 📅 Posted |
+|---|---|---|---|---|---|---|
+| **Motorola Solutions** | Illinois Remote Work, More... | DevOps Engineer (US Remote) | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Illinois-Remote-Work/DevOps-Engineer--US-Remote-_R71962) | [Resume + Apply](https://harsha271199.github.io/job-scraper/?job=14490260d7dd5e91) | [Careers](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers) | Posted 3 Days Ago |
+
+---
+
 ### 🕐 Batch at 2027-01-01 03:16:55 MST
 
 📊 **3 new jobs this batch:**
