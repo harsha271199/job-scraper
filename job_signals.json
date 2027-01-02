@@ -17,7 +17,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2027-01-02T14:50:30.474547+00:00"
+      "captured_at": "2027-01-02T15:25:35.567673+00:00"
     },
     "919cb971124da7d9": {
       "id": "919cb971124da7d9",
@@ -69,7 +69,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2027-01-02T14:50:30.407502+00:00"
+      "captured_at": "2027-01-02T15:25:35.429561+00:00"
     },
     "b4ac07e8025b275d": {
       "id": "b4ac07e8025b275d",
@@ -89,7 +89,7 @@
       ],
       "signal_source": "job-page",
       "jd_skill_version": 4,
-      "captured_at": "2027-01-02T14:50:29.751361+00:00"
+      "captured_at": "2027-01-02T15:25:34.392278+00:00"
     },
     "ce8bdd52b807cd4a": {
       "id": "ce8bdd52b807cd4a",
@@ -107,7 +107,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2027-01-02T14:50:26.809616+00:00"
+      "captured_at": "2027-01-02T15:25:32.518606+00:00"
     },
     "ff7980c27c110101": {
       "id": "ff7980c27c110101",
@@ -125,7 +125,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2027-01-02T14:50:26.753900+00:00"
+      "captured_at": "2027-01-02T15:25:32.414181+00:00"
     },
     "183d0e6c2c05041d": {
       "id": "183d0e6c2c05041d",
@@ -143,7 +143,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2027-01-02T14:50:26.695799+00:00"
+      "captured_at": "2027-01-02T15:25:32.305706+00:00"
     },
     "a7b809310226b5c3": {
       "id": "a7b809310226b5c3",
@@ -161,7 +161,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2027-01-02T14:50:26.563243+00:00"
+      "captured_at": "2027-01-02T15:25:32.049205+00:00"
     },
     "f5d84c4a105cb884": {
       "id": "f5d84c4a105cb884",
@@ -179,25 +179,7 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2027-01-02T14:50:26.287473+00:00"
-    },
-    "65f13adcfd1b8c18": {
-      "id": "65f13adcfd1b8c18",
-      "company": "Booz Allen Hamilton",
-      "title": "Data Scientist, Mid",
-      "location": "Washington, DC",
-      "apply_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Washington-DC/Data-Scientist--Mid_R0256128",
-      "official_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs",
-      "posted": "Posted Yesterday",
-      "profile": "machine-learning",
-      "detected_skills": [],
-      "top_jd_skills": [],
-      "verified_skills": [],
-      "unverified_skills": [],
-      "signal_terms": [],
-      "signal_source": "title-only",
-      "jd_skill_version": 4,
-      "captured_at": "2027-01-02T14:50:26.190810+00:00"
+      "captured_at": "2027-01-02T15:25:31.715040+00:00"
     },
     "2031ef71c81aec27": {
       "id": "2031ef71c81aec27",
@@ -215,7 +197,78 @@
       "signal_terms": [],
       "signal_source": "title-only",
       "jd_skill_version": 4,
-      "captured_at": "2027-01-02T14:50:26.086238+00:00"
+      "captured_at": "2027-01-02T15:25:31.571631+00:00"
+    },
+    "65f13adcfd1b8c18": {
+      "id": "65f13adcfd1b8c18",
+      "company": "Booz Allen Hamilton",
+      "title": "Data Scientist, Mid",
+      "location": "Washington, DC",
+      "apply_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Washington-DC/Data-Scientist--Mid_R0256128",
+      "official_url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs",
+      "posted": "Posted Yesterday",
+      "profile": "machine-learning",
+      "detected_skills": [
+        "Communication",
+        "Statistics",
+        "Data Visualization",
+        "Python",
+        "TypeScript",
+        "Dashboarding",
+        "Java",
+        "C++",
+        "C#",
+        "Tableau",
+        "Amazon S3",
+        "AWS",
+        "ETL/ELT",
+        "Excel",
+        "REST APIs",
+        "SQL"
+      ],
+      "top_jd_skills": [
+        "Communication",
+        "Statistics",
+        "Data Visualization",
+        "Python",
+        "TypeScript",
+        "Dashboarding",
+        "Java",
+        "C++",
+        "C#",
+        "Tableau"
+      ],
+      "verified_skills": [
+        "Python",
+        "Tableau",
+        "Amazon S3",
+        "AWS",
+        "ETL/ELT",
+        "Excel",
+        "REST APIs",
+        "SQL"
+      ],
+      "unverified_skills": [
+        "Communication",
+        "Statistics",
+        "Data Visualization",
+        "TypeScript",
+        "Dashboarding",
+        "Java",
+        "C++",
+        "C#"
+      ],
+      "signal_terms": [
+        "etl",
+        "api",
+        "analytics",
+        "dashboard",
+        "sql",
+        "python"
+      ],
+      "signal_source": "job-page",
+      "jd_skill_version": 4,
+      "captured_at": "2027-01-02T15:25:31.265818+00:00"
     },
     "14490260d7dd5e91": {
       "id": "14490260d7dd5e91",
